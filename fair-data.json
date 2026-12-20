@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:25:21.420Z",
+  "updatedAt": "2026-12-20T21:27:06.071Z",
   "priceUpdatedAt": "2026-06-23",
   "priceBasis": "Representative current retail estimates by country, utility type, and selected place. Exact prices still depend on address, meter, tariff, contract term, discounts, and provider acceptance.",
   "priceSources": [
@@ -151,7 +151,7 @@
       "electricity": [
         {
           "name": "Mercury",
-          "tagline": "New Zealand's energy company",
+          "tagline": "NZ's energy company",
           "plans": [
             {
               "name": "Open Term",
