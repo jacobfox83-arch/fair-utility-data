@@ -1,10 +1,10 @@
 {
-  "enabled": false,
-  "name": "",
-  "message": "",
-  "url": "",
+  "enabled": true,
+  "name": "FAIR Preview",
+  "message": "Testing the new sponsor space",
+  "url": "https://github.com/jacobfox83-arch/fair-utility-data",
   "logo": "",
-  "country": "",
+  "country": "NZ",
   "startsAt": "",
-  "endsAt": ""
+  "endsAt": "2026-12-21T02:13:07Z"
 }
