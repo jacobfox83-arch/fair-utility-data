@@ -2,7 +2,7 @@
 
 Live content data for the FAIR utility comparison app.
 
-The app reads `fair-data.json` from GitHub Pages so provider, region, and pricing information can be updated without rebuilding the Android app.
+Providers, pricing, regional references and sponsor content can change through GitHub Pages without rebuilding the Android app.
 
 ## Sponsor banner for FAIR 1.0.3 and later
 
@@ -35,25 +35,15 @@ The app reads `fair-data.json` from GitHub Pages so provider, region, and pricin
 
 When the sponsor is off, outside its time or country, unavailable or invalid, FAIR returns the slot to Google. AdMob still requires consent eligibility and available inventory. If neither ad can be shown the results get the space back.
 
-## Update Workflow
+## Publish prices and coverage
 
-1. Edit `fair-data.json`.
-2. Keep valid JSON and preserve the top-level keys:
+FAIR 1.0.4 and later read [fair-data-v2.json](https://jacobfox83-arch.github.io/fair-utility-data/fair-data-v2.json). [Edit the current file](https://github.com/jacobfox83-arch/fair-utility-data/edit/main/fair-data-v2.json) on main. Leave the original `fair-data.json` in place for compatibility. Older installs display modelled prices and need an app update to use the new feed.
 
-```json
-{
-  "schemaVersion": 1,
-  "updatedAt": "2026-06-22T00:00:00.000Z",
-  "countries": {},
-  "providers": {}
-}
-```
+1. Keep `schemaVersion` at 2. Advance `updatedAt` to the time of publication in UTC. Keep an entry for every utility in each region, with local eligibility in the tagline. Label bottled LPG clearly.
+2. For a provider with published prices, link to the exact HTTPS tariff in `source`. Use ISO calendar dates for `checkedAt` and `reviewBy`. Choose the earlier of the rate end date and the next planned check. Optional `startsAt` delays display. Review dates are inclusive. The app falls back to a quote outside that window, even offline. Recheck each plan before extending dates.
+3. Use positive `monthlyPrice` for internet and mobile recurring fees. For metered plans, set `dailyCharge`, `monthlyFee`, `unitRate` and `unit` in the local currency and unit. Set unused fixed charges to zero. The app calculates 30 days of daily fees plus monthly fees and usage. Describe eligibility, taxes and exclusions in `tagline` and `features`. An optional positive `maxUsage` limits the estimate.
+4. For address-specific or unconfirmed prices, retain the provider website and a single plan with `quoteOnly` set to true, a name and a list of features. Omit prices, source and date fields. Omit ratings, price histories and duplicate service totals for all providers.
+5. Store public reference figures under `benchmarks` with the location, utility, source and applicable dates. Each region and utility can have one active reference at a time. These figures only appear in the separate budgeting calculator.
+6. Validate before publishing with `npm run validate:live -- --file PATH` from the app project, then commit the reviewed file to main and check the published feed with `npm run validate:live` after Pages deploys. To roll back, republish known good data with a fresh timestamp.
 
-3. Commit and push the change.
-4. GitHub Pages publishes the updated file.
-
-Live URL:
-
-```text
-https://jacobfox83-arch.github.io/fair-utility-data/fair-data.json
-```
+The app refreshes on launch, reconnection, returning to the app and every ten minutes while visible. If the feed is unavailable, older than the saved version or fails validation, FAIR keeps the last usable copy.
