@@ -53,3 +53,13 @@ The app refreshes on launch, reconnection, returning to the app and every ten mi
 Add a `nextRates` array to a priced provider. Each entry needs `startsAt`, `checkedAt`, `reviewBy`, `source`, `tagline` and a complete `plans` array. Use the same plan format as the existing listing. Sort entries by start date. Each must begin after the previous inclusive review date. Leave a gap where prices are unknown. The app uses the device’s local date even when offline. For an example see Solstice Energy. Older FAIR 1.0.4 and 1.0.5 clients use only the main prices. When a new period starts you can move those six fields to the provider, remove the promoted entry and delete `nextRates` if empty.
 
 For water providers that round each service separately, a plan may include `billItems` with a name, unit rate (`unitRate`) and monthly fee (`monthlyFee`) for each service. The items must add up to the combined fees and rates, with zero daily charge. Calgary has an example.
+
+### Complex tariffs in FAIR 1.0.7
+
+Keep a single quote-only plan for older installs and put the complete priced offer inside `detailedRates`. Include `source`, `checkedAt`, `reviewBy`, `tagline` and `plans`. You may specify `startsAt`. Use either this format, a dated change in `nextRates` or a meter schedule per listing.
+
+- For stepped usage fees, set the initial `unitRate` and add a `bands` array. Each item has a strictly increasing positive `above` threshold in monthly units and a positive `unitRate` on consumption above that threshold. Use 30 days to calculate monthly thresholds for daily allowances. See Hydro-Québec and SA Water.
+- For a minimum bill use `dailyMinimum` in local currency. The calculated total is at least 30 times that amount. See NYC Water Board.
+- A fixed unmetered water plan uses a positive `monthlyPrice`. Name the relevant property class and describe how the monthly amount is calculated. See Scottish Water.
+
+The app stops displaying expired prices when the local review date ends. New provider prices still need to be verified and added to the feed. A general percentage increase is insufficient to establish revised usage and service charges.
