@@ -47,3 +47,9 @@ FAIR 1.0.4 and later read [fair-data-v2.json](https://jacobfox83-arch.github.io/
 6. Validate before publishing with `npm run validate:live -- --file PATH` from the app project, then commit the reviewed file to main and check the published feed with `npm run validate:live` after Pages deploys. To roll back, republish known good data with a fresh timestamp.
 
 The app refreshes on launch, reconnection, returning to the app and every ten minutes while visible. If the feed is unavailable, older than the saved version or fails validation, FAIR keeps the last usable copy.
+
+### Scheduling published changes in FAIR 1.0.6
+
+Add a `nextRates` array to a priced provider. Each entry needs `startsAt`, `checkedAt`, `reviewBy`, `source`, `tagline` and a complete `plans` array. Use the same plan format as the existing listing. Sort entries by start date. Each must begin after the previous inclusive review date. Leave a gap where prices are unknown. The app uses the device’s local date even when offline. For an example see Solstice Energy. Older FAIR 1.0.4 and 1.0.5 clients use only the main prices. When a new period starts you can move those six fields to the provider, remove the promoted entry and delete `nextRates` if empty.
+
+For water providers that round each service separately, a plan may include `billItems` with a name, unit rate (`unitRate`) and monthly fee (`monthlyFee`) for each service. The items must add up to the combined fees and rates, with zero daily charge. Calgary has an example.

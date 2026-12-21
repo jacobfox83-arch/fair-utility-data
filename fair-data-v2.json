@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T02:59:34.240Z",
+  "updatedAt": "2026-12-21T06:32:12.701Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -174,7 +174,7 @@
         },
         {
           "name": "Contact Energy",
-          "website": "contact.co.nz",
+          "website": "https://contact.co.nz/support/electricity-and-meters/how-does-my-meter-affect-the-rate-i-pay",
           "regions": [
             "Auckland",
             "Wellington",
@@ -207,7 +207,7 @@
         },
         {
           "name": "Genesis Energy",
-          "website": "genesisenergy.co.nz",
+          "website": "https://www.genesisenergy.co.nz/for-home/products/electricity",
           "regions": [
             "Auckland",
             "Wellington",
@@ -240,7 +240,7 @@
         },
         {
           "name": "Meridian Energy",
-          "website": "meridianenergy.co.nz",
+          "website": "https://www.meridianenergy.co.nz/for-home/pricing-rates",
           "regions": [
             "Auckland",
             "Wellington",
@@ -2530,7 +2530,7 @@
         },
         {
           "name": "Electric Kiwi",
-          "website": "electrickiwi.co.nz",
+          "website": "https://www.electrickiwi.co.nz/power",
           "regions": [
             "Auckland",
             "Wellington",
@@ -2563,7 +2563,7 @@
         },
         {
           "name": "Nova Energy",
-          "website": "novaenergy.co.nz",
+          "website": "https://www.novaenergy.co.nz/help-advice/billing-payments/what-are-your-energy-rates",
           "regions": [
             "Auckland",
             "Waikato",
@@ -2950,19 +2950,23 @@
             "West Coast",
             "Gisborne"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Standard price before offers. Fibre availability depends on your address.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Fibre Starter",
+              "monthlyPrice": 70,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Unlimited data. Supply your own modem or pay a rental charge."
+              ],
+              "connType": "fibre"
             }
-          ]
+          ],
+          "source": "https://www.2degrees.nz/turnblue",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Spark",
@@ -2983,19 +2987,55 @@
             "West Coast",
             "Gisborne"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Open term. Unlimited data at eligible addresses. Compatible modem required.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Lite Fibre",
+              "monthlyPrice": 70,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Average download/upload 106/25 Mbps."
+              ],
+              "connType": "fibre"
+            },
+            {
+              "name": "Essential Fibre",
+              "monthlyPrice": 106,
+              "features": [
+                "Average download/upload 520/108 Mbps."
+              ],
+              "connType": "fibre"
+            },
+            {
+              "name": "Essential Fibre Plus",
+              "monthlyPrice": 120.99,
+              "features": [
+                "Average download/upload 520/108 Mbps. Includes Netflix Standard and McAfee Security Standard."
+              ],
+              "connType": "fibre"
+            },
+            {
+              "name": "Max Fibre",
+              "monthlyPrice": 121,
+              "features": [
+                "Average download/upload 884/509 Mbps."
+              ],
+              "connType": "fibre"
+            },
+            {
+              "name": "Max Fibre Plus",
+              "monthlyPrice": 136,
+              "features": [
+                "Average download/upload 884/509 Mbps. Includes Netflix Standard and McAfee Security Standard."
+              ],
+              "connType": "fibre"
             }
-          ]
+          ],
+          "source": "https://www.spark.co.nz/online/shop/broadband/plans/fibre/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "One NZ",
@@ -3873,19 +3913,25 @@
           "regions": [
             "Western Australia"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Residential single-rate tariff in the South West Interconnected System.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Home Plan A1",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Includes GST for one home. Excludes concessions and solar credits."
+              ],
+              "unitRate": 0.332621,
+              "unit": "kWh",
+              "dailyCharge": 1.1924,
+              "monthlyFee": 0
             }
-          ]
+          ],
+          "source": "https://www.wa.gov.au/organisation/energy-policy-wa/household-electricity-pricing",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Jacana Energy",
@@ -4104,16 +4150,37 @@
               "name": "Residential gas",
               "unit": "MJ",
               "unitRate": 0.05471,
-              "dailyCharge": 0.817,
+              "dailyCharge": 0.8173,
               "monthlyFee": 0,
               "features": [
-                "Consumption in megajoules. Check your network area."
+                "Natural gas including GST. Consumption in megajoules."
               ]
             }
           ],
           "source": "https://www.solsticeenergy.com.au/pricing",
           "checkedAt": "2026-12-21",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-21",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.solsticeenergy.com.au/pricing",
+              "tagline": "Tasmania. Requires a natural gas connection.",
+              "plans": [
+                {
+                  "name": "Residential gas",
+                  "unit": "MJ",
+                  "unitRate": 0.05744,
+                  "dailyCharge": 0.8789,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Natural gas including GST. Consumption in megajoules."
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "water": [
@@ -4229,19 +4296,25 @@
           "regions": [
             "Tasmania"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "Full residential service, drinking quality water and 20 mm connection.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Water and sewerage",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Assumes 90% of water used goes to sewer. Annual fixed charges spread over 12 months."
+              ],
+              "unitRate": 1.608,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 100.69833333
             }
-          ]
+          ],
+          "source": "https://www.taswater.com.au/accounts-and-billing/fees-and-charges/water-and-sewerage-charges",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Icon Water",
@@ -4269,19 +4342,25 @@
           "regions": [
             "Northern Territory"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "NT residential water with sewerage access, connection up to 25 mm.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Domestic metered",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Includes 30 days of water access and one month of annual sewerage charges."
+              ],
+              "unitRate": 2.3847,
+              "unit": "m³",
+              "dailyCharge": 0.9958,
+              "monthlyFee": 83.70416667
             }
-          ]
+          ],
+          "source": "https://www.powerwater.com.au/customers/pricing-and-tariffs",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         }
       ],
       "internet": [
@@ -4298,19 +4377,47 @@
             "ACT",
             "Northern Territory"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Internet Only. Standard prices after introductory discounts.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Essential nbn",
+              "monthlyPrice": 99,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Bring a compatible modem. Available speeds depend on your address and connection."
+              ],
+              "connType": "nbn"
+            },
+            {
+              "name": "Premium nbn",
+              "monthlyPrice": 99,
+              "features": [
+                "Bring a compatible modem. Available speeds depend on your address and connection."
+              ],
+              "connType": "nbn"
+            },
+            {
+              "name": "Ultimate nbn",
+              "monthlyPrice": 119,
+              "features": [
+                "Bring a compatible modem. Available speeds depend on your address and connection."
+              ],
+              "connType": "nbn"
+            },
+            {
+              "name": "Ultrafast nbn",
+              "monthlyPrice": 129,
+              "features": [
+                "Bring a compatible modem. Available speeds depend on your address and connection."
+              ],
+              "connType": "nbn"
             }
-          ]
+          ],
+          "source": "https://www.telstra.com.au/internet/nbn",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Optus",
@@ -4442,19 +4549,23 @@
             "ACT",
             "Northern Territory"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Residential nbn. Standard price after 6 months.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "nbn 1000/100",
+              "monthlyPrice": 114,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Check your address and modem. Typical evening speeds 860/85 Mbps."
+              ],
+              "connType": "nbn"
             }
-          ]
+          ],
+          "source": "https://site-prod.superloop.com/internet/nbn-1000-plans/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Dodo",
@@ -4686,19 +4797,22 @@
             "ACT",
             "Northern Territory"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Monthly equivalent at $49 every 28 days. Excludes bonus data.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "45 GB · $49/28 days",
+              "monthlyPrice": 53.23,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Ongoing recharge after the introductory offer."
               ]
             }
-          ]
+          ],
+          "source": "https://boost.com.au/shop/boost-mobile-28-day-sims/49-prepaid-sim",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Belong Mobile",
@@ -5423,7 +5537,7 @@
             {
               "name": "Rate 10",
               "features": [
-                "Includes the power cost credit and regulatory charge."
+                "Includes the October–December power cost credit and regulatory charge. The credit changes quarterly."
               ],
               "unitRate": 0.133342,
               "unit": "kWh",
@@ -6138,19 +6252,31 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Assistance plans only. Income or public program eligibility required.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Internet Essentials · 75/10 Mbps",
+              "monthlyPrice": 14.95,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Check your address, eligibility and current service restrictions before comparing."
+              ],
+              "connType": "cable"
+            },
+            {
+              "name": "Essentials Plus · 100/20 Mbps",
+              "monthlyPrice": 29.95,
+              "features": [
+                "Check your address, eligibility and current service restrictions before comparing."
+              ],
+              "connType": "cable"
             }
-          ]
+          ],
+          "source": "https://www.xfinity.com/support/articles/comcast-broadband-opportunity-program",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Spectrum",
@@ -6208,19 +6334,31 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Assistance plans only. Eligible households in Spectrum service areas.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Internet Assist · up to 50 Mbps",
+              "monthlyPrice": 25,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Requires qualification. Additional discounts may apply. Check equipment costs."
+              ],
+              "connType": "cable"
+            },
+            {
+              "name": "Internet 100 · up to 100 Mbps",
+              "monthlyPrice": 30,
+              "features": [
+                "Requires qualification. Additional discounts may apply. Check equipment costs."
+              ],
+              "connType": "cable"
             }
-          ]
+          ],
+          "source": "https://www.spectrum.com/resources/internet-wifi/about-spectrum-internet-assist",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "AT&T Fiber",
@@ -6623,19 +6761,36 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Standard single smartphone line with Auto Pay and paper-free billing.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Unlimited Welcome",
+              "monthlyPrice": 65,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Excludes taxes, fees, device payments and promotional credits."
+              ]
+            },
+            {
+              "name": "Unlimited Plus",
+              "monthlyPrice": 80,
+              "features": [
+                "Excludes taxes, fees, device payments and promotional credits."
+              ]
+            },
+            {
+              "name": "Unlimited Ultimate",
+              "monthlyPrice": 95,
+              "features": [
+                "Excludes taxes, fees, device payments and promotional credits."
               ]
             }
-          ]
+          ],
+          "source": "https://www.verizon.com/plans/unlimited/myplan",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "AT&T",
@@ -6693,19 +6848,43 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Prepaid, one new line. Taxes and fees extra.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "12-month unlimited",
+              "monthlyPrice": 20,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Online only. Pay $240 upfront plus SIM or phone. After 16 GB, maximum 1.5 Mbps."
+              ]
+            },
+            {
+              "name": "Unlimited",
+              "monthlyPrice": 25,
+              "features": [
+                "Online only. 30 GB at up to 3 Mbps, then up to 1.5 Mbps."
+              ]
+            },
+            {
+              "name": "Unlimited Saver",
+              "monthlyPrice": 35,
+              "features": [
+                "30 GB at up to 3 Mbps, then up to 1.5 Mbps."
+              ]
+            },
+            {
+              "name": "Unlimited Enhanced Plus",
+              "monthlyPrice": 45,
+              "features": [
+                "Includes 10 GB hotspot data. Speeds may slow during congestion."
               ]
             }
-          ]
+          ],
+          "source": "https://www.att.com/prepaid/plans/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "T-Mobile",
@@ -7125,19 +7304,22 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Bring your own compatible phone. Standard price without AutoPay.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Unlimited · one line",
+              "monthlyPrice": 40,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Activation charges may apply. Excludes multi-month prepayment offers."
               ]
             }
-          ]
+          ],
+          "source": "https://www.metrobyt-mobile.com/resources/bring-your-own-phone",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Boost Mobile",
@@ -7268,19 +7450,43 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "One line with AutoPay and electronic billing. Taxes and fees extra.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "1 GB",
+              "monthlyPrice": 20,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Includes unlimited talk and text. Check charges for excess usage."
+              ]
+            },
+            {
+              "name": "5 GB",
+              "monthlyPrice": 25,
+              "features": [
+                "Includes unlimited talk and text. Check charges for excess usage."
+              ]
+            },
+            {
+              "name": "10 GB",
+              "monthlyPrice": 35,
+              "features": [
+                "Includes unlimited talk and text. Check charges for excess usage."
+              ]
+            },
+            {
+              "name": "20 GB",
+              "monthlyPrice": 45,
+              "features": [
+                "Includes unlimited talk and text. Check charges for excess usage."
               ]
             }
-          ]
+          ],
+          "source": "https://www.consumercellular.com/shopping/choose/plan",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Google Fi Wireless",
@@ -7826,19 +8032,25 @@
             "London",
             "South East"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "Metered household with water and wastewater service.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Metered · full drainage",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Annual fixed charges spread over 12 months. No surface water rebate."
+              ],
+              "unitRate": 4.2067,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 16.25
             }
-          ]
+          ],
+          "source": "https://www.thameswater.co.uk/help/account-and-billing/understand-your-bill/metered-customers",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Severn Trent",
@@ -7868,19 +8080,25 @@
           "regions": [
             "North West"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "Metered household with water, sewerage and drainage.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Metered · full drainage",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Includes standing charges and both surface and highway drainage, spread over 12 months."
+              ],
+              "unitRate": 5.51,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 14.79916667
             }
-          ]
+          ],
+          "source": "https://www.unitedutilities.com/globalassets/documents/pdf/11023-8814-household-charges-2026-27.pdf#page=4",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Yorkshire Water",
@@ -8404,19 +8622,50 @@
             "Wales",
             "Northern Ireland"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Pay as you go. Monthly equivalent for continuous 30-day renewals.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "20 GB · £10/30 days",
+              "monthlyPrice": 10.14,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "500 minutes and unlimited texts. No introductory bonus included."
+              ]
+            },
+            {
+              "name": "75 GB · £15/30 days",
+              "monthlyPrice": 15.21,
+              "features": [
+                "Unlimited minutes and unlimited texts. No introductory bonus included."
+              ]
+            },
+            {
+              "name": "150 GB · £20/30 days",
+              "monthlyPrice": 20.28,
+              "features": [
+                "Unlimited minutes and unlimited texts. No introductory bonus included."
+              ]
+            },
+            {
+              "name": "200 GB · £30/30 days",
+              "monthlyPrice": 30.42,
+              "features": [
+                "Unlimited minutes and unlimited texts. No introductory bonus included."
+              ]
+            },
+            {
+              "name": "Unlimited · £35/30 days",
+              "monthlyPrice": 35.49,
+              "features": [
+                "Unlimited minutes and unlimited texts. No introductory bonus included."
               ]
             }
-          ]
+          ],
+          "source": "https://ee.co.uk/help/mobile/manage-use/pay-as-you-go/pay-as-you-go-mobile-plans-may2026",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Vodafone UK",
@@ -8528,19 +8777,43 @@
             "Wales",
             "Northern Ireland"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Pay as you go. Standard one-month data packs.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "25 GB",
+              "monthlyPrice": 10,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Up to 25 Mbps. Includes unlimited UK minutes and texts."
+              ]
+            },
+            {
+              "name": "80 GB",
+              "monthlyPrice": 15,
+              "features": [
+                "Up to 25 Mbps. Includes unlimited UK minutes and texts."
+              ]
+            },
+            {
+              "name": "160 GB",
+              "monthlyPrice": 20,
+              "features": [
+                "Up to 25 Mbps. Includes unlimited UK minutes and texts."
+              ]
+            },
+            {
+              "name": "Unlimited",
+              "monthlyPrice": 35,
+              "features": [
+                "Up to 25 Mbps. Includes unlimited UK minutes and texts."
               ]
             }
-          ]
+          ],
+          "source": "https://www.three.co.uk/pay-as-you-go/payg-data-packs",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Sky Mobile",
@@ -8559,19 +8832,36 @@
             "Wales",
             "Northern Ireland"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "SIM-only data plans. Check the contract term before joining.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "1 GB",
+              "monthlyPrice": 11,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Includes unlimited calls and texts. Excludes roaming charges."
+              ]
+            },
+            {
+              "name": "10 GB",
+              "monthlyPrice": 15,
+              "features": [
+                "Includes unlimited calls and texts. Excludes roaming charges."
+              ]
+            },
+            {
+              "name": "75 GB",
+              "monthlyPrice": 25,
+              "features": [
+                "Includes unlimited calls and texts. Excludes roaming charges."
               ]
             }
-          ]
+          ],
+          "source": "https://www.sky.com/shop/mobile/plans/data",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "giffgaff",
@@ -8837,7 +9127,7 @@
           "regions": [
             "British Columbia"
           ],
-          "tagline": "FortisBC electric service area only. Check your utility. Before tax.",
+          "tagline": "FortisBC electric service area only. Before tax. Check January rates for 2027 usage.",
           "supplies": [
             "electricity"
           ],
@@ -8921,7 +9211,28 @@
           ],
           "source": "https://www.hydro.mb.ca/account/rates/residential/",
           "checkedAt": "2026-12-21",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-21",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.pubmanitoba.ca/v1/proceedings-decisions/orders/pubs/26-orders/157-26-w-app.pdf#page=12",
+              "tagline": "Standard residential service up to 200 A, before taxes.",
+              "plans": [
+                {
+                  "name": "Residential",
+                  "unit": "kWh",
+                  "unitRate": 0.10355,
+                  "dailyCharge": 0,
+                  "monthlyFee": 10.22,
+                  "features": [
+                    "Check your service size."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "SaskPower",
@@ -9193,16 +9504,43 @@
           "regions": [
             "Ontario"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "Toronto metered households. Pay by the due date.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Block 1 · water and wastewater",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "On-time rate for up to 5,000 m³ annually. Other bill items excluded."
+              ],
+              "unitRate": 4.8629,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0
+            }
+          ],
+          "source": "https://www.toronto.ca/services-payments/property-taxes-utilities/utility-bill/water-rates-fees/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-21",
+              "reviewBy": "2027-02-15",
+              "source": "https://secure.toronto.ca/council/agenda-item.do?item=2027.EX1.4",
+              "tagline": "Interim Toronto rates from January. Pay by the due date.",
+              "plans": [
+                {
+                  "name": "Block 1 · water and wastewater",
+                  "features": [
+                    "On-time rate for up to 5,000 m³ annually. Other bill items excluded."
+                  ],
+                  "unitRate": 5.0452,
+                  "unit": "m³",
+                  "dailyCharge": 0,
+                  "monthlyFee": 0
+                }
               ]
             }
           ]
@@ -9233,16 +9571,77 @@
           "regions": [
             "Alberta"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "City of Calgary residential metered service.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Water, wastewater and stormwater",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Wastewater based on 88% of water used. Includes 30 days of service charges."
+              ],
+              "unitRate": 3.4173,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 54.28,
+              "billItems": [
+                {
+                  "name": "Water",
+                  "unitRate": 1.7409,
+                  "monthlyFee": 13.83
+                },
+                {
+                  "name": "Wastewater",
+                  "unitRate": 1.6764,
+                  "monthlyFee": 23.45
+                },
+                {
+                  "name": "Stormwater",
+                  "unitRate": 0,
+                  "monthlyFee": 17
+                }
+              ]
+            }
+          ],
+          "source": "https://www.calgary.ca/water/water-utility/residential-water-rates-and-billing.html",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-21",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.calgary.ca/water/water-utility/2027-water-rates-and-billing.html",
+              "tagline": "City of Calgary residential metered service.",
+              "plans": [
+                {
+                  "name": "Water, wastewater and stormwater",
+                  "features": [
+                    "Wastewater based on 88% of water used. Includes 30 days of service charges."
+                  ],
+                  "unitRate": 4.127996,
+                  "unit": "m³",
+                  "dailyCharge": 0,
+                  "monthlyFee": 55.27,
+                  "billItems": [
+                    {
+                      "name": "Water",
+                      "unitRate": 1.9903,
+                      "monthlyFee": 13.83
+                    },
+                    {
+                      "name": "Wastewater",
+                      "unitRate": 2.137696,
+                      "monthlyFee": 23.45
+                    },
+                    {
+                      "name": "Stormwater",
+                      "unitRate": 0,
+                      "monthlyFee": 17.99
+                    }
+                  ]
+                }
               ]
             }
           ]
@@ -9321,7 +9720,7 @@
             {
               "name": "Water, sewer and drainage",
               "features": [
-                "Sewer at 82% of water use. Fixed water, sewer and drainage for 30 days."
+                "Sewer at 82% of water use. Includes 30 days of water, sewer and drainage fees. Check January rates for 2027 usage."
               ],
               "unitRate": 4.7244,
               "unit": "m³",
@@ -9499,19 +9898,29 @@
             "Nova Scotia",
             "New Brunswick"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Residential regular prices after 12 months with pre-authorized payment.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Internet 350",
+              "monthlyPrice": 115,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Includes $5 payment discount. Check address, availability, speeds and taxes."
+              ]
+            },
+            {
+              "name": "Gig Internet",
+              "monthlyPrice": 120,
+              "features": [
+                "Includes $5 payment discount. Check address, availability, speeds and taxes."
               ]
             }
-          ]
+          ],
+          "source": "https://www.eastlink.ca/internet-wifi",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Starlink",
