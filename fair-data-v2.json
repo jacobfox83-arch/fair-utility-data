@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-21T02:38:44.118Z",
+  "updatedAt": "2026-12-21T02:59:34.240Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -273,7 +273,7 @@
         },
         {
           "name": "Powershop",
-          "website": "powershop.co.nz",
+          "website": "https://www.powershop.co.nz/our-rates/",
           "regions": [
             "Auckland",
             "Wellington",
@@ -290,7 +290,7 @@
             "West Coast",
             "Gisborne"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Choose your network, usage category and meter type on the rate card.",
           "supplies": [
             "electricity"
           ],
@@ -301,6 +301,2230 @@
               "features": [
                 "Ask for the full price, including fees and any eligibility conditions."
               ]
+            }
+          ],
+          "meterRates": [
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/01-Far-North.pdf",
+              "network": "Far North (Top Energy network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.44,
+                0.4477,
+                0.4632,
+                0.4759,
+                0.4759,
+                0.4759,
+                0.4759,
+                0.4684,
+                0.4552,
+                0.4476,
+                0.4421,
+                0.44
+              ],
+              "regions": [
+                "Northland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/01-Far-North.pdf",
+              "network": "Far North (Top Energy network)",
+              "category": "Standard user",
+              "dailyCharge": 4.1975,
+              "monthlyRates": [
+                0.3416,
+                0.3493,
+                0.3648,
+                0.3774,
+                0.3774,
+                0.3774,
+                0.3774,
+                0.37,
+                0.3567,
+                0.3491,
+                0.3436,
+                0.3416
+              ],
+              "regions": [
+                "Northland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/02-Northland.pdf",
+              "network": "Northland (Northpower network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3596,
+                0.3685,
+                0.384,
+                0.3897,
+                0.3897,
+                0.3897,
+                0.3897,
+                0.3857,
+                0.3771,
+                0.366,
+                0.3628,
+                0.3596
+              ],
+              "regions": [
+                "Northland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/02-Northland.pdf",
+              "network": "Northland (Northpower network)",
+              "category": "Standard user",
+              "dailyCharge": 4.14,
+              "monthlyRates": [
+                0.26,
+                0.2689,
+                0.2844,
+                0.2901,
+                0.2901,
+                0.2901,
+                0.2901,
+                0.2861,
+                0.2775,
+                0.2665,
+                0.2632,
+                0.26
+              ],
+              "regions": [
+                "Northland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled connections - Anytime",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/03-Auckland-Central-South.pdf",
+              "network": "Auckland Central & South (Vector network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3123,
+                0.3177,
+                0.3344,
+                0.3482,
+                0.3482,
+                0.3482,
+                0.3482,
+                0.343,
+                0.3298,
+                0.3211,
+                0.3156,
+                0.3123
+              ],
+              "regions": [
+                "Auckland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled connections - Anytime",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/03-Auckland-Central-South.pdf",
+              "network": "Auckland Central & South (Vector network)",
+              "category": "Standard user",
+              "dailyCharge": 3.1303,
+              "monthlyRates": [
+                0.2588,
+                0.2642,
+                0.2808,
+                0.2946,
+                0.2946,
+                0.2946,
+                0.2946,
+                0.2895,
+                0.2762,
+                0.2675,
+                0.262,
+                0.2588
+              ],
+              "regions": [
+                "Auckland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled connections - Anytime",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/04-Auckland-North-West.pdf",
+              "network": "Auckland North & West (Vector network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3123,
+                0.3177,
+                0.3344,
+                0.3482,
+                0.3482,
+                0.3482,
+                0.3482,
+                0.343,
+                0.3298,
+                0.3211,
+                0.3156,
+                0.3123
+              ],
+              "regions": [
+                "Auckland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled connections - Anytime",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/04-Auckland-North-West.pdf",
+              "network": "Auckland North & West (Vector network)",
+              "category": "Standard user",
+              "dailyCharge": 3.1303,
+              "monthlyRates": [
+                0.2588,
+                0.2642,
+                0.2808,
+                0.2946,
+                0.2946,
+                0.2946,
+                0.2946,
+                0.2895,
+                0.2762,
+                0.2675,
+                0.262,
+                0.2588
+              ],
+              "regions": [
+                "Auckland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/05-Counties.pdf",
+              "network": "Counties (Counties Power network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.4023,
+                0.4045,
+                0.4155,
+                0.4233,
+                0.4233,
+                0.4233,
+                0.4233,
+                0.4198,
+                0.4117,
+                0.4074,
+                0.4045,
+                0.4023
+              ],
+              "regions": [
+                "Auckland",
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/05-Counties.pdf",
+              "network": "Counties (Counties Power network)",
+              "category": "Standard user",
+              "dailyCharge": 3.22,
+              "monthlyRates": [
+                0.3447,
+                0.3468,
+                0.3579,
+                0.3657,
+                0.3657,
+                0.3657,
+                0.3657,
+                0.3621,
+                0.3541,
+                0.3498,
+                0.3468,
+                0.3447
+              ],
+              "regions": [
+                "Auckland",
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/08-Hamilton.pdf",
+              "network": "Hamilton (WEL Networks)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3183,
+                0.3215,
+                0.3381,
+                0.3565,
+                0.3565,
+                0.3565,
+                0.3565,
+                0.3514,
+                0.3393,
+                0.3259,
+                0.3215,
+                0.3183
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/08-Hamilton.pdf",
+              "network": "Hamilton (WEL Networks)",
+              "category": "Standard user",
+              "dailyCharge": 3.22,
+              "monthlyRates": [
+                0.2606,
+                0.2638,
+                0.2804,
+                0.2988,
+                0.2988,
+                0.2988,
+                0.2988,
+                0.2937,
+                0.2815,
+                0.2682,
+                0.2638,
+                0.2606
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/09-Waipa.pdf",
+              "network": "Waipa District (Waipa Networks)",
+              "category": "Residential",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3859,
+                0.3882,
+                0.4043,
+                0.4124,
+                0.4124,
+                0.4124,
+                0.4124,
+                0.4066,
+                0.4009,
+                0.3951,
+                0.3882,
+                0.3859
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/06-Tauranga.pdf",
+              "network": "Tauranga (Powerco East network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3334,
+                0.3371,
+                0.3481,
+                0.3657,
+                0.3657,
+                0.3657,
+                0.3657,
+                0.3578,
+                0.3488,
+                0.3393,
+                0.3356,
+                0.3334
+              ],
+              "regions": [
+                "Bay of Plenty"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/06-Tauranga.pdf",
+              "network": "Tauranga (Powerco East network)",
+              "category": "Standard user",
+              "dailyCharge": 2.806,
+              "monthlyRates": [
+                0.2946,
+                0.2983,
+                0.3094,
+                0.3269,
+                0.3269,
+                0.3269,
+                0.3269,
+                0.319,
+                0.31,
+                0.3005,
+                0.2968,
+                0.2946
+              ],
+              "regions": [
+                "Bay of Plenty"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/07-Thames-Valley-Coromandel.pdf",
+              "network": "Thames Valley & Coromandel (Powerco East network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.368,
+                0.3717,
+                0.3827,
+                0.3958,
+                0.3958,
+                0.3958,
+                0.3958,
+                0.3924,
+                0.3834,
+                0.3739,
+                0.3701,
+                0.368
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/07-Thames-Valley-Coromandel.pdf",
+              "network": "Thames Valley & Coromandel (Powerco East network)",
+              "category": "Standard user",
+              "dailyCharge": 2.9785,
+              "monthlyRates": [
+                0.3213,
+                0.325,
+                0.336,
+                0.3491,
+                0.3491,
+                0.3491,
+                0.3491,
+                0.3457,
+                0.3367,
+                0.3272,
+                0.3234,
+                0.3213
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/07B-Valley-North-Coromandel.pdf",
+              "network": "Thames Valley & North Coromandel (Powerco East network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3765,
+                0.3802,
+                0.3912,
+                0.4043,
+                0.4043,
+                0.4043,
+                0.4043,
+                0.4009,
+                0.3919,
+                0.3824,
+                0.3786,
+                0.3765
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/07B-Valley-North-Coromandel.pdf",
+              "network": "Thames Valley & North Coromandel (Powerco East network)",
+              "category": "Standard user",
+              "dailyCharge": 3.128,
+              "monthlyRates": [
+                0.323,
+                0.3267,
+                0.3378,
+                0.3509,
+                0.3509,
+                0.3509,
+                0.3509,
+                0.3474,
+                0.3384,
+                0.3289,
+                0.3251,
+                0.323
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/15-Taranaki.pdf",
+              "network": "Taranaki (Powerco West network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3489,
+                0.3499,
+                0.3666,
+                0.3881,
+                0.3881,
+                0.3881,
+                0.3881,
+                0.3828,
+                0.371,
+                0.3577,
+                0.3521,
+                0.3489
+              ],
+              "regions": [
+                "Taranaki"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/15-Taranaki.pdf",
+              "network": "Taranaki (Powerco West network)",
+              "category": "Standard user",
+              "dailyCharge": 2.622,
+              "monthlyRates": [
+                0.3186,
+                0.3196,
+                0.3363,
+                0.3578,
+                0.3578,
+                0.3578,
+                0.3578,
+                0.3525,
+                0.3406,
+                0.3273,
+                0.3218,
+                0.3186
+              ],
+              "regions": [
+                "Taranaki"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/16-Whanganui.pdf",
+              "network": "Whanganui (Powerco West network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3489,
+                0.3499,
+                0.3666,
+                0.3881,
+                0.3881,
+                0.3881,
+                0.3881,
+                0.3828,
+                0.371,
+                0.3577,
+                0.3521,
+                0.3489
+              ],
+              "regions": [
+                "Manawatū-Whanganui"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/16-Whanganui.pdf",
+              "network": "Whanganui (Powerco West network)",
+              "category": "Standard user",
+              "dailyCharge": 2.622,
+              "monthlyRates": [
+                0.3186,
+                0.3196,
+                0.3363,
+                0.3578,
+                0.3578,
+                0.3578,
+                0.3578,
+                0.3525,
+                0.3406,
+                0.3273,
+                0.3218,
+                0.3186
+              ],
+              "regions": [
+                "Manawatū-Whanganui"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/17-Wairarapa.pdf",
+              "network": "Wairarapa (Powerco West network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.4026,
+                0.4033,
+                0.4143,
+                0.4287,
+                0.4287,
+                0.4287,
+                0.4287,
+                0.4253,
+                0.4173,
+                0.4085,
+                0.4048,
+                0.4026
+              ],
+              "regions": [
+                "Wellington"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/17-Wairarapa.pdf",
+              "network": "Wairarapa (Powerco West network)",
+              "category": "Standard user",
+              "dailyCharge": 2.9325,
+              "monthlyRates": [
+                0.3581,
+                0.3588,
+                0.3698,
+                0.3842,
+                0.3842,
+                0.3842,
+                0.3842,
+                0.3808,
+                0.3728,
+                0.364,
+                0.3603,
+                0.3581
+              ],
+              "regions": [
+                "Wellington"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/18-Manawatu.pdf",
+              "network": "Manawatu (Powerco West network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3485,
+                0.3495,
+                0.3662,
+                0.3877,
+                0.3877,
+                0.3877,
+                0.3877,
+                0.3824,
+                0.3705,
+                0.3572,
+                0.3517,
+                0.3485
+              ],
+              "regions": [
+                "Manawatū-Whanganui"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/18-Manawatu.pdf",
+              "network": "Manawatu (Powerco West network)",
+              "category": "Standard user",
+              "dailyCharge": 2.622,
+              "monthlyRates": [
+                0.3181,
+                0.3191,
+                0.3358,
+                0.3573,
+                0.3573,
+                0.3573,
+                0.3573,
+                0.352,
+                0.3402,
+                0.3268,
+                0.3213,
+                0.3181
+              ],
+              "regions": [
+                "Manawatū-Whanganui"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/19-Rangitikei-Hawera.pdf",
+              "network": "Rangitikei & Hawera (Powerco West network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3965,
+                0.3976,
+                0.4141,
+                0.4357,
+                0.4357,
+                0.4357,
+                0.4357,
+                0.4304,
+                0.4186,
+                0.4053,
+                0.3997,
+                0.3965
+              ],
+              "regions": [
+                "Taranaki",
+                "Manawatū-Whanganui"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/19-Rangitikei-Hawera.pdf",
+              "network": "Rangitikei & Hawera (Powerco West network)",
+              "category": "Standard user",
+              "dailyCharge": 2.9325,
+              "monthlyRates": [
+                0.352,
+                0.3531,
+                0.3696,
+                0.3912,
+                0.3912,
+                0.3912,
+                0.3912,
+                0.3859,
+                0.3741,
+                0.3608,
+                0.3552,
+                0.352
+              ],
+              "regions": [
+                "Taranaki",
+                "Manawatū-Whanganui"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/12-Taupo.pdf",
+              "network": "Taupo (Unison network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3494,
+                0.3522,
+                0.3611,
+                0.3718,
+                0.3718,
+                0.3718,
+                0.3718,
+                0.3686,
+                0.3611,
+                0.3529,
+                0.3508,
+                0.3494
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/12-Taupo.pdf",
+              "network": "Taupo (Unison network)",
+              "category": "Standard user",
+              "dailyCharge": 2.645,
+              "monthlyRates": [
+                0.3183,
+                0.3212,
+                0.3301,
+                0.3407,
+                0.3407,
+                0.3407,
+                0.3407,
+                0.3375,
+                0.3301,
+                0.3219,
+                0.3197,
+                0.3183
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/13-Rotorua.pdf",
+              "network": "Rotorua (Unison network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3436,
+                0.3465,
+                0.3554,
+                0.366,
+                0.366,
+                0.366,
+                0.366,
+                0.3628,
+                0.3554,
+                0.3472,
+                0.345,
+                0.3436
+              ],
+              "regions": [
+                "Bay of Plenty"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/13-Rotorua.pdf",
+              "network": "Rotorua (Unison network)",
+              "category": "Standard user",
+              "dailyCharge": 2.645,
+              "monthlyRates": [
+                0.3126,
+                0.3154,
+                0.3243,
+                0.335,
+                0.335,
+                0.335,
+                0.335,
+                0.3318,
+                0.3243,
+                0.3161,
+                0.314,
+                0.3126
+              ],
+              "regions": [
+                "Bay of Plenty"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/14-Hawkes-Bay.pdf",
+              "network": "Hawkes Bay (Unison network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3436,
+                0.348,
+                0.3612,
+                0.37,
+                0.37,
+                0.37,
+                0.37,
+                0.3655,
+                0.3588,
+                0.3478,
+                0.3445,
+                0.3436
+              ],
+              "regions": [
+                "Hawke's Bay"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/14-Hawkes-Bay.pdf",
+              "network": "Hawkes Bay (Unison network)",
+              "category": "Standard user",
+              "dailyCharge": 2.645,
+              "monthlyRates": [
+                0.3126,
+                0.3169,
+                0.3302,
+                0.3389,
+                0.3389,
+                0.3389,
+                0.3389,
+                0.3344,
+                0.3278,
+                0.3167,
+                0.3135,
+                0.3126
+              ],
+              "regions": [
+                "Hawke's Bay"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/20-Eastern-Bay-of-Plenty.pdf",
+              "network": "Eastern Bay of Plenty (Horizon network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3219,
+                0.3264,
+                0.3374,
+                0.3504,
+                0.3504,
+                0.3504,
+                0.3504,
+                0.3448,
+                0.3351,
+                0.3263,
+                0.3234,
+                0.3219
+              ],
+              "regions": [
+                "Bay of Plenty"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/20-Eastern-Bay-of-Plenty.pdf",
+              "network": "Eastern Bay of Plenty (Horizon network)",
+              "category": "Standard user",
+              "dailyCharge": 3.3064,
+              "monthlyRates": [
+                0.2603,
+                0.2648,
+                0.2759,
+                0.2889,
+                0.2889,
+                0.2889,
+                0.2889,
+                0.2832,
+                0.2736,
+                0.2647,
+                0.2618,
+                0.2603
+              ],
+              "regions": [
+                "Bay of Plenty"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled, legacy metering",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/10-King-Country-High-Density.pdf",
+              "network": "King Country High Density (The Lines Company Network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3624,
+                0.3634,
+                0.38,
+                0.3993,
+                0.3993,
+                0.3993,
+                0.3993,
+                0.394,
+                0.3821,
+                0.3711,
+                0.3656,
+                0.3624
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled, legacy metering",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/10-King-Country-High-Density.pdf",
+              "network": "King Country High Density (The Lines Company Network)",
+              "category": "Standard user",
+              "dailyCharge": 3.45,
+              "monthlyRates": [
+                0.2942,
+                0.2952,
+                0.3118,
+                0.3311,
+                0.3311,
+                0.3311,
+                0.3311,
+                0.3258,
+                0.314,
+                0.3029,
+                0.2974,
+                0.2942
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled, legacy metering",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/11-King-Country-Low-Density.pdf",
+              "network": "King Country Low Density (The Lines Company Network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.4306,
+                0.4316,
+                0.4482,
+                0.4675,
+                0.4675,
+                0.4675,
+                0.4675,
+                0.4622,
+                0.4503,
+                0.4393,
+                0.4338,
+                0.4306
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled, legacy metering",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/11-King-Country-Low-Density.pdf",
+              "network": "King Country Low Density (The Lines Company Network)",
+              "category": "Standard user",
+              "dailyCharge": 4.945,
+              "monthlyRates": [
+                0.2942,
+                0.2952,
+                0.3118,
+                0.3311,
+                0.3311,
+                0.3311,
+                0.3311,
+                0.3258,
+                0.314,
+                0.3029,
+                0.2974,
+                0.2942
+              ],
+              "regions": [
+                "Waikato"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/22-Central-Hawkes-Bay.pdf",
+              "network": "Central Hawkes Bay (Centralines network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.4498,
+                0.4541,
+                0.4651,
+                0.4727,
+                0.4727,
+                0.4727,
+                0.4727,
+                0.4693,
+                0.4605,
+                0.4552,
+                0.4518,
+                0.4498
+              ],
+              "regions": [
+                "Hawke's Bay"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/22-Central-Hawkes-Bay.pdf",
+              "network": "Central Hawkes Bay (Centralines network)",
+              "category": "Standard user",
+              "dailyCharge": 3.22,
+              "monthlyRates": [
+                0.3922,
+                0.3965,
+                0.4074,
+                0.415,
+                0.415,
+                0.415,
+                0.415,
+                0.4117,
+                0.4028,
+                0.3976,
+                0.3942,
+                0.3922
+              ],
+              "regions": [
+                "Hawke's Bay"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/23-Southern-Hawkes-Bay.pdf",
+              "network": "Southern Hawkes Bay (Scanpower network)",
+              "category": "Residential",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3764,
+                0.3794,
+                0.3866,
+                0.3896,
+                0.3896,
+                0.3896,
+                0.3896,
+                0.3873,
+                0.3815,
+                0.3801,
+                0.3778,
+                0.3764
+              ],
+              "regions": [
+                "Manawatū-Whanganui"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/21-Eastland.pdf",
+              "network": "Eastland (Firstlight Network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3978,
+                0.4007,
+                0.4095,
+                0.4133,
+                0.4133,
+                0.4133,
+                0.4133,
+                0.4101,
+                0.4026,
+                0.4014,
+                0.3992,
+                0.3978
+              ],
+              "regions": [
+                "Gisborne"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/21-Eastland.pdf",
+              "network": "Eastland (Firstlight Network)",
+              "category": "Standard user",
+              "dailyCharge": 4.3891,
+              "monthlyRates": [
+                0.2876,
+                0.2905,
+                0.2993,
+                0.3031,
+                0.3031,
+                0.3031,
+                0.3031,
+                0.2999,
+                0.2924,
+                0.2912,
+                0.289,
+                0.2876
+              ],
+              "regions": [
+                "Gisborne"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/24-Kapiti.pdf",
+              "network": "Kapiti & Horowhenua (Electra network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3976,
+                0.4007,
+                0.4173,
+                0.4254,
+                0.4254,
+                0.4254,
+                0.4254,
+                0.4237,
+                0.4127,
+                0.404,
+                0.3985,
+                0.3976
+              ],
+              "regions": [
+                "Manawatū-Whanganui",
+                "Wellington"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/24-Kapiti.pdf",
+              "network": "Kapiti & Horowhenua (Electra network)",
+              "category": "Standard user",
+              "dailyCharge": 3.22,
+              "monthlyRates": [
+                0.3399,
+                0.343,
+                0.3597,
+                0.3678,
+                0.3678,
+                0.3678,
+                0.3678,
+                0.366,
+                0.3551,
+                0.3464,
+                0.3409,
+                0.3399
+              ],
+              "regions": [
+                "Manawatū-Whanganui",
+                "Wellington"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/25-Wellington.pdf",
+              "network": "Wellington (Wellington Electricity network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.2796,
+                0.2851,
+                0.3016,
+                0.3212,
+                0.3212,
+                0.3212,
+                0.3212,
+                0.3161,
+                0.3028,
+                0.2884,
+                0.2828,
+                0.2796
+              ],
+              "regions": [
+                "Wellington"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/25-Wellington.pdf",
+              "network": "Wellington (Wellington Electricity network)",
+              "category": "Standard user",
+              "dailyCharge": 2.7544,
+              "monthlyRates": [
+                0.2432,
+                0.2487,
+                0.2653,
+                0.2849,
+                0.2849,
+                0.2849,
+                0.2849,
+                0.2798,
+                0.2665,
+                0.2521,
+                0.2464,
+                0.2432
+              ],
+              "regions": [
+                "Wellington"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/26-Tasman-Nelson-City.pdf",
+              "network": "Nelson City (Network Tasman)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.2806,
+                0.2874,
+                0.2954,
+                0.3016,
+                0.3016,
+                0.3016,
+                0.3016,
+                0.2976,
+                0.2901,
+                0.2858,
+                0.2836,
+                0.2806
+              ],
+              "regions": [
+                "Nelson-Marlborough"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/26-Tasman-Nelson-City.pdf",
+              "network": "Nelson City (Network Tasman)",
+              "category": "Standard user",
+              "dailyCharge": 2.813,
+              "monthlyRates": [
+                0.2415,
+                0.2483,
+                0.2563,
+                0.2625,
+                0.2625,
+                0.2625,
+                0.2625,
+                0.2585,
+                0.251,
+                0.2467,
+                0.2445,
+                0.2415
+              ],
+              "regions": [
+                "Nelson-Marlborough"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/27-Tasman.pdf",
+              "network": "Tasman (Network Tasman)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3003,
+                0.3071,
+                0.3151,
+                0.3213,
+                0.3213,
+                0.3213,
+                0.3213,
+                0.3173,
+                0.3098,
+                0.3054,
+                0.3033,
+                0.3003
+              ],
+              "regions": [
+                "Nelson-Marlborough"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/27-Tasman.pdf",
+              "network": "Tasman (Network Tasman)",
+              "category": "Standard user",
+              "dailyCharge": 2.5243,
+              "monthlyRates": [
+                0.2744,
+                0.2812,
+                0.2892,
+                0.2954,
+                0.2954,
+                0.2954,
+                0.2954,
+                0.2914,
+                0.2839,
+                0.2796,
+                0.2774,
+                0.2744
+              ],
+              "regions": [
+                "Nelson-Marlborough"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/30-Marlborough.pdf",
+              "network": "Marlborough (Marlborough Lines network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3698,
+                0.375,
+                0.3855,
+                0.3889,
+                0.3889,
+                0.3889,
+                0.3889,
+                0.3842,
+                0.3775,
+                0.375,
+                0.3728,
+                0.3698
+              ],
+              "regions": [
+                "Nelson-Marlborough"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/30-Marlborough.pdf",
+              "network": "Marlborough (Marlborough Lines network)",
+              "category": "Standard user",
+              "dailyCharge": 4.0124,
+              "monthlyRates": [
+                0.276,
+                0.2812,
+                0.2916,
+                0.2951,
+                0.2951,
+                0.2951,
+                0.2951,
+                0.2904,
+                0.2837,
+                0.2812,
+                0.279,
+                0.276
+              ],
+              "regions": [
+                "Nelson-Marlborough"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/28-Buller.pdf",
+              "network": "Buller (Buller Electricity Network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3549,
+                0.3731,
+                0.391,
+                0.3933,
+                0.3933,
+                0.3933,
+                0.3933,
+                0.3873,
+                0.3704,
+                0.3593,
+                0.3559,
+                0.3549
+              ],
+              "regions": [
+                "West Coast"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/28-Buller.pdf",
+              "network": "Buller (Buller Electricity Network)",
+              "category": "Standard user",
+              "dailyCharge": 3.334,
+              "monthlyRates": [
+                0.3118,
+                0.3299,
+                0.3479,
+                0.3502,
+                0.3502,
+                0.3502,
+                0.3502,
+                0.3442,
+                0.3273,
+                0.3161,
+                0.3128,
+                0.3118
+              ],
+              "regions": [
+                "West Coast"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/29-West-Coast.pdf",
+              "network": "West Coast (Westpower network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3703,
+                0.3884,
+                0.4064,
+                0.4087,
+                0.4087,
+                0.4087,
+                0.4087,
+                0.4027,
+                0.3858,
+                0.3746,
+                0.3713,
+                0.3703
+              ],
+              "regions": [
+                "West Coast"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/29-West-Coast.pdf",
+              "network": "West Coast (Westpower network)",
+              "category": "Standard user",
+              "dailyCharge": 2.8803,
+              "monthlyRates": [
+                0.3618,
+                0.3799,
+                0.3979,
+                0.4002,
+                0.4002,
+                0.4002,
+                0.4002,
+                0.3942,
+                0.3773,
+                0.3661,
+                0.3628,
+                0.3618
+              ],
+              "regions": [
+                "West Coast"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/31-North-Canterbury.pdf",
+              "network": "North Canterbury (Mainpower network)",
+              "category": "Low user",
+              "dailyCharge": 1.5678,
+              "monthlyRates": [
+                0.3793,
+                0.3848,
+                0.4028,
+                0.4108,
+                0.4108,
+                0.4108,
+                0.4108,
+                0.4037,
+                0.3948,
+                0.3837,
+                0.3826,
+                0.3793
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/31-North-Canterbury.pdf",
+              "network": "North Canterbury (Mainpower network)",
+              "category": "Standard user",
+              "dailyCharge": 4.0985,
+              "monthlyRates": [
+                0.2639,
+                0.2694,
+                0.2874,
+                0.2954,
+                0.2954,
+                0.2954,
+                0.2954,
+                0.2883,
+                0.2794,
+                0.2683,
+                0.2672,
+                0.2639
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled site - Anytime",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/32-Canterbury.pdf",
+              "network": "Canterbury (Orion network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.2796,
+                0.2863,
+                0.2962,
+                0.3088,
+                0.3088,
+                0.3088,
+                0.3088,
+                0.304,
+                0.2951,
+                0.2851,
+                0.2818,
+                0.2796
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled site - Anytime",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/32-Canterbury.pdf",
+              "network": "Canterbury (Orion network)",
+              "category": "Standard user",
+              "dailyCharge": 2.3576,
+              "monthlyRates": [
+                0.2633,
+                0.27,
+                0.2799,
+                0.2925,
+                0.2925,
+                0.2925,
+                0.2925,
+                0.2877,
+                0.2788,
+                0.2688,
+                0.2655,
+                0.2633
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/33-Mid-Canterbury.pdf",
+              "network": "Mid Canterbury (EA network)",
+              "category": "Residential",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3238,
+                0.3328,
+                0.345,
+                0.36,
+                0.36,
+                0.36,
+                0.36,
+                0.3551,
+                0.344,
+                0.3317,
+                0.3272,
+                0.3238
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/34-South-Canterbury-Urban.pdf",
+              "network": "South Canterbury Urban (Alpine Energy network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3294,
+                0.337,
+                0.3468,
+                0.356,
+                0.356,
+                0.356,
+                0.356,
+                0.3489,
+                0.3401,
+                0.3352,
+                0.3319,
+                0.3294
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/34-South-Canterbury-Urban.pdf",
+              "network": "South Canterbury Urban (Alpine Energy network)",
+              "category": "Standard user",
+              "dailyCharge": 4.8481,
+              "monthlyRates": [
+                0.2121,
+                0.2197,
+                0.2295,
+                0.2387,
+                0.2387,
+                0.2387,
+                0.2387,
+                0.2316,
+                0.2228,
+                0.2179,
+                0.2146,
+                0.2121
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/35-South-Canterbury-Rural.pdf",
+              "network": "South Canterbury Rural (Alpine Energy network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3428,
+                0.3504,
+                0.3603,
+                0.3695,
+                0.3695,
+                0.3695,
+                0.3695,
+                0.3624,
+                0.3535,
+                0.3487,
+                0.3453,
+                0.3428
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/35-South-Canterbury-Rural.pdf",
+              "network": "South Canterbury Rural (Alpine Energy network)",
+              "category": "Standard user",
+              "dailyCharge": 5.181,
+              "monthlyRates": [
+                0.2121,
+                0.2197,
+                0.2295,
+                0.2387,
+                0.2387,
+                0.2387,
+                0.2387,
+                0.2316,
+                0.2228,
+                0.2179,
+                0.2146,
+                0.2121
+              ],
+              "regions": [
+                "Canterbury"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/36-Waitaki.pdf",
+              "network": "Waitaki (Network Waitaki)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3701,
+                0.3744,
+                0.3827,
+                0.3865,
+                0.3865,
+                0.3865,
+                0.3865,
+                0.3828,
+                0.3759,
+                0.3738,
+                0.3715,
+                0.3701
+              ],
+              "regions": [
+                "Canterbury",
+                "Otago"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/36-Waitaki.pdf",
+              "network": "Waitaki (Network Waitaki)",
+              "category": "Standard user",
+              "dailyCharge": 5.489,
+              "monthlyRates": [
+                0.2268,
+                0.2312,
+                0.2394,
+                0.2432,
+                0.2432,
+                0.2432,
+                0.2432,
+                0.2395,
+                0.2326,
+                0.2305,
+                0.2282,
+                0.2268
+              ],
+              "regions": [
+                "Canterbury",
+                "Otago"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/38-Central-Otago.pdf",
+              "network": "Central Otago (Aurora network)",
+              "category": "Residential",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.4748,
+                0.4792,
+                0.4936,
+                0.5051,
+                0.5051,
+                0.5051,
+                0.5051,
+                0.5,
+                0.4878,
+                0.4802,
+                0.4769,
+                0.4748
+              ],
+              "regions": [
+                "Otago"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/39-Dunedin.pdf",
+              "network": "Dunedin (Aurora network)",
+              "category": "Residential",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3688,
+                0.3732,
+                0.3876,
+                0.4008,
+                0.4008,
+                0.4008,
+                0.4008,
+                0.3957,
+                0.3835,
+                0.3742,
+                0.3709,
+                0.3688
+              ],
+              "regions": [
+                "Otago"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/40-Queenstown.pdf",
+              "network": "Queenstown (Aurora network)",
+              "category": "Residential",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3846,
+                0.3889,
+                0.4033,
+                0.416,
+                0.416,
+                0.416,
+                0.416,
+                0.4109,
+                0.3987,
+                0.39,
+                0.3866,
+                0.3846
+              ],
+              "regions": [
+                "Otago"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/37-East-Otago.pdf",
+              "network": "East Otago (OtagoNet network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.4046,
+                0.4033,
+                0.4178,
+                0.4348,
+                0.4348,
+                0.4348,
+                0.4348,
+                0.43,
+                0.4211,
+                0.4111,
+                0.4066,
+                0.4046
+              ],
+              "regions": [
+                "Otago"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/37-East-Otago.pdf",
+              "network": "East Otago (OtagoNet network)",
+              "category": "Standard user",
+              "dailyCharge": 3.9756,
+              "monthlyRates": [
+                0.3227,
+                0.3214,
+                0.3359,
+                0.3529,
+                0.3529,
+                0.3529,
+                0.3529,
+                0.3481,
+                0.3393,
+                0.3292,
+                0.3248,
+                0.3227
+              ],
+              "regions": [
+                "Otago"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/41-Southland-Urban.pdf",
+              "network": "Southland Urban (The Power Company network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3647,
+                0.3634,
+                0.3779,
+                0.3909,
+                0.3909,
+                0.3909,
+                0.3909,
+                0.3861,
+                0.3772,
+                0.3712,
+                0.3667,
+                0.3647
+              ],
+              "regions": [
+                "Southland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/41-Southland-Urban.pdf",
+              "network": "Southland Urban (The Power Company network)",
+              "category": "Standard user",
+              "dailyCharge": 3.8499,
+              "monthlyRates": [
+                0.2878,
+                0.2866,
+                0.3011,
+                0.3141,
+                0.3141,
+                0.3141,
+                0.3141,
+                0.3092,
+                0.3004,
+                0.2944,
+                0.2899,
+                0.2878
+              ],
+              "regions": [
+                "Southland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/42-Southland-Rural.pdf",
+              "network": "Southland Rural (The Power Company network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3826,
+                0.3813,
+                0.3958,
+                0.4088,
+                0.4088,
+                0.4088,
+                0.4088,
+                0.404,
+                0.3951,
+                0.3892,
+                0.3847,
+                0.3826
+              ],
+              "regions": [
+                "Southland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/42-Southland-Rural.pdf",
+              "network": "Southland Rural (The Power Company network)",
+              "category": "Standard user",
+              "dailyCharge": 4.2938,
+              "monthlyRates": [
+                0.2878,
+                0.2866,
+                0.3011,
+                0.3141,
+                0.3141,
+                0.3141,
+                0.3141,
+                0.3092,
+                0.3004,
+                0.2944,
+                0.2899,
+                0.2878
+              ],
+              "regions": [
+                "Southland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/43-Invercargill.pdf",
+              "network": "Invercargill (Electricity Invercargill network)",
+              "category": "Low user",
+              "dailyCharge": 1.955,
+              "monthlyRates": [
+                0.3015,
+                0.3003,
+                0.3148,
+                0.3272,
+                0.3272,
+                0.3272,
+                0.3272,
+                0.3223,
+                0.3135,
+                0.3081,
+                0.3036,
+                0.3015
+              ],
+              "regions": [
+                "Southland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
+            },
+            {
+              "meter": "Uncontrolled Only",
+              "source": "https://www.powershop.co.nz/public/Ratecards/2026/43-Invercargill.pdf",
+              "network": "Invercargill (Electricity Invercargill network)",
+              "category": "Standard user",
+              "dailyCharge": 3.1936,
+              "monthlyRates": [
+                0.2514,
+                0.2501,
+                0.2646,
+                0.277,
+                0.277,
+                0.277,
+                0.277,
+                0.2722,
+                0.2634,
+                0.2579,
+                0.2535,
+                0.2514
+              ],
+              "regions": [
+                "Southland"
+              ],
+              "checkedAt": "2026-12-21",
+              "startsAt": "2026-04-01",
+              "reviewBy": "2027-03-31"
             }
           ]
         },
@@ -615,7 +2839,7 @@
           "regions": [
             "Auckland"
           ],
-          "tagline": "Auckland standard household with both services, 2026–27.",
+          "tagline": "Auckland household with both services. Wastewater is charged on 78.5% of water use.",
           "supplies": [
             "water"
           ],
@@ -636,12 +2860,12 @@
           "reviewBy": "2027-03-21"
         },
         {
-          "name": "Wellington Water",
-          "website": "wellingtonwater.co.nz",
+          "name": "Tiaki Wai",
+          "website": "https://www.tiakiwai.co.nz/",
           "regions": [
             "Wellington"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "Wellington region. Charges vary by council, property and meter.",
           "supplies": [
             "water"
           ],
@@ -858,7 +3082,7 @@
             "West Coast",
             "Gisborne"
           ],
-          "tagline": "Base price before discounts. Bring your own modem.",
+          "tagline": "12-month term before discounts. Bring your own modem or rent one for $5/month.",
           "supplies": [
             "internet"
           ],
@@ -903,19 +3127,39 @@
             "West Coast",
             "Gisborne"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Standard wireless rates per 30 days, shown as monthly equivalents. Modem and delivery extra on open term.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "60 GB · $45/30 days",
+              "monthlyPrice": 45.62,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Standard price converted using 365 days per year. Check 4G coverage and contract options."
+              ],
+              "connType": "wireless"
+            },
+            {
+              "name": "300 GB · $50/30 days",
+              "monthlyPrice": 50.69,
+              "features": [
+                "Standard price converted using 365 days per year. Check 4G coverage and contract options."
+              ],
+              "connType": "wireless"
+            },
+            {
+              "name": "Unlimited · $55/30 days",
+              "monthlyPrice": 55.76,
+              "features": [
+                "Standard price converted using 365 days per year. Check 4G coverage and contract options."
+              ],
+              "connType": "wireless"
             }
-          ]
+          ],
+          "source": "https://www.skinny.co.nz/broadband/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Starlink",
@@ -969,7 +3213,7 @@
             "West Coast",
             "Gisborne"
           ],
-          "tagline": "Open term with Mercury electricity. Check address eligibility and modem costs.",
+          "tagline": "Open term. FibreLite requires Mercury electricity. Check coverage and modem costs.",
           "supplies": [
             "internet"
           ],
@@ -1056,19 +3300,50 @@
             "West Coast",
             "Gisborne"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "One primary SIM at the regular price before discounts.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "4 GB Rollover",
+              "monthlyPrice": 45,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Endless plans slow after the included full-speed allowance."
+              ]
+            },
+            {
+              "name": "8 GB Endless",
+              "monthlyPrice": 55,
+              "features": [
+                "Endless plans slow after the included full-speed allowance."
+              ]
+            },
+            {
+              "name": "80 GB Endless",
+              "monthlyPrice": 75,
+              "features": [
+                "Endless plans slow after the included full-speed allowance."
+              ]
+            },
+            {
+              "name": "160 GB Endless",
+              "monthlyPrice": 85,
+              "features": [
+                "Endless plans slow after the included full-speed allowance."
+              ]
+            },
+            {
+              "name": "Unlimited Data",
+              "monthlyPrice": 99,
+              "features": [
+                "Endless plans slow after the included full-speed allowance."
               ]
             }
-          ]
+          ],
+          "source": "https://www.spark.co.nz/online/shop/mobile-plans/pay-monthly/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "One NZ",
@@ -1138,24 +3413,66 @@
           ],
           "plans": [
             {
+              "name": "$8 Monthly",
+              "monthlyPrice": 8,
+              "features": [
+                "Compare the included minutes and data before choosing a plan."
+              ]
+            },
+            {
               "name": "$15 Monthly",
               "monthlyPrice": 15,
               "features": [
-                "Excludes add-ons and introductory bonuses."
+                "Compare the included minutes and data before choosing a plan."
               ]
             },
             {
               "name": "$20 Monthly",
               "monthlyPrice": 20,
               "features": [
-                "Excludes add-ons and introductory bonuses."
+                "Compare the included minutes and data before choosing a plan."
+              ]
+            },
+            {
+              "name": "$25 Monthly",
+              "monthlyPrice": 25,
+              "features": [
+                "Compare the included minutes and data before choosing a plan."
+              ]
+            },
+            {
+              "name": "$26 Monthly",
+              "monthlyPrice": 26,
+              "features": [
+                "Compare the included minutes and data before choosing a plan."
+              ]
+            },
+            {
+              "name": "$35 Monthly",
+              "monthlyPrice": 35,
+              "features": [
+                "Compare the included minutes and data before choosing a plan."
+              ]
+            },
+            {
+              "name": "$45 Monthly",
+              "monthlyPrice": 45,
+              "features": [
+                "Compare the included minutes and data before choosing a plan."
+              ]
+            },
+            {
+              "name": "$60 Monthly",
+              "monthlyPrice": 60,
+              "features": [
+                "Compare the included minutes and data before choosing a plan."
               ]
             },
             {
               "name": "$85 Unlimited Monthly",
               "monthlyPrice": 85,
               "features": [
-                "Excludes add-ons and introductory bonuses."
+                "Compare the included minutes and data before choosing a plan."
               ]
             }
           ],
@@ -1187,6 +3504,13 @@
             "mobile"
           ],
           "plans": [
+            {
+              "name": "250 MB · $8/28 days",
+              "monthlyPrice": 8.69,
+              "features": [
+                "Monthly equivalent for continuous renewals."
+              ]
+            },
             {
               "name": "1 GB · $13/28 days",
               "monthlyPrice": 14.12,
@@ -1260,19 +3584,22 @@
             "West Coast",
             "Gisborne"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Provider’s monthly estimate at $2.22/day. Actual bill varies with the number of days.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Choice As",
+              "monthlyPrice": 68,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Unlimited max-speed data. Single customer before group discounts."
               ]
             }
-          ]
+          ],
+          "source": "https://www.electrickiwi.co.nz/mobile/how-it-works-as",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Rocket Mobile",
@@ -1786,7 +4113,7 @@
           ],
           "source": "https://www.solsticeenergy.com.au/pricing",
           "checkedAt": "2026-12-21",
-          "reviewBy": "2027-03-21"
+          "reviewBy": "2026-12-31"
         }
       ],
       "water": [
@@ -1796,19 +4123,25 @@
           "regions": [
             "New South Wales"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "Sydney Water metered house. Excludes stormwater and drought pricing.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Water and wastewater",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Typical 2026–27 quarterly fixed fees divided by three. One kL equals one cubic metre."
+              ],
+              "unitRate": 3.41,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 72.17666667
             }
-          ]
+          ],
+          "source": "https://www.sydneywater.com.au/residential/accounts-billing/residential-pricing.html",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Melbourne Water",
@@ -2046,19 +4379,55 @@
             "ACT",
             "Northern Territory"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Standard price after any introductory period. Check technology and router costs.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Basic Plus · 25/10",
+              "monthlyPrice": 83,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "NBN speed tier in Mbps. Confirm evening speeds and connection fees."
+              ],
+              "connType": "nbn"
+            },
+            {
+              "name": "Value · 50/20",
+              "monthlyPrice": 95,
+              "features": [
+                "NBN speed tier in Mbps. Confirm evening speeds and connection fees."
+              ],
+              "connType": "nbn"
+            },
+            {
+              "name": "Fast Fibre · 500/50",
+              "monthlyPrice": 99,
+              "features": [
+                "NBN speed tier in Mbps. Confirm evening speeds and connection fees."
+              ],
+              "connType": "nbn"
+            },
+            {
+              "name": "Ultrafast Fibre · 1000/100",
+              "monthlyPrice": 129,
+              "features": [
+                "NBN speed tier in Mbps. Confirm evening speeds and connection fees."
+              ],
+              "connType": "nbn"
+            },
+            {
+              "name": "Hyperfast · 2000/200",
+              "monthlyPrice": 189,
+              "features": [
+                "NBN speed tier in Mbps. Confirm evening speeds and connection fees."
+              ],
+              "connType": "nbn"
             }
-          ]
+          ],
+          "source": "https://www.aussiebroadband.com.au/internet/nbn-plans/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Superloop",
@@ -2219,19 +4588,36 @@
             "ACT",
             "Northern Territory"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Upfront SIM-only charges per month before extras.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Basic · 50 GB",
+              "monthlyPrice": 74,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Confirm coverage and excess data speeds."
+              ]
+            },
+            {
+              "name": "Essential · 180 GB",
+              "monthlyPrice": 84,
+              "features": [
+                "Confirm coverage and excess data speeds."
+              ]
+            },
+            {
+              "name": "Premium · 300 GB",
+              "monthlyPrice": 99,
+              "features": [
+                "Confirm coverage and excess data speeds."
               ]
             }
-          ]
+          ],
+          "source": "https://www.telstra.com.au/help/critical-information-summaries/personal/mobile/mobile-plans/telstra-new-upfront-mobile-plans",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Optus",
@@ -2327,18 +4713,11 @@
             "ACT",
             "Northern Territory"
           ],
-          "tagline": "Monthly minimum charge for one service.",
+          "tagline": "SIM only. Minimum monthly charge for a new customer.",
           "supplies": [
             "mobile"
           ],
           "plans": [
-            {
-              "name": "10 GB",
-              "monthlyPrice": 30,
-              "features": [
-                "Check speed caps and additional usage terms."
-              ]
-            },
             {
               "name": "25 GB",
               "monthlyPrice": 34,
@@ -2479,7 +4858,7 @@
         },
         {
           "name": "NextEra / FPL",
-          "website": "fpl.com",
+          "website": "www.fpl.com",
           "regions": [
             "Florida"
           ],
@@ -3032,23 +5411,29 @@
         },
         {
           "name": "Alaska Electric Light",
-          "website": "aelp.com",
+          "website": "https://www.aelp.com/Customer-Service/Rates-Billing/Current-Rates",
           "regions": [
             "Alaska"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Juneau area only. November–December 2026 general residential, before local taxes.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Rate 10",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Includes the power cost credit and regulatory charge."
+              ],
+              "unitRate": 0.133342,
+              "unit": "kWh",
+              "dailyCharge": 0,
+              "monthlyFee": 11.34
             }
-          ]
+          ],
+          "source": "https://www.aelp.com/Customer-Service/Rates-Billing/Current-Rates",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2026-12-31"
         },
         {
           "name": "Appalachian Power / AEP",
@@ -3172,7 +5557,7 @@
         },
         {
           "name": "Peoples Gas / Nicor",
-          "website": "peoplesgasdelivery.com",
+          "website": "www.peoplesgasdelivery.com",
           "regions": [
             "Illinois"
           ],
@@ -3677,7 +6062,7 @@
         },
         {
           "name": "NYC Water Board",
-          "website": "nyc.gov/nycwaterboard",
+          "website": "https://www.nyc.gov/site/nycwaterboard/rates/rates-regulations.page",
           "regions": [
             "New York"
           ],
@@ -3769,7 +6154,7 @@
         },
         {
           "name": "Spectrum",
-          "website": "spectrum.com",
+          "website": "www.spectrum.com",
           "regions": [
             "Alabama",
             "Alaska",
@@ -3995,40 +6380,32 @@
             "Texas",
             "Utah"
           ],
-          "tagline": "Only in select markets. Local prices, taxes and fees may vary.",
+          "tagline": "GFiber. Selected markets only. Prices and speeds depend on address.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "1 Gig",
+              "name": "Core · 1 Gig",
               "monthlyPrice": 70,
               "features": [
-                "Check availability at your address."
+                "Verify availability, equipment and local fees at your address."
               ],
               "connType": "fibre"
             },
             {
-              "name": "2 Gig",
+              "name": "Home · 3 Gig",
               "monthlyPrice": 100,
               "features": [
-                "Check availability at your address."
+                "Verify availability, equipment and local fees at your address."
               ],
               "connType": "fibre"
             },
             {
-              "name": "5 Gig",
-              "monthlyPrice": 125,
-              "features": [
-                "Check availability at your address."
-              ],
-              "connType": "fibre"
-            },
-            {
-              "name": "8 Gig",
+              "name": "Edge · 8 Gig",
               "monthlyPrice": 150,
               "features": [
-                "Check availability at your address."
+                "Verify availability, equipment and local fees at your address."
               ],
               "connType": "fibre"
             }
@@ -4386,19 +6763,36 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Prepaid single line without AutoPay, before taxes and fees.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Starter Monthly",
+              "monthlyPrice": 45,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "AutoPay can save $5 from the second month. Check activation fees."
+              ]
+            },
+            {
+              "name": "Unlimited Monthly",
+              "monthlyPrice": 50,
+              "features": [
+                "AutoPay can save $5 from the second month. Check activation fees."
+              ]
+            },
+            {
+              "name": "Unlimited Plus Monthly",
+              "monthlyPrice": 65,
+              "features": [
+                "AutoPay can save $5 from the second month. Check activation fees."
               ]
             }
-          ]
+          ],
+          "source": "https://prepaid.t-mobile.com/prepaid-plans",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Mint Mobile",
@@ -4456,19 +6850,43 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "12-month prepayment required. Monthly equivalent before taxes and fees.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "6 GB · $180 upfront",
+              "monthlyPrice": 15,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Regular price after any introductory term. Check renewal conditions."
+              ]
+            },
+            {
+              "name": "17 GB · $240 upfront",
+              "monthlyPrice": 20,
+              "features": [
+                "Regular price after any introductory term. Check renewal conditions."
+              ]
+            },
+            {
+              "name": "23 GB · $300 upfront",
+              "monthlyPrice": 25,
+              "features": [
+                "Regular price after any introductory term. Check renewal conditions."
+              ]
+            },
+            {
+              "name": "Unlimited · $360 upfront",
+              "monthlyPrice": 30,
+              "features": [
+                "Regular price after any introductory term. Check renewal conditions."
               ]
             }
-          ]
+          ],
+          "source": "https://www.mintmobile.com/plans/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Visible",
@@ -4613,19 +7031,43 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Single line before the $5 Auto Pay credit. Activation fees may apply.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Sensible · 10 GB",
+              "monthlyPrice": 35,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Check Auto Pay eligibility from the second month."
+              ]
+            },
+            {
+              "name": "Select Unlimited",
+              "monthlyPrice": 40,
+              "features": [
+                "Check Auto Pay eligibility from the second month."
+              ]
+            },
+            {
+              "name": "Smart Unlimited",
+              "monthlyPrice": 50,
+              "features": [
+                "Check Auto Pay eligibility from the second month."
+              ]
+            },
+            {
+              "name": "Supreme Unlimited",
+              "monthlyPrice": 60,
+              "features": [
+                "Check Auto Pay eligibility from the second month."
               ]
             }
-          ]
+          ],
+          "source": "https://www.cricketwireless.com/cell-phone-plans/all-plans",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Metro by T-Mobile",
@@ -4753,19 +7195,22 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "AutoPay required at this price. Check taxes and fees.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Unlimited Premium",
+              "monthlyPrice": 60,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Speeds may slow after 50 GB."
               ]
             }
-          ]
+          ],
+          "source": "https://help.boostmobile.com/docs/unlimited-premium-terms",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Consumer Cellular",
@@ -4893,71 +7338,22 @@
             "Wisconsin",
             "Wyoming"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "One line before taxes and government fees.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Unlimited Standard",
+              "monthlyPrice": 50,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Check high-speed data, roaming and hotspot caps."
               ]
             }
-          ]
-        },
-        {
-          "name": "US Cellular",
-          "website": "uscellular.com",
-          "regions": [
-            "Iowa",
-            "Wisconsin",
-            "Illinois",
-            "Indiana",
-            "Ohio",
-            "North Carolina",
-            "South Carolina",
-            "New Hampshire",
-            "Maine",
-            "Vermont",
-            "Oklahoma",
-            "Oregon",
-            "Washington",
-            "Wyoming",
-            "Nebraska",
-            "Montana",
-            "Idaho",
-            "North Dakota",
-            "South Dakota",
-            "Kansas",
-            "Missouri",
-            "Arkansas",
-            "Tennessee",
-            "Kentucky",
-            "Virginia",
-            "West Virginia",
-            "Maryland",
-            "Delaware",
-            "Georgia",
-            "Alabama",
-            "Mississippi",
-            "Louisiana",
-            "Texas"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
-          "supplies": [
-            "mobile"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
-            }
-          ]
+          "source": "https://fi.google.com/about/plans/unlimited-standard",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         }
       ]
     },
@@ -5628,7 +8024,7 @@
         },
         {
           "name": "NI Water",
-          "website": "niwater.com",
+          "website": "www.niwater.com",
           "regions": [
             "Northern Ireland"
           ],
@@ -5804,7 +8200,7 @@
         },
         {
           "name": "Plusnet",
-          "website": "plus.net",
+          "website": "www.plus.net",
           "regions": [
             "London",
             "South East",
@@ -5955,7 +8351,7 @@
             "Yorkshire",
             "East of England"
           ],
-          "tagline": "Selected CityFibre addresses. 12 months including VAT. Router extra.",
+          "tagline": "CityFibre addresses only. 12 months with VAT. £30 installation or free migration. Router extra.",
           "supplies": [
             "internet"
           ],
@@ -6039,19 +8435,50 @@
             "Wales",
             "Northern Ireland"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "PAYG Plus. Monthly equivalent of a 30-day renewal before temporary data bonuses.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "8 GB · £10/30 days",
+              "monthlyPrice": 10.14,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Monthly comparison uses 365 days per year. Auto-renew every 30 days."
+              ]
+            },
+            {
+              "name": "25 GB · £15/30 days",
+              "monthlyPrice": 15.21,
+              "features": [
+                "Monthly comparison uses 365 days per year. Auto-renew every 30 days."
+              ]
+            },
+            {
+              "name": "50 GB · £20/30 days",
+              "monthlyPrice": 20.28,
+              "features": [
+                "Monthly comparison uses 365 days per year. Auto-renew every 30 days."
+              ]
+            },
+            {
+              "name": "150 GB · £30/30 days",
+              "monthlyPrice": 30.42,
+              "features": [
+                "Monthly comparison uses 365 days per year. Auto-renew every 30 days."
+              ]
+            },
+            {
+              "name": "Unlimited · £40/30 days",
+              "monthlyPrice": 40.56,
+              "features": [
+                "Monthly comparison uses 365 days per year. Auto-renew every 30 days."
               ]
             }
-          ]
+          ],
+          "source": "https://www.vodafone.co.uk/sim-only/pay-as-you-go-sim",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "O2 UK",
@@ -6163,19 +8590,22 @@
             "Wales",
             "Northern Ireland"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "Rolling monthly price before temporary bonus data.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "20 GB rolling",
+              "monthlyPrice": 10,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Check current roaming and extra usage charges."
               ]
             }
-          ]
+          ],
+          "source": "https://www.giffgaff.com/sim-only/deals/monthly-rolling/10pound-golden-goodybag",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Smarty",
@@ -6280,19 +8710,36 @@
             "Wales",
             "Northern Ireland"
           ],
-          "tagline": "Confirm coverage and the current plan terms.",
+          "tagline": "SIM only. Prices depend on commitment length.",
           "supplies": [
             "mobile"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Unlimited · 1 month",
+              "monthlyPrice": 20,
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
+                "Check term length, roaming and eligibility."
+              ]
+            },
+            {
+              "name": "Unlimited · 12 months",
+              "monthlyPrice": 18,
+              "features": [
+                "Check term length, roaming and eligibility."
+              ]
+            },
+            {
+              "name": "Unlimited · 24 months",
+              "monthlyPrice": 17,
+              "features": [
+                "Check term length, roaming and eligibility."
               ]
             }
-          ]
+          ],
+          "source": "https://www.idmobile.co.uk/sim-only-deals/unlimited-data-plan",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         }
       ]
     },
@@ -6320,7 +8767,7 @@
         },
         {
           "name": "Hydro One",
-          "website": "hydroone.com",
+          "website": "www.hydroone.com",
           "regions": [
             "Ontario"
           ],
@@ -6390,19 +8837,25 @@
           "regions": [
             "British Columbia"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "FortisBC electric service area only. Check your utility. Before tax.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Residential Schedule 1",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Includes half of the $49.58 two-month customer charge."
+              ],
+              "unitRate": 0.15503,
+              "unit": "kWh",
+              "dailyCharge": 0,
+              "monthlyFee": 24.79
             }
-          ]
+          ],
+          "source": "https://www.cdn.fortisbc.com/libraries/docs/default-source/about-us-documents/regulatory-affairs-documents/electric-utility/fortisbcelectrictariff.pdf#page=55",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2026-12-31"
         },
         {
           "name": "ENMAX",
@@ -6468,7 +8921,7 @@
           ],
           "source": "https://www.hydro.mb.ca/account/rates/residential/",
           "checkedAt": "2026-12-21",
-          "reviewBy": "2027-03-21"
+          "reviewBy": "2026-12-31"
         },
         {
           "name": "SaskPower",
@@ -6476,7 +8929,7 @@
           "regions": [
             "Saskatchewan"
           ],
-          "tagline": "Residential rate before applicable taxes and surcharges.",
+          "tagline": "E01/E03 standard supply only. Excludes diesel generation, taxes and surcharges.",
           "supplies": [
             "electricity"
           ],
@@ -6494,7 +8947,7 @@
           ],
           "source": "https://www.saskpower.com/-/media/SaskPower/Accounts-and-Services/Rates/Service-Rates/Power-Supply-Rates/Report-Rates-Residential.ashx",
           "checkedAt": "2026-12-21",
-          "reviewBy": "2027-03-21"
+          "reviewBy": "2027-01-31"
         },
         {
           "name": "Nova Scotia Power",
@@ -6502,19 +8955,25 @@
           "regions": [
             "Nova Scotia"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Standard residential rate before taxes and adjustments.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Standard residential",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "From May 2026. Confirm service eligibility."
+              ],
+              "unitRate": 0.19128,
+              "unit": "kWh",
+              "dailyCharge": 0,
+              "monthlyFee": 20.08
             }
-          ]
+          ],
+          "source": "https://www.nspower.ca/your-home/residential-rates/standard-residential-service-rate",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "NB Power",
@@ -6522,7 +8981,7 @@
           "regions": [
             "New Brunswick"
           ],
-          "tagline": "Before HST. Includes the $0.0045/kWh variance charge.",
+          "tagline": "Before HST. The 15.84¢/kWh total already includes the 0.45¢ adjustment.",
           "supplies": [
             "electricity"
           ],
@@ -6530,7 +8989,7 @@
             {
               "name": "Urban",
               "unit": "kWh",
-              "unitRate": 0.1629,
+              "unitRate": 0.1584,
               "dailyCharge": 0,
               "monthlyFee": 30.82,
               "features": [
@@ -6540,7 +8999,7 @@
             {
               "name": "Rural / seasonal",
               "unit": "kWh",
-              "unitRate": 0.1629,
+              "unitRate": 0.1584,
               "dailyCharge": 0,
               "monthlyFee": 33.82,
               "features": [
@@ -6548,7 +9007,7 @@
               ]
             }
           ],
-          "source": "https://www.nbpower.com/media/1494123/nbp_rate-cards_april-2026_85x11_eng_002.pdf",
+          "source": "https://www.nbpower.com/en/products-services/residential/rates/",
           "checkedAt": "2026-12-21",
           "reviewBy": "2027-03-21"
         }
@@ -6596,7 +9055,7 @@
         },
         {
           "name": "ATCO Gas",
-          "website": "atco.com",
+          "website": "www.atco.com",
           "regions": [
             "Alberta"
           ],
@@ -6620,19 +9079,25 @@
           "regions": [
             "Saskatchewan"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Utility supply before taxes and local charges.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Residential",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Includes delivery at $0.1113 plus commodity at $0.1264 per cubic metre."
+              ],
+              "unitRate": 0.2377,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 26.5
             }
-          ]
+          ],
+          "source": "https://www.saskenergy.com/manage-account/rates/residential-rates",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-03-21"
         },
         {
           "name": "Manitoba Hydro (Centra Gas)",
@@ -6681,12 +9146,12 @@
           ]
         },
         {
-          "name": "Heritage Gas",
-          "website": "heritagegas.com",
+          "name": "Eastward Energy",
+          "website": "https://eastwardenergy.com/",
           "regions": [
             "Nova Scotia"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Check service and gas rates in Nova Scotia.",
           "supplies": [
             "gas"
           ],
@@ -6701,12 +9166,12 @@
           ]
         },
         {
-          "name": "Enbridge Gas NB",
-          "website": "enbridgegas.com",
+          "name": "Liberty New Brunswick",
+          "website": "https://naturalgasnb.com/en/for-home/accounts-billing/gas-price-update/",
           "regions": [
             "New Brunswick"
           ],
-          "tagline": "Confirm service and rates for your address.",
+          "tagline": "Check the current delivery and gas supply charges in GJ.",
           "supplies": [
             "gas"
           ],
@@ -6844,23 +9309,29 @@
         },
         {
           "name": "City of Regina Water",
-          "website": "regina.ca/residents/water",
+          "website": "https://www.regina.ca/home-property/water/utility-account/rates/",
           "regions": [
             "Saskatchewan"
           ],
-          "tagline": "Check with your local water authority for coverage and charges.",
+          "tagline": "Regina. 15 or 20 mm meter on a lot up to 1,000 m².",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Water, sewer and drainage",
               "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
+                "Sewer at 82% of water use. Fixed water, sewer and drainage for 30 days."
+              ],
+              "unitRate": 4.7244,
+              "unit": "m³",
+              "dailyCharge": 2.76,
+              "monthlyFee": 0
             }
-          ]
+          ],
+          "source": "https://www.regina.ca/home-property/water/utility-account/rates/",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2026-12-31"
         },
         {
           "name": "Halifax Water",
@@ -6929,10 +9400,14 @@
         },
         {
           "name": "Rogers",
-          "website": "rogers.com",
+          "website": "www.rogers.com",
           "regions": [
             "Ontario",
-            "New Brunswick"
+            "New Brunswick",
+            "British Columbia",
+            "Alberta",
+            "Manitoba",
+            "Saskatchewan"
           ],
           "tagline": "Confirm service and rates for your address.",
           "supplies": [
@@ -7018,29 +9493,6 @@
           ]
         },
         {
-          "name": "Shaw / Rogers (West)",
-          "website": "shaw.ca",
-          "regions": [
-            "British Columbia",
-            "Alberta",
-            "Manitoba",
-            "Saskatchewan"
-          ],
-          "tagline": "Confirm service and rates for your address.",
-          "supplies": [
-            "internet"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Ask for the full price, including fees and any eligibility conditions."
-              ]
-            }
-          ]
-        },
-        {
           "name": "Eastlink",
           "website": "eastlink.ca",
           "regions": [
@@ -7092,7 +9544,7 @@
       "mobile": [
         {
           "name": "Rogers Wireless",
-          "website": "rogers.com/wireless",
+          "website": "www.rogers.com/wireless",
           "regions": [
             "Ontario",
             "Quebec",
@@ -7200,7 +9652,7 @@
         },
         {
           "name": "Fido",
-          "website": "fido.ca",
+          "website": "www.fido.ca",
           "regions": [
             "Ontario",
             "Quebec",
