@@ -37,8 +37,8 @@ const changes=approvedChanges(d,local('scripts/approved-rates.json'),dayIn('Amer
 results.push(...changes.map(n=>n+' scheduled rate'));
 const state={input:digest(base),sources:{}};
 const queue=sourceJobs(d,dayIn('Australia/Sydney'),dayIn('Europe/London'),{
- 'FortisBC Energy':dayIn('America/Vancouver'),'Liberty New Brunswick':dayIn('America/Moncton')});
-assert(queue.length>=134);
+ 'FortisBC Energy':dayIn('America/Vancouver'),'Liberty New Brunswick':dayIn('America/Moncton')},today);
+assert(queue.length>=136);
 const total=queue.length;
 let verified=0,retained=0;
 async function update(job){

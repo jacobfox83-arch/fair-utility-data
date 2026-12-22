@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T20:54:01.483Z",
+  "updatedAt": "2026-12-22T21:00:49.996Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -3949,7 +3949,7 @@
           "plans": [
             {
               "name": "60 GB · $45/30 days",
-              "monthlyPrice": 45.62,
+              "monthlyPrice": 45.63,
               "features": [
                 "Standard price converted using 365 days per year. Check 4G coverage and contract options."
               ],
@@ -5185,7 +5185,7 @@
         },
         {
           "name": "Origin Energy · NSW",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134405MRE3&postcode=2000",
           "regions": [
             "New South Wales"
           ],
@@ -5220,7 +5220,7 @@
         },
         {
           "name": "Origin Energy · VIC",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://compare.energy.vic.gov.au/",
           "regions": [
             "Victoria"
           ],
@@ -5255,7 +5255,7 @@
         },
         {
           "name": "Origin Energy · QLD",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134387MRE2&postcode=4000",
           "regions": [
             "Queensland"
           ],
@@ -5290,7 +5290,7 @@
         },
         {
           "name": "Origin Energy · Ergon",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134418MRE2&postcode=4810",
           "regions": [
             "QLD · Ergon"
           ],
@@ -5325,7 +5325,7 @@
         },
         {
           "name": "Origin Energy · ACT",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134380MRE2&postcode=2600",
           "regions": [
             "ACT"
           ],
@@ -5360,7 +5360,7 @@
         },
         {
           "name": "Origin Energy · SA",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134361MRE2&postcode=5000",
           "regions": [
             "South Australia"
           ],
@@ -6590,7 +6590,7 @@
         },
         {
           "name": "Origin Energy · AusNet",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://compare.energy.vic.gov.au/",
           "regions": [
             "VIC · AusNet"
           ],
@@ -6625,7 +6625,7 @@
         },
         {
           "name": "Origin Energy · Endeavour",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134398MRE2&postcode=2750",
           "regions": [
             "NSW · Endeavour"
           ],
@@ -6660,7 +6660,7 @@
         },
         {
           "name": "Origin Energy · Essential",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134386MRE2&postcode=2830",
           "regions": [
             "NSW · Essential Energy"
           ],
@@ -6695,7 +6695,7 @@
         },
         {
           "name": "Origin Energy · Jemena",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://compare.energy.vic.gov.au/",
           "regions": [
             "VIC · Jemena"
           ],
@@ -6730,7 +6730,7 @@
         },
         {
           "name": "Origin Energy · Powercor",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://compare.energy.vic.gov.au/",
           "regions": [
             "VIC · Powercor"
           ],
@@ -6765,7 +6765,7 @@
         },
         {
           "name": "Origin Energy · United",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://compare.energy.vic.gov.au/",
           "regions": [
             "VIC · United Energy"
           ],
@@ -7725,7 +7725,7 @@
         },
         {
           "name": "Origin Energy · NSW",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134374MRG2&postcode=2000",
           "regions": [
             "New South Wales",
             "NSW · Endeavour",
@@ -7784,7 +7784,7 @@
         },
         {
           "name": "Origin Energy · VIC",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://compare.energy.vic.gov.au/",
           "regions": [
             "Victoria",
             "VIC · Powercor",
@@ -7845,7 +7845,7 @@
         },
         {
           "name": "Origin Energy · QLD",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134363MRG2&postcode=4000",
           "regions": [
             "Queensland",
             "QLD · Ergon"
@@ -7903,7 +7903,7 @@
         },
         {
           "name": "Origin Energy · SA",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134369MRG2&postcode=5000",
           "regions": [
             "South Australia"
           ],
@@ -7956,7 +7956,7 @@
         },
         {
           "name": "Origin Energy · ACT",
-          "website": "https://www.originenergy.com.au/",
+          "website": "https://www.energymadeeasy.gov.au/plan?id=ORI1134403MRG2&postcode=2600",
           "regions": [
             "ACT"
           ],
@@ -29556,8 +29556,8 @@
           "supplies": [
             "internet"
           ],
-          "website": "https://aliant.bell.ca/Services_Internet/Produits/Internet-Fibe-500-Aliant",
-          "source": "https://aliant.bell.ca/Services_Internet/Produits/Internet-Fibe-500-Aliant",
+          "website": "https://aliant.bell.ca/Bell_Internet",
+          "source": "https://aliant.bell.ca/Bell_Internet/Products/Fibe-Internet-500-Aliant",
           "tagline": "Nova Scotia example before limited-time credits.",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-01-20",

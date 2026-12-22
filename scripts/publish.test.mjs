@@ -1,17 +1,32 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {sourceJobs,ausRate,gbRate,canadaGas,approvedChanges,validateTransition} from './publish-rates.mjs';
+import {sourceJobs,ausRate,gbRate,canadaGas,nzSubscription,approvedChanges,validateTransition} from './publish-rates.mjs';
 
 const data=()=>JSON.parse(fs.readFileSync('fair-data-v2.json','utf8'));
 const changes=()=>JSON.parse(fs.readFileSync('scripts/approved-rates.json','utf8'));
 test('only the reviewed public sources can supply automatic prices',()=>{
  const jobs=sourceJobs(data(),'2026-12-23','2026-12-22');
- assert.equal(jobs.length,134);
+ assert.equal(jobs.length,136);
  for(const j of jobs)for(const url of j.urls){
-  assert(['cdr.energymadeeasy.gov.au','api.oegb-kraken.energy','naturalgasnb.com','www.fortisbc.com'].includes(new URL(url).hostname));
+  assert(['cdr.energymadeeasy.gov.au','api.oegb-kraken.energy','naturalgasnb.com','www.fortisbc.com','rocketmobile.co.nz','www.skinny.co.nz'].includes(new URL(url).hostname));
   assert(url.startsWith('https://'));
  }
+});
+test('only regular mobile fees apply and a changed speed cannot substitute for a plan',()=>{
+ const p=data().providers.NZ.mobile.find(p=>p.name==='Rocket Mobile');
+ const html='Rocket Plan - HD $30 /mth for 6 mths* LIMITED TIME OFFER $42 /mth Upfront monthly Unlimited Data at 10Mbps Rocket Plus Plan - H $45 /mth Upfront monthly Unlimited Data at 40Mbps Rocket Max Plan - M $75 /mth Upfront monthly Unlimited Data at Max Speed';
+ nzSubscription(p,html,'2026-12-23');
+ assert.equal(p.plans[0].monthlyPrice,42);
+ assert.throws(()=>nzSubscription(p,html.replace('40Mbps','20Mbps'),'2026-12-23'));
+});
+test('Skinny uses a 30-day billing cycle and ignores bundle discounts',()=>{
+ const p=data().providers.NZ.internet.find(p=>p.name==='Skinny');
+ const html='60GB $ 30 /30 days Usually $46 300GB $ 40 /30 days Usually $50 Unlimited $ 45 /30 days Usually $55';
+ nzSubscription(p,html,'2026-12-23');
+ assert.equal(p.plans[0].monthlyPrice,46.64);
+ assert.match(p.plans[0].name,/\$46/);
+ assert.throws(()=>nzSubscription(p,html+' 60GB $ 20 /30 days Usually $48','2026-12-23'));
 });
 test('automatic prices cannot change regions or unrelated content',()=>{
  const d=data(),copy=structuredClone(d);

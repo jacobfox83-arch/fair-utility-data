@@ -103,7 +103,37 @@ export function canadaGas(p,html,day){
   if(liberty)p.tagline='Liberty Utility Gas '+month+' example, before taxes.';
  }else assert(Math.abs(next.unitRate-plan.unitRate)<1e-8&&next.dailyCharge===plan.dailyCharge,'unexpected revision');
 }
-export function sourceJobs(d,auDay,ukDay,caDays={}){
+export function nzSubscription(p,html,day){
+ const text=html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|\s/g,' ').replace(/ +/g,' ');
+ const price=rx=>{
+  const values=new Set([...text.matchAll(rx)].map(m=>Number(m[1])));
+  assert.equal(values.size,1,'Missing or inconsistent regular price');
+  return [...values][0];
+ };
+ assert.equal(p.plans.length,3);
+ const updated=structuredClone(p.plans);
+ for(const plan of updated){
+  const old=plan.monthlyPrice;
+  if(p.name==='Skinny'){
+   const volume=plan.name.split(' · ')[0].replace(' ','');
+   assert(['60GB','300GB','Unlimited'].includes(volume)&&plan.connType==='wireless');
+   const charge=price(new RegExp('(?:^| )'+volume+' [$] [0-9]+ /30 days Usually [$]([0-9]+)(?![.0-9])','g'));
+   plan.monthlyPrice=Number((charge*365/360).toFixed(2));
+   plan.name=plan.name.split(' · ')[0]+' · $'+charge+'/30 days';
+  }else{
+   assert.equal(p.name,'Rocket Mobile');
+   const label=plan.name.split(' · ')[0];
+   const speed={'Rocket':'10Mbps','Rocket Plus':'40Mbps','Rocket Max':'Max Speed'}[label];
+   assert(speed);
+   plan.monthlyPrice=price(new RegExp(label+' Plan - [^$]{1,65}(?:[$][0-9]+ /mth for [0-9]+ mths[*] LIMITED TIME OFFER (?:RECOMMENDED )?)?[$]([0-9]+) /mth Upfront monthly.{0,180}?Unlimited Data at '+speed,'g'));
+  }
+  assert(old>0&&Math.abs(plan.monthlyPrice/old-1)<=0.20,'Unexpected subscription change');
+ }
+ if(!isDeepStrictEqual(p.plans,updated)||p.reviewBy<=datePlus(day,7)){
+  p.plans=updated;p.checkedAt=day;p.reviewBy=datePlus(day,30);
+ }
+}
+export function sourceJobs(d,auDay,ukDay,caDays={},nzDay=auDay){
  const jobs=[];
  for(const service of ['electricity','gas']){
   for(const p of d.providers.AU[service].filter(p=>p.aer)){
@@ -129,6 +159,13 @@ export function sourceJobs(d,auDay,ukDay,caDays={}){
   assert(p?.source===url);
   const day=caDays[name]??ukDay;
   jobs.push({code:'CA',service:'gas',p,day,urls:[url],html:true,apply:(target,values)=>canadaGas(target,values[0],day)});
+ }
+ for(const [service,name,url] of [
+  ['mobile','Rocket Mobile','https://rocketmobile.co.nz/mobile-plans/unlimited-monthly/'],
+  ['internet','Skinny','https://www.skinny.co.nz/broadband/']]){
+  const p=d.providers.NZ[service].find(p=>p.name===name);
+  assert.equal(p.source,url);
+  jobs.push({code:'NZ',p,day:nzDay,service,urls:[url],html:true,apply:(target,values)=>nzSubscription(target,values[0],nzDay)});
  }
  return jobs;
 }
