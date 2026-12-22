@@ -26,6 +26,10 @@ URLS = [
     "https://www.eia.gov/dnav/ng/ng_cons_heat_a_epg0_vgth_btucf_a.htm",
 ]
 BASELINE = Path(__file__).with_name("eia-2025.json")
+TABLES = {
+    "electricity": ["https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a"],
+    "gas": ["https://www.eia.gov/dnav/ng/ng_pri_sum_a_epg0_prs_dmcf_a.htm", URLS[2]],
+}
 MIB = 1024 * 1024
 
 
@@ -37,7 +41,7 @@ def require(ok, reason):
 def download(url):
     with urllib.request.urlopen(url, timeout=45) as response:
         require(response.status == 200 and response.url == url, "Unexpected response for " + url)
-        size = (2 if url.endswith(".htm") else 28) * MIB
+        size = (28 if url.endswith(".zip") else 2) * MIB
         body = response.read(size + 1)
         length = response.headers.get("Content-Length")
         require(0 < len(body) <= size and (length is None or int(length) == len(body)),
@@ -227,7 +231,14 @@ def verify(feed, fetch=download):
 
 if __name__ == "__main__":
     try:
-        data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-        print(json.dumps(verify(data), separators=(",", ":")))
+        if len(sys.argv) == 3 and sys.argv[1] == "--references":
+            # Fixed EIA endpoints, fetched serially. Leave all tariff parsing
+            # and matching to the same validator used in the offline tests.
+            urls = TABLES[sys.argv[2]]
+            tables = [download(url).decode("latin1") for url in urls]
+            print(json.dumps({"urls": urls, "tables": tables}))
+        else:
+            data = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+            print(json.dumps(verify(data), separators=(",", ":")))
     except Exception as exc:
         sys.exit(f"EIA verification withheld: {type(exc).__name__}: {exc}")

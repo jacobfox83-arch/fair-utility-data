@@ -10,7 +10,7 @@ import {eonJobs} from './eon.mjs';
 import {sampleJobs} from './nz-samples.mjs';
 import {fixedGroups} from './uk-fixed.mjs';
 import {usGroups} from './us-references.mjs';
-import {digest,readDeployment,inherit,replaceRecord,updateTelecom,verifyEia,sourceFailure,requestWindow} from './refresh.mjs';
+import {digest,readDeployment,inherit,replaceRecord,updateTelecom,verifyEia,eiaTables,sourceFailure,requestWindow} from './refresh.mjs';
 
 const root='https://jacobfox83-arch.github.io/fair-utility-data/';
 const feed='fair-data-v2.json';
@@ -18,6 +18,7 @@ const local=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const base=local(feed);
 const d=structuredClone(base);
 const api=process.argv.includes('--refresh');
+const retryOnly=!api&&process.argv.includes('--retry');
 const now=new Date();
 const dayIn=timeZone=>new Intl.DateTimeFormat('sv-SE',{timeZone}).format(now);
 const today=dayIn('Pacific/Auckland');
@@ -66,7 +67,7 @@ async function update(job){
    if(prior)checks[id]=prior;
    return {id,prior,p:m.p,copy:structuredClone(m.p)};
  });
- if(!api)return;
+ if(!api&&!(retryOnly&&members.some(m=>m.prior&&m.prior.state!=='verified')))return;
  try{
   const data=[];
   for(const url of job.urls){
@@ -115,7 +116,7 @@ const usDay=dayIn('America/New_York');
 const annualKey='US/energy/2025 EIA household averages';
 const previousAnnual=oldState.additional?.[annualKey];
 if(previousAnnual)state.additional[annualKey]=previousAnnual;
-const checkAnnual=api&&(process.env.GITHUB_EVENT_NAME!=='schedule'||previousAnnual?.state!=='verified'||
+const checkAnnual=(retryOnly&&previousAnnual?.state==='review')||api&&(process.env.GITHUB_EVENT_NAME!=='schedule'||previousAnnual?.state!=='verified'||
  previousAnnual.lastRead.slice(0,7)!==usDay.slice(0,7)||
  eia.some(({p})=>Date.parse(p.reviewBy)-Date.parse(usDay)<28*86400000));
 const annual=async()=>{
@@ -141,13 +142,13 @@ async function refreshReferences(){
    if(oldState.additional?.[id])state.additional[id]=oldState.additional[id];
   }
   const last=state.additional[id];
-  if(!api)continue;
+  if(!api&&!(retryOnly&&last?.state==='review'))continue;
   const frequency=group.utility==='electricity'?6:28;
   if(process.env.GITHUB_EVENT_NAME==='schedule'&&last?.state==='verified'&&
      Date.parse(usDay)-Date.parse(last.lastRead)<frequency*86400000&&
      group.records.every(r=>Date.parse(r.reviewBy)-Date.parse(usDay)>7*86400000))continue;
   try{
-   const data=await Promise.all(group.urls.map(url=>read(url,{},true)));
+   const data=await eiaTables(group);
    const copies=structuredClone(group.records);
    group.parse(copies,usDay,...data);
    const count=copies.filter((b,i)=>!isDeepStrictEqual(b,group.records[i])).length;
@@ -169,7 +170,7 @@ for(const job of queue){
 }
 const groups=[...byHost.values()].sort((a,b)=>b.length-a.length);
 async function worker(){while(groups.length)for(const job of groups.shift())await update(job);}
-await Promise.all([annual(),refreshReferences(),worker(),worker(),worker(),worker()]);
+await Promise.all([annual().then(refreshReferences),worker(),worker(),worker(),worker()]);
 if(retries.length>total*.05)issues.push('More than 5% of supplier checks are unavailable');
 validateTransition(base,d);
 const same=isDeepStrictEqual({...d,updatedAt:live.updatedAt},live);
@@ -183,7 +184,7 @@ write(feed,d);write('rate-state.json',state);
 // All other public assets remain byte-for-byte as committed.
 for(const file of ['privacy-policy.html','app-ads.txt','sponsor.json','fair-data.json'])fs.copyFileSync(file,directory+'/'+file);
 const summary=['### FAIR price publication · '+today,
- api?verified+'/'+total+' supplier records verified.':retained+' previous API results preserved.',
+ api?verified+'/'+total+' supplier records verified.':retained+' previous source results retained. '+verified+' supplier records recovered.',
  'Feed '+d.updatedAt, ...results.map(x=>'- '+x),...retries.map(x=>'- Retained dated prices, retry next run '+x),
  ...issues.map(x=>'- Needs review '+x)].join('\n')+'\n';
 console.log(summary);

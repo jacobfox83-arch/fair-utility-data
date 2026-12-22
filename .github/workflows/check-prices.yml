@@ -26,7 +26,7 @@ jobs:
       - run: node --test scripts/*.test.mjs
       - run: python3 scripts/eia_test.py
       - id: prices
-        run: node scripts/build-feed.mjs ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '--refresh' || '' }}
+        run: node scripts/build-feed.mjs ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '--refresh' || (github.event_name == 'push' && '--retry' || '') }}
       - run: node scripts/check-prices.mjs --built --gate --monitor
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4

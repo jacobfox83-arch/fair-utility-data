@@ -109,6 +109,17 @@ export async function verifyEia(records,day){
  return reconcileEia(records,JSON.parse(stdout),day);
 }
 
+export async function eiaTables(group){
+ assert(['electricity','gas'].includes(group.utility));
+ const python=process.platform==='win32'?'python':'python3';
+ const {stdout}=await promisify(execFile)(python,['scripts/eia.py','--references',group.utility],
+   {timeout:100000,windowsHide:true,maxBuffer:6000000});
+ const {urls,tables}=JSON.parse(stdout);
+ assert.deepEqual(urls,group.urls);
+ assert(tables.length===urls.length&&tables.every(t=>typeof t==='string'&&t.length));
+ return tables;
+}
+
 export async function readDeployment(read,retry){
  let error;
  for(let n=0;n<4;n++){

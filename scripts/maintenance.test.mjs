@@ -5,8 +5,20 @@ import {maintenance} from './maintenance.mjs';
 import {annualGas,monthlyPower,usGroups,validateReferences} from './us-references.mjs';
 import {parseFixed,fixedGroups} from './uk-fixed.mjs';
 import {eonJobs} from './eon.mjs';
-import {inherit,digest} from './refresh.mjs';
+import {inherit,digest,eiaTables} from './refresh.mjs';
 const data=()=>JSON.parse(fs.readFileSync('fair-data-v2.json'));
+
+test('live EIA calculator downloads validate all 102 state references',{skip:process.env.FAIR_LIVE_EIA!=='1'},async()=>{
+ const d=data();
+ const day=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date());
+ const before=structuredClone(d.benchmarks);
+ for(const g of usGroups(d,day)){
+  const tables=await eiaTables(g);
+  g.parse(g.records,day,...tables);
+  assert.equal(g.records.length,51);
+ }
+ validateReferences(before,d.benchmarks);
+});
 
 test('new, changed and recurring issues notify, identical retries do not',()=>{
  const err={state:'review',attempt:'2026-12-22',reason:'invalid annual table'};
