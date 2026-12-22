@@ -42,13 +42,13 @@ function checkDamagedFeed(d,pattern){
  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'fair-check-'));
  try {
   fs.mkdirSync(path.join(tmp,'scripts'));
-  for(const f of ['coverage','references'])fs.copyFileSync('scripts/'+f+'.json',path.join(tmp,'scripts/'+f+'.json'));
+  for(const f of ['coverage','references','providers'])fs.copyFileSync('scripts/'+f+'.json',path.join(tmp,'scripts/'+f+'.json'));
   fs.writeFileSync(path.join(tmp,'fair-data-v2.json'),JSON.stringify(d));
   const check=spawnSync(process.execPath,[file],{cwd:tmp,encoding:'utf8',env:{...process.env,GITHUB_STEP_SUMMARY:''}});
   assert.equal(check.status,1);
   assert.match(check.stderr,pattern);
  }finally{
-  for(const f of ['scripts/coverage.json','scripts/references.json','fair-data-v2.json'])fs.rmSync(path.join(tmp,f),{force:true});
+  for(const f of ['scripts/coverage.json','scripts/references.json','scripts/providers.json','fair-data-v2.json'])fs.rmSync(path.join(tmp,f),{force:true});
   fs.rmdirSync(path.join(tmp,'scripts'));fs.rmdirSync(tmp);
  }
 }
@@ -64,4 +64,19 @@ test('calculator estimates cannot silently disappear',()=>{
  const d=JSON.parse(fs.readFileSync('fair-data-v2.json','utf8'));
  d.benchmarks=d.benchmarks.filter(r=>r.country!=='US'||r.utility!=='gas');
  checkDamagedFeed(d,/Missing current reference US\/Alabama\/gas/);
+});
+test('another priced provider cannot mask the loss of one retailer',()=>{
+ const d=JSON.parse(fs.readFileSync('fair-data-v2.json','utf8'));
+ d.providers.AU.internet.find(p=>p.name==='Starlink').name='Different ISP';
+ checkDamagedFeed(d,/AU\/Victoria\/internet\/Starlink lost prices/);
+});
+test('a provider losing one of several priced plans is detected',()=>{
+ const d=JSON.parse(fs.readFileSync('fair-data-v2.json','utf8'));
+ d.providers.AU.internet.find(p=>p.name==='Starlink').plans.pop();
+ checkDamagedFeed(d,/AU\/Victoria\/internet\/Starlink lost prices/);
+});
+test('US provider averages must reconcile with their source',()=>{
+ const d=JSON.parse(fs.readFileSync('fair-data-v2.json','utf8'));
+ d.providers.US.gas.find(p=>p.eia).plans[0].unitRate*=10;
+ checkDamagedFeed(d,/sales average differs/);
 });

@@ -54,7 +54,7 @@ function checkListing(p,service,areas,key){
     assert(m.monthlyRates.length===12&&m.monthlyRates.every(x=>Number.isFinite(x)&&x>0),key);
   }
 }
-function coverage(data,day){
+function coverage(data,day,details){
   const map={};
   for(const {code,regions} of Object.values(data.countries)){
     for(const region of regions) {
@@ -64,7 +64,10 @@ function coverage(data,day){
         const sample=code==='NZ'&&service==='electricity'?data.comparisonExtras?.samples?.[region]:null;
         const count=list.filter(p=>{
           const entry=activeProvider(p,day);
-          return priced(entry,day)||(!entry.checkedAt&&active(sample,day)&&sample.rows[p.name]?.annual>0);
+          const example=!entry.checkedAt && active(sample,day) && sample.rows[p.name]?.annual>0;
+          const amount=priced(entry,day)?entry.plans.length:example?1:0;
+          if(details)details.set(JSON.stringify([code,service,p.name,region]),amount);
+          return amount>0;
         }).length;
         return count;
       });
@@ -98,7 +101,41 @@ for(const r of directory.comparisonExtras?.offers??[])review(r,'NZ '+r.provider+
 if(directory.comparisonExtras?.gasReference)review(directory.comparisonExtras.gasReference,'NZ gas reference');
 for(const ref of directory.benchmarks)review(ref,ref.country+' '+ref.regions[0]+' '+ref.utility+' reference',
  directory.benchmarks.filter(r=>r.country===ref.country&&r.utility===ref.utility&&ref.regions.every(region=>r.regions.includes(region))));
-const found=coverage(directory,today);
+const cards=new Map();
+const found=coverage(directory,today,cards);
+const named=JSON.parse(fs.readFileSync('scripts/providers.json','utf8'));
+for(const [code,service,name,minimum,regions] of named){
+  for(const region of regions){
+    const count=cards.get(JSON.stringify([code,service,name,region]))??0;
+    if(count<minimum)problems.push([code,region,service,name].join('/')+' lost prices. Found '+count+', expected at least '+minimum);
+  }
+}
+const quotes=new Map();
+for(const [key,n] of cards)if(!n){
+  const [country,service,provider,region]=JSON.parse(key);
+  const label=country+' · '+service+' · '+provider;
+  if(!quotes.has(label))quotes.set(label,[]);
+  quotes.get(label).push(region);
+}
+const emptyCards=[...quotes.values()].reduce((n,v)=>n+v.length,0);
+console.log([...cards.values()].reduce((a,b)=>a+b,0),'priced cards,',emptyCards,'without a direct price across all selections');
+for(const service of ['electricity','gas']){
+  const ids=new Set();
+  for(const p of directory.providers.US[service]){
+    if(!p.eia)continue;
+    const {id,state,year,service:kind,thermsPerMcf,sales,revenue}=p.eia;
+    const key=state+'/'+id;
+    assert(!ids.has(key)&&p.regions.length===1&&sales>0&&revenue>0,key);
+    ids.add(key);
+    const power=service==='electricity';
+    assert.equal(kind,power?'Bundled':'1010');
+    if(!power)assert(thermsPerMcf>8&&thermsPerMcf<12,key);
+    const plan=p.plans[0];
+    assert(plan.name.includes(String(year))&&plan.name.includes('average'),key+' needs an average label and year');
+    const rate=revenue/sales/(power?1000:thermsPerMcf);
+    assert(Math.abs(rate-plan.unitRate)<0.0000001&&plan.dailyCharge===0&&plan.monthlyFee===0,key+' sales average differs');
+  }
+}
 const floor=JSON.parse(fs.readFileSync('scripts/coverage.json','utf8'));
 problems.push(...compare(floor,found));
 // Protect the calculator as well as provider cards. A quote cannot replace
@@ -139,7 +176,9 @@ for(const line of [...due.sort(),...upcoming])console.warn('::warning::'+line);
 if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
   ['## FAIR price coverage · '+today,'','### Review in the next 14 days',...due.sort().map(x=>'- '+x),
   '','### At risk within 14 days',...upcoming.map(x=>'- '+x),'','### No published price',...unpriced.map(x=>'- '+x),
-  '','### Calculator reference only',...referenceOnly.map(x=>'- '+x),''].join('\n'));
+  '','### Calculator reference only',...referenceOnly.map(x=>'- '+x),
+  '','### Cards without a direct price ('+emptyCards+')',
+  ...[...quotes].map(([label,areas])=>'- '+label+' — '+areas.join(', ')),''].join('\n'));
 if(process.argv.includes('--published')){
   const url='https://jacobfox83-arch.github.io/fair-utility-data/fair-data-v2.json?fair_refresh='+Date.now();
   const res=await fetch(url,{signal:AbortSignal.timeout(20000)});
