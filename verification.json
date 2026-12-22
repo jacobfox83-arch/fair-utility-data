@@ -1,0 +1,9 @@
+{
+  "observed": "2026-12-22",
+  "feedUpdatedAt": "2026-12-22T21:30:05.361Z",
+  "input": "b925d1827c2de49f79f8d17bbe1083dce553361a7fd5d1e51c0458b3f68b39fa",
+  "output": "b925d1827c2de49f79f8d17bbe1083dce553361a7fd5d1e51c0458b3f68b39fa",
+  "regions": 100,
+  "monitoredListings": 331,
+  "verificationRun": "https://github.com/jacobfox83-arch/fair-utility-data/actions/runs/51175480145"
+}
