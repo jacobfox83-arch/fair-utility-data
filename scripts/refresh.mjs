@@ -34,12 +34,14 @@ export function replaceRecord(target,next) {
 
 export function inherit(job,live,oldState,state){
  const {code,service,p}=job;
- const id=[code,service,p.name].join('/');
- assert(!Object.hasOwn(state.sources,id),'Duplicate updater for '+id);
+ const id=job.sampleRegion?'NZ/sample/'+job.sampleRegion:[code,service,p.name].join('/');
+ const where=job.sampleRegion?'extras':'sources';
+ assert(!Object.hasOwn(state[where],id),'Duplicate updater for '+id);
  const initial=digest(p);
- state.sources[id]=initial;
- const previous=live.providers[code][service].find(x=>x.name===p.name);
- const reused=previous&&oldState?.sources?.[id]===initial;
+ state[where][id]=initial;
+ const previous=job.sampleRegion?live.comparisonExtras?.samples?.[job.sampleRegion]:
+    live.providers[code][service].find(x=>x.name===p.name);
+ const reused=previous&&oldState?.[where]?.[id]===initial;
  if(reused) replaceRecord(p,previous);
  return {id,reused};
 }

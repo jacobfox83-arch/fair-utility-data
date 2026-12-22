@@ -19,8 +19,6 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    outputs:
-      issues: ${{ steps.prices.outputs.issues }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -29,7 +27,7 @@ jobs:
       - run: python3 scripts/eia_test.py
       - id: prices
         run: node scripts/build-feed.mjs ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '--refresh' || '' }}
-      - run: node scripts/check-prices.mjs --built --gate
+      - run: node scripts/check-prices.mjs --built --gate --monitor
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
         with:
@@ -53,7 +51,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 6
     outputs:
-      verified: ${{ steps.site.outcome }}
+      verified: ${{ steps.audit.outcome }}
+      alerts: ${{ steps.audit.outputs.alerts }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -61,10 +60,20 @@ jobs:
       - name: Confirm the app can read this deployment
         id: site
         run: node scripts/verify-site.mjs
-      - run: node scripts/check-prices.mjs --built --published
-      - if: always() && needs.build.outputs.issues != '0'
+      - name: Verify live prices and compare coverage
+        id: audit
+        run: node scripts/check-prices.mjs --built --published --monitor
+  attention:
+    name: Price review reminder
+    needs: live
+    if: needs.live.outputs.alerts != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Flag new or week-old unresolved pricing issues
         run: |
-          echo "::error::One or more supplier responses need review. No unverified changes were applied."
+          echo "::error::Verified prices are live. Check the pricing reminders at https://jacobfox83-arch.github.io/fair-utility-data/status.html"
+          echo "[Review prices and source checks](https://jacobfox83-arch.github.io/fair-utility-data/status.html)" >> "$GITHUB_STEP_SUMMARY"
           exit 1
   history:
     needs: live

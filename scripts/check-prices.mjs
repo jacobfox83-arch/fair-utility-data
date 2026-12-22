@@ -3,8 +3,12 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import { setTimeout as delay } from 'node:timers/promises';
 import { calculate } from './au-prices.mjs';
+import {report} from './maintenance.mjs';
+import {approvedChanges} from './publish-rates.mjs';
 
 const gate=process.argv.includes('--gate');
+const monitor=process.argv.includes('--monitor');
+const scheduled=monitor?JSON.parse(fs.readFileSync('scripts/approved-rates.json')):[];
 const directory=JSON.parse(fs.readFileSync((process.argv.includes('--built')?'site/':'')+'fair-data-v2.json','utf8'));
 const services=['electricity','gas','water','internet','mobile'];
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Pacific/Auckland'}).format(new Date());
@@ -36,7 +40,8 @@ function checkListing(p,service,areas,key){
     }
     if(last)assert(r.startsAt>last,key+' periods overlap');
     last=r.reviewBy;
-    review(r,key,p.nextRates);
+    const queued=scheduled.filter(c=>key===c.code+' '+c.service+' '+c.name&&JSON.stringify(c.before)===JSON.stringify(r));
+    review(r,key,[...(p.nextRates??[]),...queued.map(c=>c.replacement)]);
     for(const plan of r.plans) {
       assert(plan.name&&Array.isArray(plan.features)&&!plan.quoteOnly,key);
       if(plan.monthlyPrice!==undefined)assert(Number.isFinite(plan.monthlyPrice)&&plan.monthlyPrice>0&&['water','internet','mobile'].includes(service),key);
@@ -181,11 +186,16 @@ if(meters.length<82)problems.push('Fewer than 82 current NZ meter schedules');
 for(const [key,rows] of Object.entries(found)){
   if(key.startsWith('AU/')&&rows[0]===0)problems.push(key+' has no electricity price');
 }
-const upcoming=compare(floor,coverage(directory,after(today,14)));
+function forecast(n){
+  const when=after(today,n),f=structuredClone(directory);
+  approvedChanges(f,scheduled,when);
+  return compare(floor,coverage(f,when));
+}
+const upcoming=forecast(14);
 // A scheduled check turns urgent warnings into failures while the published
 // price is still valid, so there is time to check and replace it.
-if(process.env.GITHUB_EVENT_NAME==='schedule'){
-  const urgent=compare(floor,coverage(directory,after(today,3)));
+if(monitor||process.env.GITHUB_EVENT_NAME==='schedule'){
+  const urgent=forecast(3);
   for(const line of urgent)problems.push('Due within 3 days: '+line);
 }
 console.log(today,Object.keys(found).length,'regions checked in',services.length,'services');
@@ -256,5 +266,8 @@ if(gate){
   }
   assert(directory.providers.NZ.electricity.flatMap(p=>p.meterRates??[]).length>=82);
 }
-for(const line of problems)console.error((gate?'::warning::':'::error::')+line);
-if(problems.length&&!gate)process.exitCode=1;
+for(const line of problems)console.error((gate||monitor?'::warning::':'::error::')+line);
+if(monitor){
+ assert(process.argv.includes('--built')&&(gate||process.argv.includes('--published')));
+ report({gate,problems,today,due,stats:{priced:[...cards.values()].reduce((s,n)=>s+n,0),empty:emptyCards}});
+}else if(problems.length&&!gate)process.exitCode=1;

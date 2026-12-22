@@ -1,4 +1,6 @@
 import {gbRate} from './octopus.mjs';
+import {validateSamples} from './nz-samples.mjs';
+import {validateReferences} from './us-references.mjs';
 export {gbRate};
 import assert from 'node:assert/strict';
 import {isDeepStrictEqual} from 'node:util';
@@ -174,7 +176,9 @@ export function approvedChanges(d,changes,day){
 }
 export function validateTransition(base,d){
  assert.deepEqual(Object.keys(base),Object.keys(d));
- for(const k of Object.keys(base))if(k!=='providers'&&k!=='updatedAt')assert.deepEqual(d[k],base[k],k);
+ for(const k of Object.keys(base))if(!['providers','updatedAt','benchmarks','comparisonExtras'].includes(k))assert.deepEqual(d[k],base[k],k);
+ validateSamples(base.comparisonExtras,d.comparisonExtras);
+ validateReferences(base.benchmarks,d.benchmarks);
  for(const [code,services] of Object.entries(base.providers)){
   for(const [service,rows] of Object.entries(services)){
    const signatures=list=>list.map(p=>[p.name,p.regions,p.supplies,

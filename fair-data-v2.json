@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T21:40:56.621Z",
+  "updatedAt": "2026-12-22T22:08:11.854Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -22415,12 +22415,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-C/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-C/standard-unit-rates/?page_size=14",
               "tagline": "London · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22433,10 +22436,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22462,12 +22462,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-J/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-J/standard-unit-rates/?page_size=14",
               "tagline": "South East · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22480,10 +22483,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22509,12 +22509,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-L/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-L/standard-unit-rates/?page_size=14",
               "tagline": "South West · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22527,10 +22530,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22556,12 +22556,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-E/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-E/standard-unit-rates/?page_size=14",
               "tagline": "West Midlands · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22574,10 +22577,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22603,12 +22603,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-B/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-B/standard-unit-rates/?page_size=14",
               "tagline": "East Midlands · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22621,10 +22624,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22650,12 +22650,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-G/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-G/standard-unit-rates/?page_size=14",
               "tagline": "North West · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22668,10 +22671,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22697,12 +22697,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-F/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-F/standard-unit-rates/?page_size=14",
               "tagline": "North East · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22715,10 +22718,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22744,12 +22744,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-M/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-M/standard-unit-rates/?page_size=14",
               "tagline": "Yorkshire · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22762,10 +22765,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22791,12 +22791,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-A/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-A/standard-unit-rates/?page_size=14",
               "tagline": "East of England · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22809,10 +22812,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22838,12 +22838,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-N/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-N/standard-unit-rates/?page_size=14",
               "tagline": "South Scotland · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22856,10 +22859,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -22885,12 +22885,15 @@
               ]
             }
           ],
-          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-K/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-K/standard-unit-rates/?page_size=14",
               "tagline": "South Wales · Direct Debit. Confirm your tariff area.",
               "plans": [
                 {
@@ -22903,10 +22906,7 @@
                     "Single-rate meter. Check your postcode with E.ON Next."
                   ]
                 }
-              ],
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-03-21",
-              "source": "https://www.smartplan.co.uk/price-cap"
+              ]
             }
           ]
         },
@@ -24896,17 +24896,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.30199,
-              "unitRate": 0.08146,
+              "dailyCharge": 0.3019905,
+              "unitRate": 0.081459,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-C/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-C/standard-unit-rates/?page_size=14",
+              "tagline": "London · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.3018435,
+                  "unitRate": 0.1113735,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · South East",
@@ -24922,17 +24943,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29258,
-              "unitRate": 0.08046,
+              "dailyCharge": 0.2925825,
+              "unitRate": 0.0804615,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-J/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-J/standard-unit-rates/?page_size=14",
+              "tagline": "South East · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.292068,
+                  "unitRate": 0.110376,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · South West",
@@ -24948,17 +24990,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29313,
-              "unitRate": 0.08117,
+              "dailyCharge": 0.2931285,
+              "unitRate": 0.081165,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-L/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-L/standard-unit-rates/?page_size=14",
+              "tagline": "South West · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2926455,
+                  "unitRate": 0.111069,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · West Midlands",
@@ -24974,17 +25037,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29708,
-              "unitRate": 0.07901,
+              "dailyCharge": 0.2970765,
+              "unitRate": 0.0790125,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-E/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-E/standard-unit-rates/?page_size=14",
+              "tagline": "West Midlands · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2967615,
+                  "unitRate": 0.108927,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · East Midlands",
@@ -25000,17 +25084,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29414,
-              "unitRate": 0.07823,
+              "dailyCharge": 0.2941365,
+              "unitRate": 0.078225,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-B/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-B/standard-unit-rates/?page_size=14",
+              "tagline": "East Midlands · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2936535,
+                  "unitRate": 0.1081395,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · North West",
@@ -25026,17 +25131,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29811,
-              "unitRate": 0.07862,
+              "dailyCharge": 0.2981055,
+              "unitRate": 0.078624,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-G/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-G/standard-unit-rates/?page_size=14",
+              "tagline": "North West · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2977905,
+                  "unitRate": 0.1085385,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · North East",
@@ -25052,17 +25178,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29794,
-              "unitRate": 0.07924,
+              "dailyCharge": 0.2979375,
+              "unitRate": 0.0792435,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-F/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-F/standard-unit-rates/?page_size=14",
+              "tagline": "North East · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2977065,
+                  "unitRate": 0.109158,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · Yorkshire",
@@ -25078,17 +25225,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29771,
-              "unitRate": 0.07895,
+              "dailyCharge": 0.2977065,
+              "unitRate": 0.0789495,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-M/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-M/standard-unit-rates/?page_size=14",
+              "tagline": "Yorkshire · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2973285,
+                  "unitRate": 0.108864,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · East of England",
@@ -25104,17 +25272,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29339,
-              "unitRate": 0.07911,
+              "dailyCharge": 0.293391,
+              "unitRate": 0.079107,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-A/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-A/standard-unit-rates/?page_size=14",
+              "tagline": "East of England · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2928135,
+                  "unitRate": 0.1090215,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · South Scotland",
@@ -25130,17 +25319,38 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29886,
-              "unitRate": 0.07871,
+              "dailyCharge": 0.2988615,
+              "unitRate": 0.078708,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-N/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-N/standard-unit-rates/?page_size=14",
+              "tagline": "South Scotland · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2985675,
+                  "unitRate": 0.1086225,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "E.ON Next · South Wales",
@@ -25156,7 +25366,7 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.29958,
+              "dailyCharge": 0.2995755,
               "unitRate": 0.08085,
               "monthlyFee": 0,
               "features": [
@@ -25164,9 +25374,30 @@
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/fxmb2pqc184n/667LCsiyfNWtFpzi5FxmBo/e78d09c12e5ce3a69778e4facbe5698f/Economy_7___10_prices_01_10_26.pdf.pdf",
+          "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-K/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-K/standard-unit-rates/?page_size=14",
+              "tagline": "South Wales · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard gas",
+                  "unit": "kWh",
+                  "dailyCharge": 0.2993445,
+                  "unitRate": 0.1107645,
+                  "monthlyFee": 0,
+                  "features": [
+                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "EDF Energy · London",
@@ -30417,12 +30648,12 @@
       "regions": [
         "Alabama"
       ],
-      "label": "Alabama · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Alabama · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1664,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.168,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30433,12 +30664,12 @@
       "regions": [
         "Alaska"
       ],
-      "label": "Alaska · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Alaska · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.28,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2854,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30449,12 +30680,12 @@
       "regions": [
         "Arizona"
       ],
-      "label": "Arizona · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Arizona · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1492,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1546,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30465,12 +30696,12 @@
       "regions": [
         "Arkansas"
       ],
-      "label": "Arkansas · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Arkansas · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1454,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1384,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30481,12 +30712,12 @@
       "regions": [
         "California"
       ],
-      "label": "California · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "California · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.3086,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.3278,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30497,12 +30728,12 @@
       "regions": [
         "Colorado"
       ],
-      "label": "Colorado · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Colorado · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1788,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1704,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30513,12 +30744,12 @@
       "regions": [
         "Connecticut"
       ],
-      "label": "Connecticut · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Connecticut · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2709,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2526,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30529,12 +30760,12 @@
       "regions": [
         "Delaware"
       ],
-      "label": "Delaware · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Delaware · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1889,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.199,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30545,12 +30776,12 @@
       "regions": [
         "District of Columbia"
       ],
-      "label": "District of Columbia · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "District of Columbia · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2582,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2666,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30561,12 +30792,12 @@
       "regions": [
         "Florida"
       ],
-      "label": "Florida · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Florida · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1474,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1538,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30577,12 +30808,12 @@
       "regions": [
         "Georgia"
       ],
-      "label": "Georgia · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Georgia · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1627,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1511,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30593,12 +30824,12 @@
       "regions": [
         "Hawaii"
       ],
-      "label": "Hawaii · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Hawaii · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.4831,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.4968,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30609,12 +30840,12 @@
       "regions": [
         "Idaho"
       ],
-      "label": "Idaho · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Idaho · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1439,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1325,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30625,12 +30856,12 @@
       "regions": [
         "Illinois"
       ],
-      "label": "Illinois · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Illinois · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1914,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1995,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30641,12 +30872,12 @@
       "regions": [
         "Indiana"
       ],
-      "label": "Indiana · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Indiana · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1705,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1814,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30657,12 +30888,12 @@
       "regions": [
         "Iowa"
       ],
-      "label": "Iowa · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Iowa · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1499,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1445,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30673,12 +30904,12 @@
       "regions": [
         "Kansas"
       ],
-      "label": "Kansas · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Kansas · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1583,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1545,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30689,12 +30920,12 @@
       "regions": [
         "Kentucky"
       ],
-      "label": "Kentucky · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Kentucky · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1354,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1417,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30705,12 +30936,12 @@
       "regions": [
         "Louisiana"
       ],
-      "label": "Louisiana · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Louisiana · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1333,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.135,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30721,12 +30952,12 @@
       "regions": [
         "Maine"
       ],
-      "label": "Maine · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Maine · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.3129,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.3044,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30737,12 +30968,12 @@
       "regions": [
         "Maryland"
       ],
-      "label": "Maryland · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Maryland · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2154,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.222,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30753,12 +30984,12 @@
       "regions": [
         "Massachusetts"
       ],
-      "label": "Massachusetts · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Massachusetts · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.3097,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.3094,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30769,12 +31000,12 @@
       "regions": [
         "Michigan"
       ],
-      "label": "Michigan · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Michigan · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2317,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2284,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30785,12 +31016,12 @@
       "regions": [
         "Minnesota"
       ],
-      "label": "Minnesota · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Minnesota · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1737,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.158,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30801,12 +31032,12 @@
       "regions": [
         "Mississippi"
       ],
-      "label": "Mississippi · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Mississippi · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1447,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1534,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30817,12 +31048,12 @@
       "regions": [
         "Missouri"
       ],
-      "label": "Missouri · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Missouri · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1601,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1346,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30833,12 +31064,12 @@
       "regions": [
         "Montana"
       ],
-      "label": "Montana · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Montana · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1569,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1512,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30849,12 +31080,12 @@
       "regions": [
         "Nebraska"
       ],
-      "label": "Nebraska · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Nebraska · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1387,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1373,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30865,12 +31096,12 @@
       "regions": [
         "Nevada"
       ],
-      "label": "Nevada · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Nevada · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1325,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1377,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30881,12 +31112,12 @@
       "regions": [
         "New Hampshire"
       ],
-      "label": "New Hampshire · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "New Hampshire · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2917,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2924,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30897,12 +31128,12 @@
       "regions": [
         "New Jersey"
       ],
-      "label": "New Jersey · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "New Jersey · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2464,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2336,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30913,12 +31144,12 @@
       "regions": [
         "New Mexico"
       ],
-      "label": "New Mexico · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "New Mexico · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1696,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1615,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30929,12 +31160,12 @@
       "regions": [
         "New York"
       ],
-      "label": "New York · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "New York · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2842,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2859,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30945,12 +31176,12 @@
       "regions": [
         "North Carolina"
       ],
-      "label": "North Carolina · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "North Carolina · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1541,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1677,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30961,12 +31192,12 @@
       "regions": [
         "North Dakota"
       ],
-      "label": "North Dakota · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "North Dakota · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1429,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1342,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30977,12 +31208,12 @@
       "regions": [
         "Ohio"
       ],
-      "label": "Ohio · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Ohio · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1909,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1977,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -30993,12 +31224,12 @@
       "regions": [
         "Oklahoma"
       ],
-      "label": "Oklahoma · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Oklahoma · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1522,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1466,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31009,12 +31240,12 @@
       "regions": [
         "Oregon"
       ],
-      "label": "Oregon · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Oregon · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1573,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1637,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31025,12 +31256,12 @@
       "regions": [
         "Pennsylvania"
       ],
-      "label": "Pennsylvania · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Pennsylvania · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.222,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2214,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31041,12 +31272,12 @@
       "regions": [
         "Rhode Island"
       ],
-      "label": "Rhode Island · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Rhode Island · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2993,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.3422,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31057,12 +31288,12 @@
       "regions": [
         "South Carolina"
       ],
-      "label": "South Carolina · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "South Carolina · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.165,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1695,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31073,12 +31304,12 @@
       "regions": [
         "South Dakota"
       ],
-      "label": "South Dakota · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "South Dakota · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1631,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1575,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31089,12 +31320,12 @@
       "regions": [
         "Tennessee"
       ],
-      "label": "Tennessee · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Tennessee · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1329,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1321,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31105,12 +31336,12 @@
       "regions": [
         "Texas"
       ],
-      "label": "Texas · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Texas · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1591,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1617,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31121,12 +31352,12 @@
       "regions": [
         "Utah"
       ],
-      "label": "Utah · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Utah · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1341,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1278,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31137,12 +31368,12 @@
       "regions": [
         "Vermont"
       ],
-      "label": "Vermont · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Vermont · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.2483,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.2577,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31153,12 +31384,12 @@
       "regions": [
         "Virginia"
       ],
-      "label": "Virginia · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Virginia · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1774,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1789,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31169,12 +31400,12 @@
       "regions": [
         "Washington"
       ],
-      "label": "Washington · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Washington · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.15,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1504,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31185,12 +31416,12 @@
       "regions": [
         "West Virginia"
       ],
-      "label": "West Virginia · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "West Virginia · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1623,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1676,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31201,12 +31432,12 @@
       "regions": [
         "Wisconsin"
       ],
-      "label": "Wisconsin · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Wisconsin · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1942,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1894,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"
@@ -31217,12 +31448,12 @@
       "regions": [
         "Wyoming"
       ],
-      "label": "Wyoming · EIA average residential price, Sep 2026. Actual charges vary by utility.",
+      "label": "Wyoming · EIA average residential price, Oct 2026. Actual charges vary by utility.",
       "source": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "startsAt": "2026-12-21",
-      "reviewBy": "2027-03-21",
-      "unitRate": 0.1496,
+      "reviewBy": "2027-02-28",
+      "unitRate": 0.1575,
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "kWh"

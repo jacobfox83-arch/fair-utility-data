@@ -28,7 +28,7 @@ function boundary(stamp) {
 }
 
 function periods(rows, current) {
-  assert(Array.isArray(rows),'missing Octopus price list');
+  assert(Array.isArray(rows),'missing UK price list');
   const result=new Map();
   for(const row of rows) {
     if(row.payment_method!=='DIRECT_DEBIT') continue;
@@ -47,18 +47,18 @@ function periods(rows, current) {
   return result;
 }
 
-function rateFor(q, table, baseline, day) {
+function rateFor(q, table, baseline, day, planName) {
   const [standing,unit]=table.map(map=>map.get(q.start));
   assert(standing && unit,'need both Direct Debit charges for '+q.start);
   assert.equal(standing.until,unit.until,'mismatched tariff boundaries');
   const old=baseline.plans[0];
-  assert(baseline.plans.length===1 && old.name==='Flexible Octopus' && old.unit==='kWh' &&
-    old.monthlyFee===0 && !old.bands && !old.quoteOnly, 'unexpected Flexible Octopus plan');
+  assert(baseline.plans.length===1 && old.name===planName && old.unit==='kWh' &&
+    old.monthlyFee===0 && !old.bands && !old.quoteOnly, 'unexpected UK tariff');
   const prices={dailyCharge:standing.amount,unitRate:unit.amount};
   for(const [key,amount] of Object.entries(prices)) {
     const prior=old[key];
     assert(Number.isFinite(prior) && prior>0 && amount>0 &&
-      amount>=prior*0.8-1e-12 && amount<=prior*1.2+1e-12, 'unusual Octopus '+key+' change');
+      amount>=prior*0.8-1e-12 && amount<=prior*1.2+1e-12, 'unusual UK '+key+' change');
   }
   const unchanged=old.dailyCharge===prices.dailyCharge && old.unitRate===prices.unitRate &&
     baseline.reviewBy===q.end && baseline.checkedAt;
@@ -71,12 +71,16 @@ function rateFor(q, table, baseline, day) {
 // fetched from the same allowlisted region, fuel and tariff by sourceJobs.
 // Stage all validated future periods but promote only on UK calendar dates.
 export function gbRate(p, day, parts) {
-  assert(Array.isArray(parts) && parts.length===2,'expected two Octopus price lists');
+  return directDebitRate(p,day,parts,'Flexible Octopus');
+}
+
+export function directDebitRate(p, day, parts, planName) {
+  assert(Array.isArray(parts) && parts.length===2,'expected two UK price lists');
   const current=quarter(day);
   const table=parts.map(rows=>periods(rows,current));
   const keys=[...table[0].keys()].sort();
-  assert.deepEqual(keys,[...table[1].keys()].sort(),'incomplete Octopus quarter');
-  assert(keys.length && keys[0]===current.start,'missing current Octopus quarter');
+  assert.deepEqual(keys,[...table[1].keys()].sort(),'incomplete UK quarter');
+  assert(keys.length && keys[0]===current.start,'missing current UK quarter');
   const prior=[p,...(p.nextRates||[])];
   for(const r of prior) {
     assert(!r.checkedAt || r.checkedAt<=day,'cannot roll back a newer verification');
@@ -88,12 +92,12 @@ export function gbRate(p, day, parts) {
   const verified=[];
   for(const [i,start] of keys.entries()) {
     const q=quarter(day,i);
-    assert.equal(start,q.start,'gap in Octopus quarters');
-    if(i>0) assert(table[0].get(keys[i-1]).until===start,'overlapping Octopus quarters');
+    assert.equal(start,q.start,'gap in UK quarters');
+    if(i>0) assert(table[0].get(keys[i-1]).until===start,'overlapping UK quarters');
     // A manually checked change may exceed 20% between quarters. Check a
     // correction against that exact period; a new period against its predecessor.
     const previous=prior.find(r=>r.startsAt===start) || verified.at(-1) || anchor;
-    verified.push(rateFor(q,table,previous,day));
+    verified.push(rateFor(q,table,previous,day,planName));
   }
   const [now,...next]=verified;
   // Retain the original undated base shape when refreshing the same quarter.

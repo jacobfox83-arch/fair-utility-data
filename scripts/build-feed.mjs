@@ -6,6 +6,10 @@ import {sourceJobs,approvedChanges,validateTransition} from './publish-rates.mjs
 import {telecomJobs} from './telecom.mjs';
 import {northAmericaJobs} from './north-america.mjs';
 import {waterJobs} from './water.mjs';
+import {eonJobs} from './eon.mjs';
+import {sampleJobs} from './nz-samples.mjs';
+import {fixedGroups} from './uk-fixed.mjs';
+import {usGroups} from './us-references.mjs';
 import {digest,readDeployment,inherit,replaceRecord,updateTelecom,verifyEia,sourceFailure,requestWindow} from './refresh.mjs';
 
 const root='https://jacobfox83-arch.github.io/fair-utility-data/';
@@ -35,48 +39,63 @@ const {live,oldState}=await readDeployment(get,delay);
 fs.writeFileSync('prior-deployment.json',JSON.stringify(live));
 const changes=approvedChanges(d,local('scripts/approved-rates.json'),dayIn('America/Toronto'));
 results.push(...changes.map(n=>n+' scheduled rate'));
-const state={input:digest(base),sources:{},checks:{}};
+const state={input:digest(base),sources:{},extras:{},checks:{},additional:{},
+ lastRefresh:api?now.toISOString():oldState.lastRefresh??null,
+ publication:process.env.GITHUB_RUN_ID??'local'};
+fs.writeFileSync('prior-state.json',JSON.stringify(oldState));
 const queue=sourceJobs(d,dayIn('Australia/Sydney'),dayIn('Europe/London'),{
  'FortisBC Energy':dayIn('America/Vancouver'),'Liberty New Brunswick':dayIn('America/Moncton')},today);
 queue.push(...telecomJobs(d,{AU:dayIn('Australia/Sydney'),NZ:today}));
 queue.push(...northAmericaJobs(d,{US:dayIn('America/New_York'),CA:dayIn('America/Toronto')}));
 queue.push(...waterJobs(d,{UK:dayIn('Europe/London'),NZ:today}));
-assert(queue.length>=159);
-const total=queue.length;
+queue.push(...eonJobs(d,dayIn('Europe/London')),...sampleJobs(d,today));
+for(const g of fixedGroups(d,dayIn('Europe/London'))){
+ queue.push({day:g.day,urls:[g.url],html:true,members:g.records,apply:(copies,[html])=>g.apply(copies,html)});
+}
+const total=queue.reduce((n,j)=>n+(j.sampleRegion?0:j.members?.length??1),0);
+assert(total>=225);
 const checkBudget=requestWindow();
 let verified=0,retained=0;
 async function update(job){
- const {code,service,p,day}=job;
- const {id,reused}=inherit(job,live,oldState,state);
- if(reused)retained++;
- const prior=reused?oldState.checks?.[id]:undefined;
- if(prior)state.checks[id]=prior;
+ const {day}=job;
+ const checks=job.sampleRegion?state.additional:state.checks;
+ const members=(job.members??[job]).map(m=>{
+   const {id,reused}=inherit(m,live,oldState,state);
+   if(reused)retained++;
+   const prior=reused?(job.sampleRegion?oldState.additional:oldState.checks)?.[id]:undefined;
+   if(prior)checks[id]=prior;
+   return {id,prior,p:m.p,copy:structuredClone(m.p)};
+ });
  if(!api)return;
- const copy=structuredClone(p);
  try{
   const data=[];
   for(const url of job.urls){
     let v;
     for(let n=0;n<2;n++){
       checkBudget();
-      try{v=await read(url,p.aer?{'x-v':'3'}:{},job.html);break;}
+      try{v=await read(url,job.p?.aer?{'x-v':'3'}:{},job.html);break;}
       catch(e){if(n)throw e;await delay(1500);}
     }
     data.push(v);
   }
-  if(service==='internet'||service==='mobile')updateTelecom(job,copy,data);
-  else job.apply(copy,data);
-  if(!isDeepStrictEqual(copy,p)){
-   replaceRecord(p,copy);
-   results.push(id+' as of '+day);
+  if(job.members)job.apply(members.map(m=>m.copy),data);
+  else if(job.service==='internet'||job.service==='mobile')updateTelecom(job,members[0].copy,data);
+  else job.apply(members[0].copy,data);
+  for(const {id,p,copy} of members){
+   if(!isDeepStrictEqual(copy,p)){
+    replaceRecord(p,copy);
+    results.push(id+' as of '+day);
+   }
+   checks[id]={state:'verified',lastRead:day};
+   if(!job.sampleRegion)verified++;
   }
-  state.checks[id]={state:'verified',lastRead:day};
-  verified++;
  }catch(e){
-  const check=state.checks[id]=sourceFailure(job,prior,e);
-  const warning=id+' — '+e.message.split('\n')[0].slice(0,100)+' (last verified '+check.lastRead+')';
-  console.warn('::warning::'+warning);
-  (check.state==='retry'?retries:issues).push(warning);
+  for(const {id,prior,p} of members){
+   const check=checks[id]=sourceFailure({day,p},prior,e);
+   const warning=id+' — '+e.message.split('\n')[0].slice(0,100)+' (last verified '+check.lastRead+')';
+   console.warn('::warning::'+warning);
+   (check.state==='retry'?retries:issues).push(warning);
+  }
   if(e.message==='Supplier request budget exhausted')return;
  }
  await delay(1000);
@@ -93,18 +112,54 @@ for(const entry of eia){
  }
 }
 const usDay=dayIn('America/New_York');
-const checkAnnual=api&&(process.env.GITHUB_EVENT_NAME!=='schedule'||usDay.endsWith('-01')||
+const annualKey='US/energy/2025 EIA household averages';
+const previousAnnual=oldState.additional?.[annualKey];
+if(previousAnnual)state.additional[annualKey]=previousAnnual;
+const checkAnnual=api&&(process.env.GITHUB_EVENT_NAME!=='schedule'||previousAnnual?.state!=='verified'||
+ previousAnnual.lastRead.slice(0,7)!==usDay.slice(0,7)||
  eia.some(({p})=>Date.parse(p.reviewBy)-Date.parse(usDay)<28*86400000));
 const annual=async()=>{
  if(!checkAnnual)return;
  try{
   const count=await verifyEia(eia,usDay);
+  state.additional[annualKey]={state:'verified',lastRead:usDay};
   results.push('Checked '+eia.length+' historical US electricity and gas examples against EIA. Renewed '+count+'.');
  }catch(e){
+  state.additional[annualKey]={state:'review',lastRead:previousAnnual?.lastRead??null,attempt:usDay,reason:'EIA annual check incomplete'};
   const warning='US EIA check failed. Kept previous dates. '+e.message.split('\n').slice(0,2).join(' ').slice(0,180);
   issues.push(warning);console.warn('::warning::'+warning);
  }
 };
+async function refreshReferences(){
+ for(const group of usGroups(d,usDay)){
+  const id='US/reference/'+group.utility,hash=digest(group.records);
+  state.extras[id]=hash;
+  if(oldState.extras?.[id]===hash){
+   const previous=live.benchmarks.filter(b=>b.country==='US'&&b.utility===group.utility);
+   assert.equal(previous.length,group.records.length);
+   group.records.forEach((r,i)=>replaceRecord(r,previous[i]));
+   if(oldState.additional?.[id])state.additional[id]=oldState.additional[id];
+  }
+  const last=state.additional[id];
+  if(!api)continue;
+  const frequency=group.utility==='electricity'?6:28;
+  if(process.env.GITHUB_EVENT_NAME==='schedule'&&last?.state==='verified'&&
+     Date.parse(usDay)-Date.parse(last.lastRead)<frequency*86400000&&
+     group.records.every(r=>Date.parse(r.reviewBy)-Date.parse(usDay)>7*86400000))continue;
+  try{
+   const data=await Promise.all(group.urls.map(url=>read(url,{},true)));
+   const copies=structuredClone(group.records);
+   group.parse(copies,usDay,...data);
+   const count=copies.filter((b,i)=>!isDeepStrictEqual(b,group.records[i])).length;
+   group.records.forEach((r,i)=>replaceRecord(r,copies[i]));
+   state.additional[id]={state:'verified',lastRead:usDay};
+   results.push('Verified 51 US '+group.utility+' references. Updated '+count+'.');
+  }catch(e){
+   state.additional[id]={state:'review',lastRead:last?.lastRead??null,attempt:usDay,reason:'EIA state table unavailable or inconsistent'};
+   issues.push(id+' — '+e.message.split('\n')[0].slice(0,100));
+  }
+ }
+}
 // Different hosts can run concurrently. Rate-limit each source independently.
 const byHost=new Map();
 for(const job of queue){
@@ -114,7 +169,7 @@ for(const job of queue){
 }
 const groups=[...byHost.values()].sort((a,b)=>b.length-a.length);
 async function worker(){while(groups.length)for(const job of groups.shift())await update(job);}
-await Promise.all([annual(),worker(),worker(),worker(),worker()]);
+await Promise.all([annual(),refreshReferences(),worker(),worker(),worker(),worker()]);
 if(retries.length>total*.05)issues.push('More than 5% of supplier checks are unavailable');
 validateTransition(base,d);
 const same=isDeepStrictEqual({...d,updatedAt:live.updatedAt},live);
@@ -133,4 +188,3 @@ const summary=['### FAIR price publication · '+today,
  ...issues.map(x=>'- Needs review '+x)].join('\n')+'\n';
 console.log(summary);
 if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
-if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'issues='+issues.length+'\n');

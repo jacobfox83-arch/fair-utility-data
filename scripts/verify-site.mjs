@@ -9,14 +9,19 @@ const input=JSON.parse(fs.readFileSync('fair-data-v2.json'));
 async function fetchFile(file){
  const res=await fetch(origin+file+'?fair_refresh='+Date.now(),{signal:AbortSignal.timeout(12000)});
  assert(res.ok&&res.headers.get('access-control-allow-origin')==='*',file+' unavailable to FAIR');
- return res.json();
+ return file.endsWith('.html')?res.text():res.json();
 }
 for(let n=0;n<12;n++){
  try {
   const [state,output]=await Promise.all(['rate-state.json','fair-data-v2.json'].map(fetchFile));
   assert.equal(state.input,digest(input));
   assert.equal(state.output,digest(output));
+  if(process.env.GITHUB_RUN_ID)assert.equal(state.publication,process.env.GITHUB_RUN_ID,'Stale publication');
+  assert(state.maintenance?.page,'Missing monitoring report');
+  const status=await fetchFile('status.html');
+  assert.equal(state.maintenance.page,createHash('sha256').update(status).digest('hex'),'Stale status report');
   fs.mkdirSync('site',{recursive:true});
+  fs.writeFileSync('site/status.html',status);
   fs.writeFileSync('site/fair-data-v2.json',JSON.stringify(output,null,2)+'\n');
   fs.writeFileSync('site/rate-state.json',JSON.stringify(state,null,2)+'\n');
   console.log('Published feed verified at '+output.updatedAt);
