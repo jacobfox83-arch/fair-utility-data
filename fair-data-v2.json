@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T21:36:59.189Z",
+  "updatedAt": "2026-12-22T21:40:56.621Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -3257,8 +3257,8 @@
             }
           ],
           "detailedRates": {
-            "checkedAt": "2026-12-22",
-            "reviewBy": "2027-02-10",
+            "checkedAt": "2026-12-23",
+            "reviewBy": "2027-06-30",
             "source": "https://ccc.govt.nz/services/rates-and-valuations/setting-rates-and-valuations/this-years-rates",
             "tagline": "Christchurch council example for a connected home valued at $845,000. Water only.",
             "plans": [
@@ -3308,8 +3308,8 @@
             "water"
           ],
           "source": "https://www.wdc.govt.nz/Council/Council-documents/Fees-and-Charges/Water-Fees",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-02-15",
+          "checkedAt": "2026-12-23",
+          "reviewBy": "2027-06-30",
           "tagline": "Metered use only. Excludes fixed council rates and wastewater.",
           "plans": [
             {
@@ -9824,7 +9824,7 @@
             }
           ],
           "source": "https://www.dodo.com/nbn",
-          "checkedAt": "2026-12-21",
+          "checkedAt": "2026-12-23",
           "reviewBy": "2027-03-21"
         },
         {
