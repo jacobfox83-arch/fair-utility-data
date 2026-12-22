@@ -18,6 +18,7 @@ for(let n=0;n<12;n++){
   assert.equal(state.output,digest(output));
   fs.mkdirSync('site',{recursive:true});
   fs.writeFileSync('site/fair-data-v2.json',JSON.stringify(output,null,2)+'\n');
+  fs.writeFileSync('site/rate-state.json',JSON.stringify(state,null,2)+'\n');
   console.log('Published feed verified at '+output.updatedAt);
   break;
  }catch(e){

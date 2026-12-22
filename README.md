@@ -66,6 +66,14 @@ The app stops displaying expired prices when the local review date ends. New pro
 
 ## Keeping prices available
 
+Every refresh downloads the complete directory. Phones can skip months of updates and do not need to receive each intermediate version. The publisher retries incomplete Pages deployments and keeps a verified result for each unchanged input. A failed source check leaves its prior terms in place up to the original review deadline.
+
+The daily source list covers 159 listings across all five services. In addition to energy, it checks 20 broadband and mobile listings and five dated council or water company tariffs. The [UK updater](scripts/octopus.mjs) matches both Direct Debit charges for each quarter in London time, including clock changes. [Promotion dates](scripts/providers.json) allow a temporary plan to end without removing the normal plans.
+
+A separate [annual data check](scripts/eia.py) reconciles 172 historical US electricity and gas examples against the underlying EIA files on manual refresh, monthly and as review dates approach. Only an exact match can renew the review window. Prices and the visible survey year remain untouched. The 2025 dataset requires a new review before September 2027.
+
+After verifying the public download, a separate history job saves the exact feed, source fingerprints and a verification record to [price-history](https://github.com/jacobfox83-arch/fair-utility-data/tree/price-history) when data changes or a new month begins. Only that job has repository write access. Its code never writes to main. A missing verification record is a reason to investigate the workflow. [GitHub can pause schedules after 60 days without repository activity](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/disable-and-enable-workflows).
+
 The [publication workflow](https://github.com/jacobfox83-arch/fair-utility-data/actions/workflows/check-prices.yml) builds GitHub Pages on main changes, every day at 18:23 UTC and on the first of each month at 05:12 UTC. A manual run also checks suppliers. The build job has read access to the repository. Only the separate deployment job can publish the validated site. It cannot commit to main. Sponsor settings, the privacy page, app-ads.txt and legacy price file are copied unchanged.
 
 The editable file on main supplies the listings and approved terms. The public file at the app URL can include newer rates. The build keeps earlier API results only when the input listing is unchanged. Each published feed has a matching rate-state.json. The source and published fingerprints prevent stale or partial reads. Use the published feed when updating the bundled copy for an app release.
@@ -79,6 +87,7 @@ Before pushing, run the app validator, then run these commands with Node 22 or n
 
 ```sh
 node --test scripts/*.test.mjs
+python3 scripts/eia_test.py
 node scripts/build-feed.mjs
 node scripts/check-prices.mjs --built --gate
 node scripts/check-prices.mjs --built

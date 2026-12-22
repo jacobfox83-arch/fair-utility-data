@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T21:00:49.996Z",
+  "updatedAt": "2026-12-22T21:30:05.361Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -4276,10 +4276,10 @@
               ]
             },
             {
-              "name": "$26 Monthly",
+              "name": "$26 Monthly · Boxing Day",
               "monthlyPrice": 26,
               "features": [
-                "Compare the included minutes and data before choosing a plan."
+                "Available until 10 January 2027. Confirm allowance and eligibility before signing up."
               ]
             },
             {
@@ -4313,7 +4313,74 @@
           ],
           "source": "https://www.2degrees.nz/mobile-plans/prepay?tab-select=monthlyplans",
           "checkedAt": "2026-12-21",
-          "reviewBy": "2027-03-21"
+          "reviewBy": "2027-01-10",
+          "nextRates": [
+            {
+              "plans": [
+                {
+                  "name": "$8 Monthly",
+                  "monthlyPrice": 8,
+                  "features": [
+                    "Compare the included minutes and data before choosing a plan."
+                  ]
+                },
+                {
+                  "name": "$15 Monthly",
+                  "monthlyPrice": 15,
+                  "features": [
+                    "Compare the included minutes and data before choosing a plan."
+                  ]
+                },
+                {
+                  "name": "$20 Monthly",
+                  "monthlyPrice": 20,
+                  "features": [
+                    "Compare the included minutes and data before choosing a plan."
+                  ]
+                },
+                {
+                  "name": "$25 Monthly",
+                  "monthlyPrice": 25,
+                  "features": [
+                    "Compare the included minutes and data before choosing a plan."
+                  ]
+                },
+                {
+                  "name": "$35 Monthly",
+                  "monthlyPrice": 35,
+                  "features": [
+                    "Compare the included minutes and data before choosing a plan."
+                  ]
+                },
+                {
+                  "name": "$45 Monthly",
+                  "monthlyPrice": 45,
+                  "features": [
+                    "Compare the included minutes and data before choosing a plan."
+                  ]
+                },
+                {
+                  "name": "$60 Monthly",
+                  "monthlyPrice": 60,
+                  "features": [
+                    "Compare the included minutes and data before choosing a plan."
+                  ]
+                },
+                {
+                  "name": "$85 Unlimited Monthly",
+                  "monthlyPrice": 85,
+                  "features": [
+                    "Compare the included minutes and data before choosing a plan."
+                  ]
+                }
+              ],
+              "checkedAt": "2026-12-21",
+              "source": "https://www.2degrees.nz/mobile-plans/prepay?tab-select=monthlyplans",
+              "tagline": "Monthly prepay. Check allowances before joining.",
+              "startsAt": "2027-01-11",
+              "reviewBy": "2027-03-21"
+            }
+          ]
         },
         {
           "name": "Skinny Mobile",
@@ -24016,9 +24083,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "London tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24032,8 +24100,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.330783
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24065,9 +24132,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "South Eastern tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24081,8 +24149,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.332883
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24114,9 +24181,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "South Western tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24130,8 +24198,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.328579
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24163,9 +24230,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "Midlands tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24179,8 +24247,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.319955
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24212,9 +24279,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "East Midlands tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24228,8 +24296,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.316531
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24261,9 +24328,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "North Western tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24277,8 +24345,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.328487
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24310,9 +24377,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "Northern tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24326,8 +24394,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.316879
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24359,9 +24426,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "Yorkshire tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24375,8 +24443,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.321083
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24408,9 +24475,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "Eastern tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24424,8 +24492,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.330519
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24457,9 +24524,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "South Scotland tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24473,8 +24541,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.325659
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -24506,9 +24573,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "South Wales tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -24522,8 +24590,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.329179
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         }
@@ -26300,9 +26367,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "London tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26316,8 +26384,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.1113735
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26349,9 +26416,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "South Eastern tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26365,8 +26433,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.11037495
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26398,9 +26465,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "South Western tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26414,8 +26482,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.11107845
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26447,9 +26514,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "Midlands tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26463,8 +26531,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.1089312
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26496,9 +26563,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "East Midlands tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26512,8 +26580,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.1081479
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26545,9 +26612,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "North Western tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26561,8 +26629,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.10853955
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26594,9 +26661,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "Northern tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26610,8 +26678,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.1091622
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26643,9 +26710,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "Yorkshire tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26659,8 +26727,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.10886715
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26692,9 +26759,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "Eastern tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26708,8 +26776,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.1090278
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26741,9 +26808,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "South Scotland tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26757,8 +26825,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.1086267
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         },
@@ -26790,9 +26857,10 @@
           "reviewBy": "2026-12-31",
           "nextRates": [
             {
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
+              "startsAt": "2027-01-01",
               "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-21",
+              "reviewBy": "2027-03-31",
+              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
               "tagline": "South Wales tariff area · Direct Debit. Check your postcode.",
               "plans": [
                 {
@@ -26806,8 +26874,7 @@
                   "monthlyFee": 0,
                   "unitRate": 0.1107666
                 }
-              ],
-              "startsAt": "2027-01-01"
+              ]
             }
           ]
         }

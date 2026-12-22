@@ -1,9 +1,12 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import {createHash} from 'node:crypto';
 import {isDeepStrictEqual} from 'node:util';
 import {setTimeout as delay} from 'node:timers/promises';
 import {sourceJobs,approvedChanges,validateTransition} from './publish-rates.mjs';
+import {telecomJobs} from './telecom.mjs';
+import {northAmericaJobs} from './north-america.mjs';
+import {waterJobs} from './water.mjs';
+import {digest,readDeployment,inherit,replaceRecord,updateTelecom,verifyEia} from './refresh.mjs';
 
 const root='https://jacobfox83-arch.github.io/fair-utility-data/';
 const feed='fair-data-v2.json';
@@ -14,7 +17,6 @@ const api=process.argv.includes('--refresh');
 const now=new Date();
 const dayIn=timeZone=>new Intl.DateTimeFormat('sv-SE',{timeZone}).format(now);
 const today=dayIn('Pacific/Auckland');
-const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const results=[], issues=[];
 const directory='site';
 fs.mkdirSync(directory,{recursive:true});
@@ -27,30 +29,23 @@ const read=async(url,headers={},html=false)=>{
  return html?text:JSON.parse(text);
 };
 const get=path=>read(root+path+'?fair_refresh='+Date.now());
-const live=await get(feed);
+const {live,oldState}=await readDeployment(get,delay);
 fs.writeFileSync('prior-deployment.json',JSON.stringify(live));
-assert.equal(live.schemaVersion,2);
-assert(Number.isFinite(Date.parse(live.updatedAt))&&Date.parse(live.updatedAt)<=Date.now()+86400000);
-const oldState=live.updatedAt==='2026-12-22T20:29:37.911Z'||process.argv.includes('--bootstrap')?null:await get('rate-state.json');
-if(oldState)assert.equal(oldState.output,digest(live),'Wait for Pages to finish serving the previous deployment');
 const changes=approvedChanges(d,local('scripts/approved-rates.json'),dayIn('America/Toronto'));
 results.push(...changes.map(n=>n+' scheduled rate'));
 const state={input:digest(base),sources:{}};
 const queue=sourceJobs(d,dayIn('Australia/Sydney'),dayIn('Europe/London'),{
  'FortisBC Energy':dayIn('America/Vancouver'),'Liberty New Brunswick':dayIn('America/Moncton')},today);
-assert(queue.length>=136);
+queue.push(...telecomJobs(d,{AU:dayIn('Australia/Sydney'),NZ:today}));
+queue.push(...northAmericaJobs(d,{US:dayIn('America/New_York'),CA:dayIn('America/Toronto')}));
+queue.push(...waterJobs(d,{UK:dayIn('Europe/London'),NZ:today}));
+assert(queue.length>=159);
 const total=queue.length;
 let verified=0,retained=0;
 async function update(job){
  const {code,service,p,day}=job;
- const id=[code,service,p.name].join('/');
- const initial=digest(p);
- state.sources[id]=initial;
- const prev=live.providers[code][service].find(x=>x.name===p.name);
- // Only reuse an earlier result while the exact source listing in main is unchanged.
- if(oldState?.sources?.[id]===initial&&prev){
-   Object.assign(p,structuredClone(prev));retained++;
- }
+ const {id,reused}=inherit(job,live,oldState,state);
+ if(reused)retained++;
  if(!api)return;
  const copy=structuredClone(p);
  try{
@@ -63,9 +58,10 @@ async function update(job){
     }
     data.push(v);
   }
-  job.apply(copy,data);
+  if(service==='internet'||service==='mobile')updateTelecom(job,copy,data);
+  else job.apply(copy,data);
   if(!isDeepStrictEqual(copy,p)){
-   Object.assign(p,copy);
+   replaceRecord(p,copy);
    results.push(id+' as of '+day);
   }
   verified++;
@@ -76,7 +72,40 @@ async function update(job){
  }
  await delay(1000);
 }
-for(const j of queue)await update(j);
+const eia=['electricity','gas'].flatMap(service=>d.providers.US[service].filter(p=>p.eia)
+ .map(p=>({p,service,code:'US'})));
+assert.equal(eia.length,172);
+for(const entry of eia){
+ const prev=structuredClone(entry.p);
+ if(inherit(entry,live,oldState,state).reused){
+  const {checkedAt,reviewBy}=entry.p;
+  assert.deepEqual(entry.p,{...prev,checkedAt,reviewBy},'EIA example changed outside the reviewed baseline');
+  retained++;
+ }
+}
+const usDay=dayIn('America/New_York');
+const checkAnnual=api&&(process.env.GITHUB_EVENT_NAME!=='schedule'||usDay.endsWith('-01')||
+ eia.some(({p})=>Date.parse(p.reviewBy)-Date.parse(usDay)<28*86400000));
+const annual=async()=>{
+ if(!checkAnnual)return;
+ try{
+  const count=await verifyEia(eia,usDay);
+  results.push('Checked '+eia.length+' historical US electricity and gas examples against EIA. Renewed '+count+'.');
+ }catch(e){
+  const warning='US EIA check failed. Kept previous dates. '+e.message.split('\n').slice(0,2).join(' ').slice(0,180);
+  issues.push(warning);console.warn('::warning::'+warning);
+ }
+};
+// Different hosts can run concurrently. Rate-limit each source independently.
+const byHost=new Map();
+for(const job of queue){
+ const host=new URL(job.urls[0]).hostname;
+ if(!byHost.has(host))byHost.set(host,[]);
+ byHost.get(host).push(job);
+}
+const groups=[...byHost.values()].sort((a,b)=>b.length-a.length);
+async function worker(){while(groups.length)for(const job of groups.shift())await update(job);}
+await Promise.all([annual(),worker(),worker(),worker(),worker()]);
 validateTransition(base,d);
 const same=isDeepStrictEqual({...d,updatedAt:live.updatedAt},live);
 if(same)d.updatedAt=live.updatedAt;

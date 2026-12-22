@@ -1,9 +1,10 @@
+import {gbRate} from './octopus.mjs';
+export {gbRate};
 import assert from 'node:assert/strict';
 import {isDeepStrictEqual} from 'node:util';
 import {calculate} from './au-prices.mjs';
 
 const datePlus=(day,n)=>new Date(Date.parse(day)+n*86400000).toISOString().slice(0,10);
-const keyDay=(t,zone)=>new Intl.DateTimeFormat('sv-SE',{timeZone:zone}).format(new Date(t));
 const first=(a,b)=>a<b?a:b;
 const gbAreas={'London':'C','South East':'J','South West':'L','West Midlands':'E','East Midlands':'B',
  'North West':'G','North East':'F',Yorkshire:'M','East of England':'A',Scotland:'N',Wales:'K'};
@@ -38,29 +39,6 @@ export function ausRate(p,service,raw,day){
   r.reviewBy=until;
  }
 }
-export function gbRate(p,day,parts){
- const r=p.nextRates?.find(x=>x.startsAt<=day&&x.reviewBy>=day)??p;
- assert(day<=r.reviewBy||!p.nextRates?.length,'new tariff period needs review');
- const plan=r.plans[0];
- assert.equal(plan.name,'Flexible Octopus');
- const match=arr=>{
-  const rows=arr.filter(x=>x.payment_method==='DIRECT_DEBIT'&&keyDay(x.valid_from,'Europe/London')<=day&&
-    (!x.valid_to||day<keyDay(x.valid_to,'Europe/London')));
-  assert.equal(rows.length,1,'expected one current Direct Debit price');
-  const x=rows[0];
-  assert(typeof x.value_inc_vat==='number'&&x.value_inc_vat>0);
-  return x;
- };
- const [standing,unit]=parts.map(match);
- const asGBP=x=>Number((x.value_inc_vat/100).toFixed(9));
- const charges={...plan,dailyCharge:asGBP(standing),unitRate:asGBP(unit)};
- verifyChange(plan,charges);
- const end=[standing,unit].filter(x=>x.valid_to).map(x=>datePlus(keyDay(x.valid_to,'Europe/London'),-1)).sort()[0];
- if(!isDeepStrictEqual(charges,plan)||end&&r.reviewBy>end){
-  Object.assign(plan,charges);r.checkedAt=day;
-  if(end)r.reviewBy=first(r.reviewBy,end);
- }
-}
 export function canadaGas(p,html,day){
  const text=html.replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|\s/g,' ').replace(/ +/g,' ');
  const plan=p.plans[0];
@@ -91,17 +69,25 @@ export function canadaGas(p,html,day){
   assert(p.name==='FortisBC Energy'&&row.slice(3).every(x=>Number(x)>0));
   next.dailyCharge=+row[3];total=+row[4]+Number(row[5])+Number(row[6]);
   next.features=['$'+total.toFixed(3)+'/GJ for gas, delivery, storage and transport plus a daily charge. Approx. 25.5 m³/GJ. Check the conversion on your bill.'];
-  until=datePlus(day,30);
-  if(from<p.checkedAt&&p.reviewBy<day)throw Error('new period needs confirmation');
+  // FortisBC reviews the commodity price quarterly, even when it is unchanged.
+  // Require the published period to cover today before scaling a new rate.
+  const quarter=Math.floor(ix/3);
+  until=new Date(Date.UTC(+year,quarter*3+3,0)).toISOString().slice(0,10);
+  if(until<day&&p.reviewBy<day)throw Error('new period needs confirmation');
  }
  next.unitRate=Number(total.toFixed(4))/25.5;
  assert(Math.abs(next.unitRate/plan.unitRate-1)<=0.20&&next.monthlyFee===plan.monthlyFee);
  assert(next.dailyCharge===plan.dailyCharge||Math.abs(next.dailyCharge/plan.dailyCharge-1)<=0.20);
- if(from>p.checkedAt){
+ if(from>p.checkedAt&&until>=day){
   p.checkedAt=day;p.reviewBy=until;
   p.plans=[next];
   if(liberty)p.tagline='Liberty Utility Gas '+month+' example, before taxes.';
- }else assert(Math.abs(next.unitRate-plan.unitRate)<1e-8&&next.dailyCharge===plan.dailyCharge,'unexpected revision');
+ }else {
+  assert(Math.abs(next.unitRate-plan.unitRate)<1e-8&&next.dailyCharge===plan.dailyCharge,'unexpected revision');
+  if(until>p.reviewBy&&from<=day&&p.reviewBy<=datePlus(day,7)){
+    p.checkedAt=day;p.reviewBy=until;
+  }
+ }
 }
 export function nzSubscription(p,html,day){
  const text=html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|\s/g,' ').replace(/ +/g,' ');
@@ -191,7 +177,9 @@ export function validateTransition(base,d){
  for(const k of Object.keys(base))if(k!=='providers'&&k!=='updatedAt')assert.deepEqual(d[k],base[k],k);
  for(const [code,services] of Object.entries(base.providers)){
   for(const [service,rows] of Object.entries(services)){
-   const signatures=list=>list.map(p=>[p.name,p.regions,p.supplies,p.plans.length]);
+   const signatures=list=>list.map(p=>[p.name,p.regions,p.supplies,
+    code==='NZ'&&service==='mobile'&&p.name==='2degrees'?
+       p.plans.filter(plan=>plan.name!=='$26 Monthly · Boxing Day').length:p.plans.length]);
    assert.deepEqual(signatures(d.providers[code][service]),signatures(rows));
   }
  }

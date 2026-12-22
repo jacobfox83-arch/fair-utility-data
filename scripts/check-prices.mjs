@@ -117,7 +117,9 @@ if(gate){
   assert(Date.parse(directory.updatedAt)>=Date.parse(prior.updatedAt),'stale timestamp');
 }
 const named=JSON.parse(fs.readFileSync('scripts/providers.json','utf8'));
-for(const [code,service,name,minimum,regions] of named){
+for(const [code,service,name,baseline,regions,change] of named){
+  if(change)assert(validDate(change.after)&&Number.isInteger(change.minimum)&&change.minimum>0);
+  const minimum=change&&today>change.after?change.minimum:baseline;
   for(const region of regions){
     const count=cards.get(JSON.stringify([code,service,name,region]))??0;
     if(count<minimum){
