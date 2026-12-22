@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T20:29:37.911Z",
+  "updatedAt": "2026-12-22T20:54:01.483Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -2570,7 +2570,7 @@
         },
         {
           "name": "Nova Energy",
-          "website": "https://www.novaenergy.co.nz/help-advice/billing-payments/what-are-your-energy-rates",
+          "website": "https://www.novaenergy.co.nz/join",
           "regions": [
             "Auckland",
             "Waikato",
@@ -2579,13 +2579,13 @@
             "Manawatū-Whanganui",
             "Hawke's Bay"
           ],
-          "tagline": "Check your address, network and meter setup for current rates.",
+          "tagline": "Prices depend on your meter and supply address. Check your Nova rate online.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "Address and meter quote",
               "quoteOnly": true,
               "features": [
                 "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
@@ -2597,7 +2597,7 @@
       "gas": [
         {
           "name": "Genesis Energy",
-          "website": "https://www.genesisenergy.co.nz/for-home/products/natural-gas",
+          "website": "https://www.genesisenergy.co.nz/join",
           "regions": [
             "Auckland",
             "Waikato",
@@ -2607,23 +2607,23 @@
             "Hawke's Bay",
             "Wellington"
           ],
-          "tagline": "Check for a piped gas connection at your address.",
+          "tagline": "Piped gas prices depend on your network and meter. Existing connections only.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "Piped gas · enter address",
               "quoteOnly": true,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "Choose power and gas for an existing connection. Compare the daily charge and price per kWh with any eligible bundle credit."
               ]
             }
           ]
         },
         {
           "name": "Mercury",
-          "website": "https://www.mercury.co.nz/electricity",
+          "website": "https://www.mercury.co.nz/gas",
           "regions": [
             "Auckland",
             "Waikato",
@@ -2633,23 +2633,23 @@
             "Hawke's Bay",
             "Wellington"
           ],
-          "tagline": "Check for a piped gas connection at your address.",
+          "tagline": "Enter your address to see piped gas options and local rates.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "Piped gas · address quote",
               "quoteOnly": true,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "Choose Get electricity and gas. Check whether the daily dual fuel discount is included in the quoted charges."
               ]
             }
           ]
         },
         {
           "name": "Contact Energy",
-          "website": "https://contact.co.nz/personal/gas/piped-gas",
+          "website": "https://journey.contact.co.nz/residential/find-a-plan",
           "regions": [
             "Auckland",
             "Waikato",
@@ -2659,23 +2659,23 @@
             "Hawke's Bay",
             "Wellington"
           ],
-          "tagline": "Check for a piped gas connection at your address.",
+          "tagline": "Piped gas plans appear for eligible addresses. Select gas to see your rates.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "Piped gas · enter address",
               "quoteOnly": true,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "Check the gas daily fee and usage rate separately from electricity or broadband charges."
               ]
             }
           ]
         },
         {
           "name": "Nova Energy",
-          "website": "https://www.novaenergy.co.nz/help-advice/billing-payments/what-are-your-energy-rates",
+          "website": "https://www.novaenergy.co.nz/join",
           "regions": [
             "Auckland",
             "Waikato",
@@ -2684,67 +2684,67 @@
             "Manawatū-Whanganui",
             "Hawke's Bay"
           ],
-          "tagline": "Check for a piped gas connection at your address.",
+          "tagline": "Enter your address for gas rates based on your network and meter.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "Natural gas · address quote",
               "quoteOnly": true,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "Compare the Natural Gas plan with Multisaver if you have another eligible service at the same address."
               ]
             }
           ]
         },
         {
           "name": "Rockgas · Christchurch",
-          "website": "https://rockgas.co.nz/christchurch/",
+          "website": "https://rockgas.co.nz/lpg-price-enquiry/",
           "regions": [
             "Canterbury"
           ],
-          "tagline": "Christchurch area. Check cylinder delivery, rental and refill charges.",
+          "tagline": "Christchurch delivery costs depend on your address. Request a home LPG price.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Bottled LPG",
+              "name": "45 kg LPG · delivery quote",
               "quoteOnly": true,
               "features": [
-                "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
+                "Select Home to request a price by email or phone. Ask for the refill, cylinder rental and any delivery or fuel charges."
               ]
             }
           ]
         },
         {
           "name": "Rockgas · Invercargill",
-          "website": "https://rockgas.co.nz/invercargill/",
+          "website": "https://rockgas.co.nz/lpg-price-enquiry/",
           "regions": [
             "Southland"
           ],
-          "tagline": "Invercargill area. Check cylinder delivery, rental and refill charges.",
+          "tagline": "Invercargill delivery costs depend on your address. Request a home LPG price.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Bottled LPG",
+              "name": "45 kg LPG · delivery quote",
               "quoteOnly": true,
               "features": [
-                "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
+                "Select Home to request a price by email or phone. Ask for the refill, cylinder rental and any delivery or fuel charges."
               ]
             }
           ]
         },
         {
           "name": "ELGAS · Dunedin",
-          "website": "https://www.elgas.co.nz/stockist/nz/dunedin-nz-lpg-gas-suppliers/",
+          "website": "https://secure.elgas.co.nz/get-connected/",
           "regions": [
             "Otago"
           ],
-          "tagline": "Dunedin area. Check cylinder delivery, rental and refill charges.",
+          "tagline": "Dunedin LPG prices vary by delivery address. Check your 45 kg bottle price.",
           "supplies": [
             "gas"
           ],
@@ -2753,87 +2753,87 @@
               "name": "Bottled LPG",
               "quoteOnly": true,
               "features": [
-                "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
+                "Enter your delivery address or call 0800 435 427. Check the regular refill price after any credits and the annual fee per cylinder."
               ]
             }
           ]
         },
         {
           "name": "ELGAS · Nelson",
-          "website": "https://www.elgas.co.nz/stockist/nz/nelson-nz-lpg-gas-suppliers/",
+          "website": "https://secure.elgas.co.nz/get-connected/",
           "regions": [
             "Nelson-Marlborough"
           ],
-          "tagline": "Nelson area. Check cylinder delivery, rental and refill charges.",
+          "tagline": "Nelson LPG prices vary by delivery address. Check your 45 kg bottle price.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Bottled LPG",
+              "name": "45 kg LPG · address quote",
               "quoteOnly": true,
               "features": [
-                "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
+                "Enter your delivery address or call 0800 435 427. Check the regular refill price after any credits and the annual fee per cylinder."
               ]
             }
           ]
         },
         {
           "name": "ELGAS · Greymouth",
-          "website": "https://www.elgas.co.nz/stockist/nz/greymouth-nz-lpg-gas-suppliers/",
+          "website": "https://secure.elgas.co.nz/get-connected/",
           "regions": [
             "West Coast"
           ],
-          "tagline": "Greymouth area. Check cylinder delivery, rental and refill charges.",
+          "tagline": "Greymouth LPG prices vary by delivery address. Check your 45 kg bottle price.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Bottled LPG",
+              "name": "45 kg LPG · address quote",
               "quoteOnly": true,
               "features": [
-                "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
+                "Enter your delivery address or call 0800 435 427. Check the regular refill price after any credits and the annual fee per cylinder."
               ]
             }
           ]
         },
         {
           "name": "ELGAS · Whangārei",
-          "website": "https://www.elgas.co.nz/stockist/north-island/whangarei-nz-lpg-gas-suppliers/",
+          "website": "https://secure.elgas.co.nz/get-connected/",
           "regions": [
             "Northland"
           ],
-          "tagline": "Whangārei area. Check cylinder delivery, rental and refill charges.",
+          "tagline": "Whangārei LPG prices vary by delivery address. Check your 45 kg bottle price.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Bottled LPG",
+              "name": "45 kg LPG · address quote",
               "quoteOnly": true,
               "features": [
-                "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
+                "Enter your delivery address or call 0800 435 427. Check the regular refill price after any credits and the annual fee per cylinder."
               ]
             }
           ]
         },
         {
           "name": "ELGAS · Gisborne",
-          "website": "https://www.elgas.co.nz/stockist/north-island/gisborne-nz-lpg-gas-suppliers/",
+          "website": "https://secure.elgas.co.nz/get-connected/",
           "regions": [
             "Gisborne"
           ],
-          "tagline": "Gisborne area. Check cylinder delivery, rental and refill charges.",
+          "tagline": "Gisborne LPG prices vary by delivery address. Check your 45 kg bottle price.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Bottled LPG",
+              "name": "45 kg LPG · address quote",
               "quoteOnly": true,
               "features": [
-                "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
+                "Enter your delivery address or call 0800 435 427. Check the regular refill price after any credits and the annual fee per cylinder."
               ]
             }
           ]
@@ -2957,6 +2957,222 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Rockgas · Nelson",
+          "regions": [
+            "Nelson-Marlborough"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "website": "https://rockgasnelson.co.nz/get-connected/",
+          "source": "https://rockgasnelson.co.nz/wp-content/uploads/2026/08/2026-Rockgas-Domestic-App-form.pdf",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-10",
+          "tagline": "Nelson and Marlborough household example. Confirm the current price for your address.",
+          "plans": [
+            {
+              "name": "45 kg LPG · $198 per bottle",
+              "unit": "kWh",
+              "unitRate": 0.32326530612244897,
+              "dailyCharge": 0,
+              "monthlyFee": 13.333333333333334,
+              "features": [
+                "2026 domestic application form. Initial price includes GST. Annual rental is $80 per cylinder.",
+                "Monthly average for two rented cylinders at about 612.5 kWh per refill. Payment dates and actual costs vary."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Piped gas guide · Auckland",
+          "regions": [
+            "Auckland"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "website": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "tagline": "EECA area estimate, including GST. No retailer is named.",
+          "source": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-02-15",
+          "plans": [
+            {
+              "name": "Area example · Feb 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "dailyCharge": 2.10358,
+              "unitRate": 0.12765,
+              "features": [
+                "EECA reference for the Vector area. Actual charges depend on address, retailer and plan.",
+                "Applies to piped natural gas only. Excludes bottled LPG."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Piped gas guide · Wellington",
+          "regions": [
+            "Wellington"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "website": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "tagline": "EECA area estimate, including GST. No retailer is named.",
+          "source": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-02-15",
+          "plans": [
+            {
+              "name": "Area example · Feb 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "dailyCharge": 2.03688,
+              "unitRate": 0.13915,
+              "features": [
+                "EECA reference for the Wellington Electricity area. Actual charges depend on address, retailer and plan.",
+                "Applies to piped natural gas only. Excludes bottled LPG."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Piped gas guide · Waikato",
+          "regions": [
+            "Waikato"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "website": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "tagline": "EECA area estimate, including GST. No retailer is named.",
+          "source": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-02-15",
+          "plans": [
+            {
+              "name": "Area example · Feb 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "dailyCharge": 1.74938,
+              "unitRate": 0.1518,
+              "features": [
+                "EECA reference for the WEL Networks area. Actual charges depend on address, retailer and plan.",
+                "Applies to piped natural gas only. Excludes bottled LPG."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Piped gas guide · Bay of Plenty",
+          "regions": [
+            "Bay of Plenty"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "website": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "tagline": "EECA area estimate, including GST. No retailer is named.",
+          "source": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-02-15",
+          "plans": [
+            {
+              "name": "Area example · Feb 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "dailyCharge": 1.74938,
+              "unitRate": 0.1518,
+              "features": [
+                "EECA reference for the Powerco area. Actual charges depend on address, retailer and plan.",
+                "Applies to piped natural gas only. Excludes bottled LPG."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Piped gas guide · Manawatū-Whanganui",
+          "regions": [
+            "Manawatū-Whanganui"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "website": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "tagline": "EECA area estimate, including GST. No retailer is named.",
+          "source": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-02-15",
+          "plans": [
+            {
+              "name": "Area example · Feb 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "dailyCharge": 1.74938,
+              "unitRate": 0.1518,
+              "features": [
+                "EECA reference for the Powerco area. Actual charges depend on address, retailer and plan.",
+                "Applies to piped natural gas only. Excludes bottled LPG."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Piped gas guide · Taranaki",
+          "regions": [
+            "Taranaki"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "website": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "tagline": "EECA area estimate, including GST. No retailer is named.",
+          "source": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-02-15",
+          "plans": [
+            {
+              "name": "Area example · Feb 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "dailyCharge": 1.74938,
+              "unitRate": 0.1518,
+              "features": [
+                "EECA reference for the Powerco area. Actual charges depend on address, retailer and plan.",
+                "Applies to piped natural gas only. Excludes bottled LPG."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Piped gas guide · Hawke's Bay",
+          "regions": [
+            "Hawke's Bay"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "website": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "tagline": "EECA area estimate, including GST. No retailer is named.",
+          "source": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/resources/methane_plans/output/selected_methane_plan_tariffs_by_edb_gst_inclusive.csv",
+          "checkedAt": "2026-12-21",
+          "reviewBy": "2027-02-15",
+          "plans": [
+            {
+              "name": "Area example · Feb 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "dailyCharge": 2.13003,
+              "unitRate": 0.12995,
+              "features": [
+                "EECA reference for the Unison area. Actual charges depend on address, retailer and plan.",
+                "Applies to piped natural gas only. Excludes bottled LPG."
+              ]
+            }
+          ]
         }
       ],
       "water": [
@@ -3055,36 +3271,6 @@
               }
             ]
           }
-        },
-        {
-          "name": "Council Water Supply",
-          "website": "lgnz.co.nz",
-          "regions": [
-            "Waikato",
-            "Bay of Plenty",
-            "Otago",
-            "Hawke's Bay",
-            "Northland",
-            "Taranaki",
-            "Southland",
-            "Nelson-Marlborough",
-            "West Coast",
-            "Gisborne",
-            "Manawatū-Whanganui"
-          ],
-          "tagline": "Use the water authority named on your local rates assessment.",
-          "supplies": [
-            "water"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "If water is included in property rates, use the annual water and wastewater amounts divided by 12. Avoid adding charges twice."
-              ]
-            }
-          ]
         },
         {
           "name": "Tauranga City Council",
@@ -3518,7 +3704,8 @@
               "name": "Fibre Starter",
               "monthlyPrice": 70,
               "features": [
-                "Unlimited data. Supply your own modem or pay a rental charge."
+                "Unlimited data. Supply your own modem or pay a rental charge.",
+                "Orcon directs new home broadband customers to 2degrees."
               ],
               "connType": "fibre"
             }
@@ -3690,39 +3877,6 @@
           "source": "https://one.nz/_document/20261220222826/?id=00000197-76c9-dab0-afbf-ffd9aaea0000#page=8",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-02-15"
-        },
-        {
-          "name": "Orcon",
-          "website": "https://www.orcon.net.nz/broadband",
-          "regions": [
-            "Auckland",
-            "Wellington",
-            "Canterbury",
-            "Waikato",
-            "Bay of Plenty",
-            "Manawatū-Whanganui",
-            "Otago",
-            "Hawke's Bay",
-            "Northland",
-            "Taranaki",
-            "Southland",
-            "Nelson-Marlborough",
-            "West Coast",
-            "Gisborne"
-          ],
-          "tagline": "Check plans and connection speeds at your service address.",
-          "supplies": [
-            "internet"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Enter your address with the provider. Check the price after promotions, minimum term, installation and equipment costs."
-              ]
-            }
-          ]
         },
         {
           "name": "Slingshot",
@@ -5031,7 +5185,7 @@
         },
         {
           "name": "Origin Energy · NSW",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "New South Wales"
           ],
@@ -5066,7 +5220,7 @@
         },
         {
           "name": "Origin Energy · VIC",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "Victoria"
           ],
@@ -5101,7 +5255,7 @@
         },
         {
           "name": "Origin Energy · QLD",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "Queensland"
           ],
@@ -5136,7 +5290,7 @@
         },
         {
           "name": "Origin Energy · Ergon",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "QLD · Ergon"
           ],
@@ -5171,7 +5325,7 @@
         },
         {
           "name": "Origin Energy · ACT",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "ACT"
           ],
@@ -5206,7 +5360,7 @@
         },
         {
           "name": "Origin Energy · SA",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "South Australia"
           ],
@@ -6436,7 +6590,7 @@
         },
         {
           "name": "Origin Energy · AusNet",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "VIC · AusNet"
           ],
@@ -6471,7 +6625,7 @@
         },
         {
           "name": "Origin Energy · Endeavour",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "NSW · Endeavour"
           ],
@@ -6506,7 +6660,7 @@
         },
         {
           "name": "Origin Energy · Essential",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "NSW · Essential Energy"
           ],
@@ -6541,7 +6695,7 @@
         },
         {
           "name": "Origin Energy · Jemena",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "VIC · Jemena"
           ],
@@ -6576,7 +6730,7 @@
         },
         {
           "name": "Origin Energy · Powercor",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "VIC · Powercor"
           ],
@@ -6611,7 +6765,7 @@
         },
         {
           "name": "Origin Energy · United",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "VIC · United Energy"
           ],
@@ -7296,20 +7450,20 @@
       "gas": [
         {
           "name": "ELGAS · Darwin",
-          "website": "https://www.elgas.com.au/stockist/nt/elgas-darwin/",
+          "website": "https://secure.elgas.com.au/get-connected/",
           "regions": [
             "Northern Territory"
           ],
-          "tagline": "Darwin area. Check cylinder delivery and refill costs.",
+          "tagline": "Darwin LPG prices vary by delivery address. Check your 45 kg bottle price.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "LPG · local delivery quote",
+              "name": "45 kg LPG · address quote",
               "quoteOnly": true,
               "features": [
-                "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
+                "Enter your delivery address or call 131 161. Ask for the ongoing refill price, annual service fee and any delivery charges."
               ]
             }
           ]
@@ -7571,7 +7725,7 @@
         },
         {
           "name": "Origin Energy · NSW",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "New South Wales",
             "NSW · Endeavour",
@@ -7630,7 +7784,7 @@
         },
         {
           "name": "Origin Energy · VIC",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "Victoria",
             "VIC · Powercor",
@@ -7691,7 +7845,7 @@
         },
         {
           "name": "Origin Energy · QLD",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "Queensland",
             "QLD · Ergon"
@@ -7749,7 +7903,7 @@
         },
         {
           "name": "Origin Energy · SA",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "South Australia"
           ],
@@ -7802,7 +7956,7 @@
         },
         {
           "name": "Origin Energy · ACT",
-          "website": "https://www.originenergy.com.au/electricity-gas/plans/",
+          "website": "https://www.originenergy.com.au/",
           "regions": [
             "ACT"
           ],
@@ -11900,26 +12054,6 @@
           }
         },
         {
-          "name": "NorthWestern Energy",
-          "website": "https://www.northwesternenergy.com/billing-payment/rates-tariffs",
-          "regions": [
-            "Nebraska"
-          ],
-          "tagline": "Confirm your service territory and the rate code on your bill.",
-          "supplies": [
-            "electricity"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
-              ]
-            }
-          ]
-        },
-        {
           "name": "NorthWestern Energy · MT",
           "website": "https://www.northwesternenergy.com/billing-payment/rates-tariffs",
           "regions": [
@@ -11988,32 +12122,6 @@
             "sales": 583439,
             "revenue": 77894000
           }
-        },
-        {
-          "name": "Tennessee Valley Authority",
-          "website": "https://www.tva.com/energy/understanding-your-power-bill",
-          "regions": [
-            "Tennessee",
-            "Kentucky",
-            "Alabama",
-            "Mississippi",
-            "Georgia",
-            "Virginia",
-            "North Carolina"
-          ],
-          "tagline": "TVA supplies local power companies. Check the retail distributor on your bill.",
-          "supplies": [
-            "electricity"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
-              ]
-            }
-          ]
         },
         {
           "name": "Delmarva Power · DE",
@@ -12636,7 +12744,7 @@
           "regions": [
             "Tennessee"
           ],
-          "tagline": "TN · 2025 household average. Current electricity rates vary.",
+          "tagline": "TVA local distributor · 2025 household average. Current rates vary.",
           "source": "https://www.eia.gov/electricity/data/eia861/",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-03-21",
@@ -12657,7 +12765,8 @@
               "unit": "kWh",
               "features": [
                 "2025 bundled residential sales, EIA-861 · Nashville Electric Service (13216).",
-                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address."
+                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address.",
+                "Tennessee Valley Authority (TVA) supplies wholesale power. This estimate uses the local utility’s residential sales."
               ]
             }
           ]
@@ -12671,7 +12780,7 @@
           "regions": [
             "Tennessee"
           ],
-          "tagline": "TN · 2025 household average. Current electricity rates vary.",
+          "tagline": "TVA local distributor · 2025 household average. Current rates vary.",
           "source": "https://www.eia.gov/electricity/data/eia861/",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-03-21",
@@ -12692,7 +12801,8 @@
               "unit": "kWh",
               "features": [
                 "2025 bundled residential sales, EIA-861 · Knoxville Utilities Board (10421).",
-                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address."
+                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address.",
+                "Tennessee Valley Authority (TVA) supplies wholesale power. This estimate uses the local utility’s residential sales."
               ]
             }
           ]
@@ -12741,7 +12851,7 @@
           "regions": [
             "Georgia"
           ],
-          "tagline": "GA · 2025 household average. Current electricity rates vary.",
+          "tagline": "TVA local distributor · 2025 household average. Current rates vary.",
           "source": "https://www.eia.gov/electricity/data/eia861/",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-03-21",
@@ -12762,7 +12872,8 @@
               "unit": "kWh",
               "features": [
                 "2025 bundled residential sales, EIA-861 · Blue Ridge Mountain EMC - (GA) (1891).",
-                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address."
+                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address.",
+                "Tennessee Valley Authority (TVA) supplies wholesale power. This estimate uses the local utility’s residential sales."
               ]
             }
           ]
@@ -12776,7 +12887,7 @@
           "regions": [
             "Virginia"
           ],
-          "tagline": "VA · 2025 household average. Current electricity rates vary.",
+          "tagline": "TVA local distributor · 2025 household average. Current rates vary.",
           "source": "https://www.eia.gov/electricity/data/eia861/",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-03-21",
@@ -12797,7 +12908,8 @@
               "unit": "kWh",
               "features": [
                 "2025 bundled residential sales, EIA-861 · Bristol Virginia Utilities (2248).",
-                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address."
+                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address.",
+                "Tennessee Valley Authority (TVA) supplies wholesale power. This estimate uses the local utility’s residential sales."
               ]
             }
           ]
@@ -12811,7 +12923,7 @@
           "regions": [
             "Mississippi"
           ],
-          "tagline": "MS · 2025 household average. Current electricity rates vary.",
+          "tagline": "TVA local distributor · 2025 household average. Current rates vary.",
           "source": "https://www.eia.gov/electricity/data/eia861/",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-03-21",
@@ -12832,7 +12944,8 @@
               "unit": "kWh",
               "features": [
                 "2025 bundled residential sales, EIA-861 · City of Tupelo - (MS) (19273).",
-                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address."
+                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address.",
+                "Tennessee Valley Authority (TVA) supplies wholesale power. This estimate uses the local utility’s residential sales."
               ]
             }
           ]
@@ -12846,7 +12959,7 @@
           "regions": [
             "Alabama"
           ],
-          "tagline": "AL · 2025 household average. Current electricity rates vary.",
+          "tagline": "TVA local distributor · 2025 household average. Current rates vary.",
           "source": "https://www.eia.gov/electricity/data/eia861/",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-03-21",
@@ -12867,7 +12980,8 @@
               "unit": "kWh",
               "features": [
                 "2025 bundled residential sales, EIA-861 · City of Huntsville - (AL) (9094).",
-                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address."
+                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address.",
+                "Tennessee Valley Authority (TVA) supplies wholesale power. This estimate uses the local utility’s residential sales."
               ]
             }
           ]
@@ -12881,7 +12995,7 @@
           "regions": [
             "North Carolina"
           ],
-          "tagline": "NC · 2025 household average. Current electricity rates vary.",
+          "tagline": "TVA local distributor · 2025 household average. Current rates vary.",
           "source": "https://www.eia.gov/electricity/data/eia861/",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-03-21",
@@ -12902,7 +13016,8 @@
               "unit": "kWh",
               "features": [
                 "2025 bundled residential sales, EIA-861 · Town of Murphy - (NC) (40441).",
-                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address."
+                "Average revenue per unit, including fixed amounts. Scaled to your usage. Check current tariffs for your address.",
+                "Tennessee Valley Authority (TVA) supplies wholesale power. This estimate uses the local utility’s residential sales."
               ]
             }
           ]
@@ -13151,6 +13266,42 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Bowling Green Municipal Utilities",
+          "regions": [
+            "Kentucky"
+          ],
+          "supplies": [
+            "electricity"
+          ],
+          "website": "https://www.tva.com/energy/public-power-partnerships/local-power-companies/lpc/bowling-green-municipal-utilities",
+          "source": "https://www.eia.gov/electricity/data/eia861/",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-03-21",
+          "eia": {
+            "year": 2025,
+            "id": 2056,
+            "state": "KY",
+            "service": "Bundled",
+            "sales": 298026,
+            "revenue": 36202000
+          },
+          "plans": [
+            {
+              "name": "2025 average · estimate",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
+              "unitRate": 0.1214726,
+              "unit": "kWh",
+              "features": [
+                "2025 bundled residential sales, EIA-861 · City of Bowling Green - (KY) (2056).",
+                "Average revenue per unit includes fixed charges. Actual rates vary by address.",
+                "Tennessee Valley Authority (TVA) supplies wholesale power. This estimate uses the local utility’s residential sales."
+              ]
+            }
+          ],
+          "tagline": "TVA local distributor · 2025 household average. Current rates vary."
         }
       ],
       "gas": [
@@ -14751,19 +14902,48 @@
           "regions": [
             "Georgia"
           ],
-          "tagline": "Confirm your service territory and the rate code on your bill.",
+          "tagline": "Atlanta Gas Light delivers the gas. Examples include December delivery and a retail supplier.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Fuel Georgia · 12 months",
+              "unitRate": 0.59,
+              "unit": "therms",
+              "dailyCharge": 0,
+              "monthlyFee": 63.47,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "December 2026 PSC example with $57.47 delivery at a 1.30 capacity factor. Delivery varies by home and month.",
+                "Fixed supply plus $6.00/month service at the highest listed fee. Early exit $200. Excludes taxes."
+              ]
+            },
+            {
+              "name": "Gas South · 12 months",
+              "unitRate": 0.65,
+              "unit": "therms",
+              "dailyCharge": 0,
+              "monthlyFee": 67.42,
+              "features": [
+                "December 2026 PSC example with $57.47 delivery at a 1.30 capacity factor. Delivery varies by home and month.",
+                "Fixed supply plus $9.95/month service at the highest listed fee. Early exit $150. Excludes taxes."
+              ]
+            },
+            {
+              "name": "Georgia Natural Gas · 12 months",
+              "unitRate": 0.699,
+              "unit": "therms",
+              "dailyCharge": 0,
+              "monthlyFee": 66.46,
+              "features": [
+                "December 2026 PSC example with $57.47 delivery at a 1.30 capacity factor. Delivery varies by home and month.",
+                "Fixed supply plus $8.99/month service at the highest listed fee. Early exit up to $100. Excludes taxes."
               ]
             }
-          ]
+          ],
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2026-12-31",
+          "source": "https://psc.ga.gov/site/assets/files/9809/december_2026_fixed_pricing.pdf"
         },
         {
           "name": "Dominion Energy South Carolina",
@@ -15880,7 +16060,7 @@
           "supplies": [
             "gas"
           ],
-          "website": "https://www.eia.gov/naturalgas/ngqs/",
+          "website": "https://www.northwesternenergy.com/billing-payment/rates-tariffs",
           "regions": [
             "Nebraska"
           ],
@@ -16359,136 +16539,6 @@
         }
       ],
       "water": [
-        {
-          "name": "American Water Works",
-          "website": "amwater.com",
-          "regions": [
-            "New Jersey",
-            "Pennsylvania",
-            "Missouri",
-            "Illinois",
-            "Indiana",
-            "California",
-            "Virginia",
-            "West Virginia",
-            "Maryland",
-            "Iowa",
-            "Tennessee",
-            "Kentucky",
-            "New York",
-            "Georgia"
-          ],
-          "tagline": "Choose your state and water district to find the applicable tariff.",
-          "supplies": [
-            "water"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Aqua",
-          "website": "https://www.aquawater.com/customers/water-rates",
-          "regions": [
-            "Pennsylvania",
-            "Ohio",
-            "Illinois",
-            "Texas",
-            "North Carolina",
-            "Virginia",
-            "New Jersey",
-            "Indiana"
-          ],
-          "tagline": "Choose your state, service company and district for residential rates.",
-          "supplies": [
-            "water"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Municipal Water (City)",
-          "website": "N/A — contact your city",
-          "regions": [
-            "Alabama",
-            "Alaska",
-            "Arizona",
-            "Arkansas",
-            "California",
-            "Colorado",
-            "Connecticut",
-            "Delaware",
-            "District of Columbia",
-            "Florida",
-            "Georgia",
-            "Hawaii",
-            "Idaho",
-            "Illinois",
-            "Indiana",
-            "Iowa",
-            "Kansas",
-            "Kentucky",
-            "Louisiana",
-            "Maine",
-            "Maryland",
-            "Massachusetts",
-            "Michigan",
-            "Minnesota",
-            "Mississippi",
-            "Missouri",
-            "Montana",
-            "Nebraska",
-            "Nevada",
-            "New Hampshire",
-            "New Jersey",
-            "New Mexico",
-            "New York",
-            "North Carolina",
-            "North Dakota",
-            "Ohio",
-            "Oklahoma",
-            "Oregon",
-            "Pennsylvania",
-            "Rhode Island",
-            "South Carolina",
-            "South Dakota",
-            "Tennessee",
-            "Texas",
-            "Utah",
-            "Vermont",
-            "Virginia",
-            "Washington",
-            "West Virginia",
-            "Wisconsin",
-            "Wyoming"
-          ],
-          "tagline": "Check the utility or municipal department shown on your water bill.",
-          "supplies": [
-            "water"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
-              ]
-            }
-          ]
-        },
         {
           "name": "LADWP",
           "website": "ladwp.com",
@@ -19803,6 +19853,749 @@
               }
             ]
           }
+        },
+        {
+          "name": "Aqua Ohio – Massillon",
+          "website": "https://www.aquawater.com/customers/water-rates",
+          "regions": [
+            "Ohio"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/OH7604512",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 65.87,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aqua Illinois – Kankakee",
+          "website": "https://www.aquawater.com/customers/water-rates",
+          "regions": [
+            "Illinois"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/IL0915030",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 86.01,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aqua Virginia – Lake Monticello",
+          "website": "https://www.aquawater.com/customers/water-rates",
+          "regions": [
+            "Virginia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/VA2065480",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 50.28,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 26, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aqua New Jersey – Eastern Division",
+          "website": "https://www.aquawater.com/customers/water-rates",
+          "regions": [
+            "New Jersey"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NJ1505002",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 69.81,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective September 2, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aqua North Carolina – Cliffdale West",
+          "website": "https://www.aquawater.com/customers/water-rates",
+          "regions": [
+            "North Carolina"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NC0326332",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 98.36,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective February 20, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "California American Water – San Diego County",
+          "website": "https://amwater.com/corp/about-us/our-states-subsidaries",
+          "regions": [
+            "California"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/CA3710001",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 93.67,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Illinois American Water – Champaign County",
+          "website": "https://amwater.com/corp/about-us/our-states-subsidaries",
+          "regions": [
+            "Illinois"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/IL0195300",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2026-12-31",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 105.48,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Virginia American Water – Prince William",
+          "website": "https://amwater.com/corp/about-us/our-states-subsidaries",
+          "regions": [
+            "Virginia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/VA6153625",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 86.5,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective May 2, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Maryland American Water – Bel Air",
+          "website": "https://amwater.com/corp/about-us/our-states-subsidaries",
+          "regions": [
+            "Maryland"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MD0120003",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 97.19,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 25, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Liberty Utilities New York – Lynbrook",
+          "website": "https://new-york-water.libertyutilities.com/",
+          "regions": [
+            "New York"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NY2902835",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 68.93,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Liberty New York Water – Merrick",
+          "website": "https://new-york-water.libertyutilities.com/",
+          "regions": [
+            "New York"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Local household example at 6,000 US gal/month. Other districts may differ."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NY2902840",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Local household example at 6,000 US gal/month. Other districts may differ.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 43.2,
+                "features": [
+                  "Fixed example at about 22.7 m³. Check your meter, usage and separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aqua Indiana – Darlington",
+          "website": "https://www.aquawater.com/customers/water-rates",
+          "regions": [
+            "Indiana"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Darlington division only. Indiana regulator’s January 2026 example.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Darlington division only. Indiana regulator’s January 2026 example."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://secure.in.gov/iurc/files/2026-Water-Billing-Survey.pdf#page=1",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Darlington division only. Indiana regulator’s January 2026 example.",
+            "plans": [
+              {
+                "name": "Example · 4,000 US gal",
+                "monthlyPrice": 54.58,
+                "features": [
+                  "Fixed monthly water example at about 15.1 m³. Check your district and current rates."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aqua Texas",
+          "website": "https://www.aquawater.com/customers/water-rates",
+          "regions": [
+            "Texas"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "March 2026 interim base rates. Local pass-through charges are extra.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "March 2026 interim base rates. Local pass-through charges are extra."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.aquawater.com/sites/default/files/2026-04/58124%20Water%20Statewide%20Rate%20Case.pdf#page=29",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2026-12-31",
+            "tagline": "March 2026 interim base rates. Local pass-through charges are extra.",
+            "plans": [
+              {
+                "name": "Water · 5/8-inch meter",
+                "unit": "m³",
+                "monthlyFee": 34.9,
+                "dailyCharge": 0,
+                "unitRate": 1.4497762233415186,
+                "features": [
+                  "5/8 × 3/4-inch residential meter. Case 58124 rates may change or be refunded.",
+                  "Excludes sewer, taxes and separate adjustments."
+                ],
+                "bands": [
+                  {
+                    "above": 18.92705892,
+                    "unitRate": 2.174664335012278
+                  },
+                  {
+                    "above": 37.85411784,
+                    "unitRate": 3.6244405583537964
+                  },
+                  {
+                    "above": 75.70823568,
+                    "unitRate": 3.9868846141891763
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aqua Pennsylvania – Main Division",
+          "website": "https://www.aquawater.com/customers/water-rates",
+          "regions": [
+            "Pennsylvania"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Rate zone 1 standard base charges. Check current surcharges.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Rate zone 1 standard base charges. Check current surcharges."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.aquawater.com/sites/default/files/2026-11/Supplement%20No.%2010%20-%20Tariff%20Water-PA%20PUC%20No.%204%20-%20Issued%202026.09.21%20Effective%202026.10.01.pdf",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2026-12-31",
+            "tagline": "Rate zone 1 standard base charges. Check current surcharges.",
+            "plans": [
+              {
+                "name": "Water · 5/8-inch meter",
+                "unit": "m³",
+                "monthlyFee": 22.4,
+                "dailyCharge": 0,
+                "unitRate": 4.291739162610479,
+                "features": [
+                  "October 2026 schedule. Excludes the infrastructure surcharge and other riders.",
+                  "Excludes sewer, taxes and separate adjustments."
+                ],
+                "bands": [
+                  {
+                    "above": 7.570823568,
+                    "unitRate": 5.080821083004269
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Missouri American Water – St. Louis County",
+          "website": "https://amwater.com/corp/about-us/our-states-subsidaries",
+          "regions": [
+            "Missouri"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "St. Louis County only. Includes the water infrastructure surcharge.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "St. Louis County only. Includes the water infrastructure surcharge."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://amwater.com/moaw/resources/pdf/customer-service/Water-Sewer-Rates/missouri-amwater-water-rates-schedule.pdf",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "St. Louis County only. Includes the water infrastructure surcharge.",
+            "plans": [
+              {
+                "name": "Water · 5/8-inch meter",
+                "unit": "m³",
+                "monthlyFee": 11,
+                "dailyCharge": 0,
+                "unitRate": 2.93907522743634,
+                "features": [
+                  "Rate A plus $0.75071 per 1,000 gallons for infrastructure. Check separate local service fees.",
+                  "Excludes sewer, taxes and separate adjustments."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Iowa American Water – Davenport",
+          "website": "https://amwater.com/corp/about-us/our-states-subsidaries",
+          "regions": [
+            "Iowa"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "General metered water. Base rates from August 2025.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "General metered water. Base rates from August 2025."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://amwater.com/iaaw/resources/pdf/rates/iowa_amwater_watertariff.pdf#page=7",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "General metered water. Base rates from August 2025.",
+            "plans": [
+              {
+                "name": "Water · 5/8-inch meter",
+                "unit": "m³",
+                "monthlyFee": 17,
+                "dailyCharge": 0,
+                "unitRate": 2.456535914878422,
+                "features": [
+                  "The first 22,400 US gallons cost $0.92990 per 100 gallons.",
+                  "Excludes sewer, taxes and separate adjustments."
+                ],
+                "bands": [
+                  {
+                    "above": 84.7932239616,
+                    "unitRate": 1.3481492347993387
+                  },
+                  {
+                    "above": 1698.8928086592,
+                    "unitRate": 1.2284000434653901
+                  },
+                  {
+                    "above": 28314.88014432,
+                    "unitRate": 0.8604083745304894
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Tennessee American Water – Chattanooga",
+          "website": "https://www.amwater.com/tnaw/Customer-Service-Billing/Your-Water-Rates/",
+          "regions": [
+            "Tennessee"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Chattanooga residential tariff only. January 2025 base rates.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Chattanooga residential tariff only. January 2025 base rates."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://amwater.com/tnaw/resources/pdf/customer-service/your-water-rates/tra_rates_and_rules.pdf#page=8",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Chattanooga residential tariff only. January 2025 base rates.",
+            "plans": [
+              {
+                "name": "Water · 5/8-inch meter",
+                "unit": "m³",
+                "monthlyFee": 19.92,
+                "dailyCharge": 0,
+                "unitRate": 0.13253511866808304,
+                "features": [
+                  "Only for the Chattanooga service area. Check your water district before comparing.",
+                  "Excludes sewer, taxes and separate adjustments."
+                ],
+                "bands": [
+                  {
+                    "above": 0.1135623535,
+                    "unitRate": 2.1019377689980794
+                  },
+                  {
+                    "above": 1.839710127,
+                    "unitRate": 1.3205696725331482
+                  },
+                  {
+                    "above": 14.1574400722,
+                    "unitRate": 0.987290211278108
+                  },
+                  {
+                    "above": 141.5744007216,
+                    "unitRate": 0.7546603019715225
+                  },
+                  {
+                    "above": 423.966119808,
+                    "unitRate": 0.44811505241512717
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Tennessee American Water – Lakeview",
+          "website": "https://www.amwater.com/tnaw/Customer-Service-Billing/Your-Water-Rates/",
+          "regions": [
+            "Georgia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Lakeview residential tariff only. January 2025 base rates.",
+          "plans": [
+            {
+              "name": "Find your local water rate",
+              "quoteOnly": true,
+              "features": [
+                "Lakeview residential tariff only. January 2025 base rates."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://amwater.com/tnaw/resources/pdf/customer-service/your-water-rates/tra_rates_and_rules.pdf#page=8",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Lakeview residential tariff only. January 2025 base rates.",
+            "plans": [
+              {
+                "name": "Water · 5/8-inch meter",
+                "unit": "m³",
+                "monthlyFee": 22.34,
+                "dailyCharge": 0,
+                "unitRate": 0.24396289035275007,
+                "features": [
+                  "Only for the Lakeview service area. Check your water district before comparing.",
+                  "Excludes sewer, taxes and separate adjustments."
+                ],
+                "bands": [
+                  {
+                    "above": 0.1135623535,
+                    "unitRate": 2.3163662238971883
+                  },
+                  {
+                    "above": 1.839710127,
+                    "unitRate": 1.5349981274322573
+                  },
+                  {
+                    "above": 14.1574400722,
+                    "unitRate": 1.0970008646224472
+                  },
+                  {
+                    "above": 141.5744007216,
+                    "unitRate": 0.8650049682415212
+                  },
+                  {
+                    "above": 423.966119808,
+                    "unitRate": 0.5584861358903616
+                  }
+                ]
+              }
+            ]
+          }
         }
       ],
       "internet": [
@@ -21535,300 +22328,520 @@
         },
         {
           "name": "E.ON Next · London",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "London"
           ],
-          "tagline": "London · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "London · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.42915,
               "unitRate": 0.26595,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "London · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.42879,
+                  "unitRate": 0.33078,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · South East",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "South East"
           ],
-          "tagline": "South East · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "South East · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.52317,
               "unitRate": 0.26879,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "South East · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.52246,
+                  "unitRate": 0.33288,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · South West",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "South West"
           ],
-          "tagline": "South West · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "South West · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.5558,
               "unitRate": 0.26582,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "South West · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.55509,
+                  "unitRate": 0.32858,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · West Midlands",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "West Midlands"
           ],
-          "tagline": "West Midlands · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "West Midlands · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.5723,
               "unitRate": 0.25603,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "West Midlands · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.57158,
+                  "unitRate": 0.31995,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · East Midlands",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "East Midlands"
           ],
-          "tagline": "East Midlands · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "East Midlands · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.51452,
               "unitRate": 0.25355,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "East Midlands · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.5138,
+                  "unitRate": 0.31653,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · North West",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "North West"
           ],
-          "tagline": "North West · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "North West · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.45676,
               "unitRate": 0.26489,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "North West · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.45624,
+                  "unitRate": 0.32848,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · North East",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "North East"
           ],
-          "tagline": "North East · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "North East · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.61583,
               "unitRate": 0.25455,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "North East · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.61512,
+                  "unitRate": 0.31688,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · Yorkshire",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "Yorkshire"
           ],
-          "tagline": "Yorkshire · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "Yorkshire · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.61668,
               "unitRate": 0.25602,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "Yorkshire · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.61586,
+                  "unitRate": 0.32108,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · East of England",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "East of England"
           ],
-          "tagline": "East of England · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "East of England · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.51835,
               "unitRate": 0.26613,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "East of England · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.51756,
+                  "unitRate": 0.33052,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · South Scotland",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "Scotland"
           ],
-          "tagline": "South Scotland · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "South Scotland · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.61408,
               "unitRate": 0.26106,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "South Scotland · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.61334,
+                  "unitRate": 0.32566,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "E.ON Next · South Wales",
-          "website": "https://www.sainsburysenergy.com/",
+          "website": "https://www.eonnext.com/help/tariffs",
           "regions": [
             "Wales"
           ],
-          "tagline": "South Wales · Sainsbury’s Energy customers paying by Direct Debit.",
+          "tagline": "South Wales · Direct Debit. Confirm your tariff area.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Sainsbury’s Standard Variable",
+              "name": "Next Flex · standard electricity",
               "unit": "kWh",
+              "monthlyFee": 0,
               "dailyCharge": 0.55408,
               "unitRate": 0.26554,
-              "monthlyFee": 0,
               "features": [
-                "Residential single-rate electricity. Monthly estimate includes 30 daily charges. Check your postcode.",
-                "E.ON Next supplies this specific Sainsbury’s Energy tariff. Other E.ON Next plans can differ."
+                "Single-rate meter. Check your postcode with E.ON Next."
               ]
             }
           ],
-          "source": "https://assets.ctfassets.net/3v0uw5lj7xro/dlKxcoVeTvy3r98vjiCEO/b0cd67ce691712a3ab34621f50053f2f/SE_Prices_01_10_26.pdf",
+          "source": "https://www.smartplan.co.uk/tariffs/eon-next-flex",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "checkedAt": "2026-12-22",
+              "tagline": "South Wales · Direct Debit. Confirm your tariff area.",
+              "plans": [
+                {
+                  "name": "Next Flex · standard electricity",
+                  "unit": "kWh",
+                  "monthlyFee": 0,
+                  "dailyCharge": 0.55345,
+                  "unitRate": 0.32918,
+                  "features": [
+                    "Single-rate meter. Check your postcode with E.ON Next."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-03-21",
+              "source": "https://www.smartplan.co.uk/price-cap"
+            }
+          ]
         },
         {
           "name": "EDF Energy · London",
@@ -22348,68 +23361,580 @@
           ]
         },
         {
-          "name": "OVO Energy",
+          "name": "OVO Energy · London",
           "website": "https://www.ovoenergy.com/get-energy-quote",
           "regions": [
-            "London",
-            "South East",
-            "South West",
-            "West Midlands",
-            "East Midlands",
-            "North West",
-            "North East",
-            "Yorkshire",
-            "East of England",
-            "Scotland",
-            "Wales"
+            "London"
           ],
-          "tagline": "Quote by postcode, payment method and meter type.",
+          "tagline": "London · Dual-fuel example, monthly Direct Debit.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2861,
+              "dailyCharge": 0.4735,
               "features": [
-                "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
               ]
             }
-          ]
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
         },
         {
-          "name": "Scottish Power",
-          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "name": "OVO Energy · South East",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
           "regions": [
-            "London",
-            "South East",
-            "South West",
-            "West Midlands",
-            "East Midlands",
-            "North West",
-            "North East",
-            "Yorkshire",
-            "East of England",
-            "Scotland",
-            "Wales"
+            "South East"
           ],
-          "tagline": "Quote by postcode, payment method and meter type.",
+          "tagline": "South East · Dual-fuel example, monthly Direct Debit.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2903,
+              "dailyCharge": 0.5921,
               "features": [
-                "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
               ]
             }
-          ]
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · South West",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "South West"
+          ],
+          "tagline": "South West · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2892,
+              "dailyCharge": 0.629,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · West Midlands",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "West Midlands"
+          ],
+          "tagline": "West Midlands · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2784,
+              "dailyCharge": 0.6284,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · East Midlands",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "East Midlands"
+          ],
+          "tagline": "East Midlands · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2743,
+              "dailyCharge": 0.5795,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · North West",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "North West"
+          ],
+          "tagline": "North West · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2935,
+              "dailyCharge": 0.5435,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · North East",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "North East"
+          ],
+          "tagline": "North East · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.278,
+              "dailyCharge": 0.6774,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · Yorkshire",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "Yorkshire"
+          ],
+          "tagline": "Yorkshire · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2815,
+              "dailyCharge": 0.6603,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · East of England",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "East of England"
+          ],
+          "tagline": "East of England · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2886,
+              "dailyCharge": 0.5757,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · South Scotland",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "Scotland"
+          ],
+          "tagline": "South Scotland · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2862,
+              "dailyCharge": 0.6732,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · South Wales",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "Wales"
+          ],
+          "tagline": "South Wales · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.2872,
+              "dailyCharge": 0.6204,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · London",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "London"
+          ],
+          "tagline": "London · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3104,
+              "dailyCharge": 0.4291,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · South East",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "South East"
+          ],
+          "tagline": "South East · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3132,
+              "dailyCharge": 0.5231,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · South West",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "South West"
+          ],
+          "tagline": "South West · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3102,
+              "dailyCharge": 0.5558,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · West Midlands",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "West Midlands"
+          ],
+          "tagline": "West Midlands · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3004,
+              "dailyCharge": 0.5723,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · East Midlands",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "East Midlands"
+          ],
+          "tagline": "East Midlands · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.298,
+              "dailyCharge": 0.5145,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · North West",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "North West"
+          ],
+          "tagline": "North West · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3093,
+              "dailyCharge": 0.4567,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · North East",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "North East"
+          ],
+          "tagline": "North East · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.299,
+              "dailyCharge": 0.6158,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · Yorkshire",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "Yorkshire"
+          ],
+          "tagline": "Yorkshire · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3004,
+              "dailyCharge": 0.6166,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · East of England",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "East of England"
+          ],
+          "tagline": "East of England · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3105,
+              "dailyCharge": 0.5183,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · South Scotland",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "Scotland"
+          ],
+          "tagline": "South Scotland · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3055,
+              "dailyCharge": 0.614,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · South Wales",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "Wales"
+          ],
+          "tagline": "South Wales · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.3099,
+              "dailyCharge": 0.554,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
         },
         {
           "name": "Utilita",
-          "website": "utilita.co.uk",
+          "website": "https://contact.utilita.co.uk/our-tariffs",
           "regions": [
             "London",
             "South East",
@@ -22423,16 +23948,16 @@
             "Scotland",
             "Wales"
           ],
-          "tagline": "Quote by postcode, payment method and meter type.",
+          "tagline": "First 2 kWh each day cost more. Check both rates by postcode.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "Smart Energy · pay as you go",
               "quoteOnly": true,
               "features": [
-                "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
+                "Smart meter required. No daily standing charge."
               ]
             }
           ]
@@ -24094,64 +25619,576 @@
           ]
         },
         {
-          "name": "OVO Energy",
+          "name": "OVO Energy · London",
           "website": "https://www.ovoenergy.com/get-energy-quote",
           "regions": [
-            "London",
-            "South East",
-            "South West",
-            "West Midlands",
-            "East Midlands",
-            "North West",
-            "North East",
-            "Yorkshire",
-            "East of England",
-            "Scotland",
-            "Wales"
+            "London"
           ],
-          "tagline": "Quote by postcode, payment method and meter type.",
+          "tagline": "London · Dual-fuel example, monthly Direct Debit.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0956,
+              "dailyCharge": 0.2477,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
               ]
             }
-          ]
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
         },
         {
-          "name": "Scottish Power",
-          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "name": "OVO Energy · South East",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
           "regions": [
-            "London",
-            "South East",
-            "South West",
-            "West Midlands",
-            "East Midlands",
-            "North West",
-            "North East",
-            "Yorkshire",
-            "East of England",
-            "Scotland",
-            "Wales"
+            "South East"
           ],
-          "tagline": "Quote by postcode, payment method and meter type.",
+          "tagline": "South East · Dual-fuel example, monthly Direct Debit.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0942,
+              "dailyCharge": 0.2403,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
               ]
             }
-          ]
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · South West",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "South West"
+          ],
+          "tagline": "South West · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0946,
+              "dailyCharge": 0.2402,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · West Midlands",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "West Midlands"
+          ],
+          "tagline": "West Midlands · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0922,
+              "dailyCharge": 0.244,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · East Midlands",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "East Midlands"
+          ],
+          "tagline": "East Midlands · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0915,
+              "dailyCharge": 0.2415,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · North West",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "North West"
+          ],
+          "tagline": "North West · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0926,
+              "dailyCharge": 0.2457,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · North East",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "North East"
+          ],
+          "tagline": "North East · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0924,
+              "dailyCharge": 0.2452,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · Yorkshire",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "Yorkshire"
+          ],
+          "tagline": "Yorkshire · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0925,
+              "dailyCharge": 0.2447,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · East of England",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "East of England"
+          ],
+          "tagline": "East of England · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0925,
+              "dailyCharge": 0.2405,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · South Scotland",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "Scotland"
+          ],
+          "tagline": "South Scotland · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0937,
+              "dailyCharge": 0.246,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "OVO Energy · South Wales",
+          "website": "https://www.ovoenergy.com/get-energy-quote",
+          "regions": [
+            "Wales"
+          ],
+          "tagline": "South Wales · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "1 Year Fixed · 9 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.0936,
+              "dailyCharge": 0.247,
+              "features": [
+                "12 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · London",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "London"
+          ],
+          "tagline": "London · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1062,
+              "dailyCharge": 0.302,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · South East",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "South East"
+          ],
+          "tagline": "South East · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1052,
+              "dailyCharge": 0.2925,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · South West",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "South West"
+          ],
+          "tagline": "South West · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1059,
+              "dailyCharge": 0.2931,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · West Midlands",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "West Midlands"
+          ],
+          "tagline": "West Midlands · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1038,
+              "dailyCharge": 0.297,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · East Midlands",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "East Midlands"
+          ],
+          "tagline": "East Midlands · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.103,
+              "dailyCharge": 0.2941,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · North West",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "North West"
+          ],
+          "tagline": "North West · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1034,
+              "dailyCharge": 0.2981,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · North East",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "North East"
+          ],
+          "tagline": "North East · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.104,
+              "dailyCharge": 0.2979,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · Yorkshire",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "Yorkshire"
+          ],
+          "tagline": "Yorkshire · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1037,
+              "dailyCharge": 0.2977,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · East of England",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "East of England"
+          ],
+          "tagline": "East of England · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1039,
+              "dailyCharge": 0.2934,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · South Scotland",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "Scotland"
+          ],
+          "tagline": "South Scotland · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1035,
+              "dailyCharge": 0.2988,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
+        },
+        {
+          "name": "Scottish Power · South Wales",
+          "website": "https://www.scottishpower.co.uk/our-tariffs",
+          "regions": [
+            "Wales"
+          ],
+          "tagline": "South Wales · Dual-fuel example, monthly Direct Debit.",
+          "supplies": [
+            "gas"
+          ],
+          "plans": [
+            {
+              "name": "Green Fixed · 15 Dec 2026",
+              "unit": "kWh",
+              "monthlyFee": 0,
+              "unitRate": 0.1056,
+              "dailyCharge": 0.2996,
+              "features": [
+                "13 months, paperless. £50 exit fee per fuel. Check availability by postcode."
+              ]
+            }
+          ],
+          "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-05"
         },
         {
           "name": "firmus energy",
@@ -26562,19 +28599,37 @@
           "regions": [
             "Alberta"
           ],
-          "tagline": "Gas distribution. Confirm the north or south rate zone and add your retailer’s supply charge.",
+          "tagline": "Delivery only. Add retailer charges, municipal fees and taxes.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "North · delivery only",
+              "unit": "m³",
+              "unitRate": 0.09792156862745098,
+              "dailyCharge": 0.997,
+              "monthlyFee": 0,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "December 2026 low use up to 1,200 GJ/year. $2.497/GJ includes transmission, balancing charges.",
+                "Uses about 25.5 m³/GJ. Check your bill for your zone and conversion factor."
+              ]
+            },
+            {
+              "name": "South · delivery only",
+              "unit": "m³",
+              "unitRate": 0.10874509803921568,
+              "dailyCharge": 0.876,
+              "monthlyFee": 0,
+              "features": [
+                "December 2026 low use up to 1,200 GJ/year. $2.773/GJ includes transmission, balancing and weather charges.",
+                "Uses about 25.5 m³/GJ. Check your bill for your zone and conversion factor."
               ]
             }
-          ]
+          ],
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2026-12-31",
+          "source": "https://gas.atco.com/en-ca/understanding-rates/how-rates-are-set.html"
         },
         {
           "name": "SaskEnergy",
@@ -26652,7 +28707,28 @@
           ],
           "source": "https://energir.com/files/energir_common/import/Fichiers/Affaires/Tarif/CST-EN-1dec2026.pdf#page=38",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "startsAt": "2027-01-01",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-01-31",
+              "source": "https://energir.com/files/energir_common/import/Fichiers/Affaires/Tarif/CST-EN-1dec2026.pdf#page=38",
+              "tagline": "Historical supply only. Check the January tariff and delivery fees.",
+              "plans": [
+                {
+                  "name": "Dec 2026 · supply example",
+                  "unitRate": 0.0951,
+                  "unit": "m³",
+                  "dailyCharge": 0,
+                  "monthlyFee": 0,
+                  "features": [
+                    "9.510¢ per m³. Check renewable gas surcharges and your full bill."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "Eastward Energy",
@@ -26799,7 +28875,35 @@
                 "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
               ]
             }
-          ]
+          ],
+          "detailedRates": {
+            "tagline": "Edmonton · 15 mm meter, excluding stormwater.",
+            "source": "https://www.epcor.com/ca/en/ab/edmonton/account/rates/current-and-historical-rates/water-and-wastewater.html",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-03-21",
+            "plans": [
+              {
+                "name": "Water and wastewater",
+                "unit": "m³",
+                "dailyCharge": 1.2216,
+                "monthlyFee": 0,
+                "unitRate": 5.10111,
+                "bands": [
+                  {
+                    "above": 10,
+                    "unitRate": 5.33461
+                  },
+                  {
+                    "above": 35,
+                    "unitRate": 6.06261
+                  }
+                ],
+                "features": [
+                  "Includes service, fire protection, treatment and sewer charges over 30 days. Stormwater varies with property area and drainage."
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "ENMAX Water (Calgary)",
@@ -26883,38 +28987,18 @@
           ]
         },
         {
-          "name": "Metro Vancouver Water",
-          "website": "metrovancouver.org",
-          "regions": [
-            "British Columbia"
-          ],
-          "tagline": "Metro Vancouver bills local governments. Check the retail charges in your municipality.",
-          "supplies": [
-            "water"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
-              ]
-            }
-          ]
-        },
-        {
           "name": "Ville de Montréal Water",
           "website": "montreal.ca",
           "regions": [
             "Quebec"
           ],
-          "tagline": "Montréal. Check your borough and the water charges on your property tax account.",
+          "tagline": "Montréal charges depend on your borough and property assessment.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "Check property tax bill",
               "quoteOnly": true,
               "features": [
                 "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
@@ -27089,7 +29173,8 @@
               "dailyCharge": 0,
               "monthlyFee": 0,
               "features": [
-                "October 16 to April 30. One billing unit is 100 cubic feet."
+                "October 16 to April 30. One billing unit is 100 cubic feet.",
+                "Metro Vancouver supplies municipalities. Your local authority sets household water charges."
               ]
             }
           ],
@@ -27153,26 +29238,28 @@
       ],
       "internet": [
         {
-          "name": "Bell Canada",
-          "website": "bell.ca",
+          "name": "Bell Canada · NB",
+          "website": "https://aliant.bell.ca/Bell_Internet",
           "regions": [
-            "Quebec",
-            "New Brunswick",
-            "Nova Scotia"
+            "New Brunswick"
           ],
-          "tagline": "Check plans and connection speeds at your service address.",
+          "tagline": "Moncton example, regular price before credits and tax.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Fibe Internet 150",
+              "monthlyPrice": 95,
+              "connType": "fibre",
               "features": [
-                "Enter your address with the provider. Check the price after promotions, minimum term, installation and equipment costs."
+                "150 Mbps each way. Confirm installation costs, service area and current offers."
               ]
             }
-          ]
+          ],
+          "source": "https://www.plangenius.ca/internet/nb/moncton/",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-20"
         },
         {
           "name": "Rogers",
@@ -27217,44 +29304,18 @@
           "reviewBy": "2027-03-21"
         },
         {
-          "name": "Telus",
-          "website": "https://www.telus.com/en/shop/home-services/recommendations",
-          "regions": [
-            "Quebec"
-          ],
-          "tagline": "Check plans and connection speeds at your service address.",
-          "supplies": [
-            "internet"
-          ],
-          "plans": [
-            {
-              "name": "Check availability",
-              "quoteOnly": true,
-              "features": [
-                "Enter your address with the provider. Check the price after promotions, minimum term, installation and equipment costs."
-              ]
-            }
-          ]
-        },
-        {
           "name": "TekSavvy",
-          "website": "https://www.teksavvy.com/services/internet",
+          "website": "https://www.teksavvy.com/locations/nova-scotia/",
           "regions": [
-            "Quebec",
-            "British Columbia",
-            "Alberta",
-            "Manitoba",
-            "Saskatchewan",
-            "Nova Scotia",
-            "New Brunswick"
+            "Nova Scotia"
           ],
-          "tagline": "Check plans and connection speeds at your service address.",
+          "tagline": "Check your address for other services. Existing customers should check their bill.",
           "supplies": [
             "internet"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "New fibre orders paused",
               "quoteOnly": true,
               "features": [
                 "Enter your address with the provider. Check the price after promotions, minimum term, installation and equipment costs."
@@ -27454,6 +29515,193 @@
           "source": "https://www.teksavvy.com/services/fibre/",
           "checkedAt": "2026-12-22",
           "reviewBy": "2027-01-20"
+        },
+        {
+          "name": "Telus · QC",
+          "regions": [
+            "Quebec"
+          ],
+          "supplies": [
+            "internet"
+          ],
+          "website": "https://www.telus.com/fr/internet/rimouski",
+          "source": "https://www.telus.com/fr/internet/rimouski",
+          "tagline": "Rimouski example. Includes $5 for preauthorized payments.",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-20",
+          "plans": [
+            {
+              "name": "OPTIK 250",
+              "monthlyPrice": 59,
+              "connType": "fibre",
+              "features": [
+                "Check service availability and any extra taxes. Excludes mobile bundle discounts."
+              ]
+            },
+            {
+              "name": "PureFibre 1.5 Gbps",
+              "monthlyPrice": 80,
+              "connType": "fibre",
+              "features": [
+                "Starting price, subject to availability and applicable taxes."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bell Aliant · NS",
+          "regions": [
+            "Nova Scotia"
+          ],
+          "supplies": [
+            "internet"
+          ],
+          "website": "https://aliant.bell.ca/Services_Internet/Produits/Internet-Fibe-500-Aliant",
+          "source": "https://aliant.bell.ca/Services_Internet/Produits/Internet-Fibe-500-Aliant",
+          "tagline": "Nova Scotia example before limited-time credits.",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-20",
+          "plans": [
+            {
+              "name": "Fibe 500",
+              "monthlyPrice": 110,
+              "connType": "fibre",
+              "features": [
+                "Check address, installation fees and taxes before ordering."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bell Canada · QC",
+          "regions": [
+            "Quebec"
+          ],
+          "supplies": [
+            "internet"
+          ],
+          "website": "https://www.whistleout.ca/Internet/Providers/Bell/Fiber/Fibe-500-QC",
+          "source": "https://www.whistleout.ca/Internet/Providers/Bell/Fiber/Fibe-500-QC",
+          "tagline": "Quebec example with AutoPay. Check current eligibility.",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-20",
+          "plans": [
+            {
+              "name": "Fibe 500 · example",
+              "monthlyPrice": 75,
+              "connType": "fibre",
+              "features": [
+                "Up to 500 Mbps. Includes modem, before tax and optional extras."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TekSavvy · QC",
+          "regions": [
+            "Quebec"
+          ],
+          "supplies": [
+            "internet"
+          ],
+          "website": "https://www.teksavvy.com/services/internet/",
+          "source": "https://comparezone.ca/guides/oxio-vs-teksavvy/",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-20",
+          "tagline": "Regular monthly price before introductory credits and tax.",
+          "plans": [
+            {
+              "name": "30 Mbps",
+              "monthlyPrice": 68.95,
+              "connType": "cable",
+              "features": [
+                "Unlimited cable. Check local availability, hardware and installation costs at your address."
+              ]
+            },
+            {
+              "name": "60 Mbps",
+              "monthlyPrice": 78.95,
+              "connType": "cable",
+              "features": [
+                "Unlimited cable. Check local availability, hardware and installation costs at your address."
+              ]
+            },
+            {
+              "name": "120 Mbps",
+              "monthlyPrice": 86.95,
+              "connType": "cable",
+              "features": [
+                "Unlimited cable. Check local availability, hardware and installation costs at your address."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TekSavvy · West",
+          "regions": [
+            "British Columbia",
+            "Alberta",
+            "Manitoba",
+            "Saskatchewan"
+          ],
+          "supplies": [
+            "internet"
+          ],
+          "website": "https://www.teksavvy.com/services/internet/",
+          "source": "https://comparezone.ca/guides/oxio-vs-teksavvy/",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-20",
+          "tagline": "Regular monthly price before introductory credits and tax.",
+          "plans": [
+            {
+              "name": "100 Mbps",
+              "monthlyPrice": 80.95,
+              "connType": "cable",
+              "features": [
+                "Unlimited cable. Check local availability, hardware and installation costs at your address."
+              ]
+            },
+            {
+              "name": "1 Gbps",
+              "monthlyPrice": 127.95,
+              "connType": "cable",
+              "features": [
+                "Unlimited cable. Check local availability, hardware and installation costs at your address."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "TekSavvy · NB",
+          "regions": [
+            "New Brunswick"
+          ],
+          "supplies": [
+            "internet"
+          ],
+          "website": "https://www.teksavvy.com/services/internet/",
+          "source": "https://www.plangenius.ca/internet/nb/moncton/",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-20",
+          "tagline": "Moncton example. Regular monthly price before introductory credits and tax.",
+          "plans": [
+            {
+              "name": "100 Mbps",
+              "monthlyPrice": 74.95,
+              "connType": "cable",
+              "features": [
+                "Unlimited cable. Check local availability, hardware and installation costs at your address."
+              ]
+            },
+            {
+              "name": "1 Gbps",
+              "monthlyPrice": 120.95,
+              "connType": "cable",
+              "features": [
+                "Unlimited cable. Check local availability, hardware and installation costs at your address."
+              ]
+            }
+          ]
         }
       ],
       "mobile": [

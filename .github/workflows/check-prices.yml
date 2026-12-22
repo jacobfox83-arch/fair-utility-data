@@ -2,32 +2,63 @@ name: FAIR pricing checks
 on:
   push:
     branches: [main]
-    paths: ['fair-data-v2.json', 'scripts/**', '.github/workflows/check-prices.yml']
   pull_request:
-    paths: ['fair-data-v2.json', 'scripts/**', '.github/workflows/check-prices.yml']
   schedule:
     - cron: '23 18 * * *'
+    - cron: '12 5 1 * *'
   workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: fair-publication-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
-  coverage:
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 25
+    outputs:
+      issues: ${{ steps.prices.outputs.issues }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: node scripts/check-prices.mjs
-      - run: node --test scripts/prices.test.mjs
+      - run: node --test scripts/*.test.mjs
+      - id: prices
+        run: node scripts/build-feed.mjs ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '--refresh' || '' }}
+      - run: node scripts/check-prices.mjs --built --gate
+      - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: site
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
   live:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    needs: [build, publish]
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - run: node scripts/check-prices.mjs --published --aer
+      - name: Confirm the app can read this deployment
+        run: node scripts/verify-site.mjs
+      - run: node scripts/check-prices.mjs --built --published
+      - if: always() && needs.build.outputs.issues != '0'
+        run: |
+          echo "::error::One or more supplier responses need review. No unverified changes were applied."
+          exit 1

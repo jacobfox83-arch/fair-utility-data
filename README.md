@@ -66,7 +66,24 @@ The app stops displaying expired prices when the local review date ends. New pro
 
 ## Keeping prices available
 
-Run `node scripts/check-prices.mjs` and `node --test scripts/prices.test.mjs` before publishing. Use the app validator as well. The [price checks](https://github.com/jacobfox83-arch/fair-utility-data/actions/workflows/check-prices.yml) run on feed changes and daily. Each daily run reads the deployed feed and checks the Australian plan IDs against the [Australian Energy Regulator](https://www.aer.gov.au/energy-product-reference-data). These checks have read-only access. They report changes and dates due for review within 14 days. They cannot block a direct Pages deployment or publish new terms. Review warnings and failed runs before the listed dates.
+The [publication workflow](https://github.com/jacobfox83-arch/fair-utility-data/actions/workflows/check-prices.yml) builds GitHub Pages on main changes, every day at 18:23 UTC and on the first of each month at 05:12 UTC. A manual run also checks suppliers. The build job has read access to the repository. Only the separate deployment job can publish the validated site. It cannot commit to main. Sponsor settings, the privacy page, app-ads.txt and legacy price file are copied unchanged.
+
+The editable file on main supplies the listings and approved terms. The public file at the app URL can include newer rates. The build keeps earlier API results only when the input listing is unchanged. Each published feed has a matching rate-state.json. The source and published fingerprints prevent stale or partial reads. Use the published feed when updating the bundled copy for an app release.
+
+- Daily runs verify 110 [Australian regulator](https://www.aer.gov.au/energy-product-reference-data) plans, 22 Flexible Octopus regional tariffs and the residential charges published by [FortisBC](https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates) and [Liberty New Brunswick](https://naturalgasnb.com/en/for-home/accounts-billing/gas-price-update/). The updater accepts compatible prices only. A different tariff, changed discount or tier structure, unrecognized response or change over 20% requires review. In those cases it keeps the last verified terms until expiry and flags the run.
+- The app selects scheduled nextRates itself. The [approved changes](scripts/approved-rates.json) file handles stepped or fixed rates that cannot use nextRates. The workflow compares the original terms and applies a reviewed replacement on or after its effective day. Remove an obsolete replacement once the editable file contains its successor. The Ontario and Quebec gas examples for January use explicitly dated December numbers and still need new tariffs.
+- Other suppliers require verified edits. A home page returning a successful response cannot establish whether a service is still available or priced correctly. Check current addresses and restrictions before changing a plan. A failed review warning after deployment should be investigated even when the public site is healthy.
+
+Before pushing, run the app validator, then run these commands with Node 22 or newer.
+
+```sh
+node --test scripts/*.test.mjs
+node scripts/build-feed.mjs
+node scripts/check-prices.mjs --built --gate
+node scripts/check-prices.mjs --built
+```
+
+The gate rejects a loss of an active priced card, a missing protected provider or a malformed rate. The separate daily report warns 14 days ahead and fails within three days of a projected coverage loss. A previously expired rate does not stop unrelated valid updates. After publication, run `node scripts/verify-site.mjs` and `node scripts/check-prices.mjs --built --published` to check the exact feed the app downloads.
 
 Each row in [coverage.json](scripts/coverage.json) gives the minimum number of priced providers or household examples for electricity, gas, water, internet and mobile in that order. A quote or a reference inside the calculator does not count as a priced provider. Keep existing minimums when updating the feed and raise them as coverage grows. A date change alone does not verify a price.
 

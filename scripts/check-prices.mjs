@@ -1,9 +1,11 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import { setTimeout as delay } from 'node:timers/promises';
 import { calculate } from './au-prices.mjs';
 
-const directory=JSON.parse(fs.readFileSync('fair-data-v2.json','utf8'));
+const gate=process.argv.includes('--gate');
+const directory=JSON.parse(fs.readFileSync((process.argv.includes('--built')?'site/':'')+'fair-data-v2.json','utf8'));
 const services=['electricity','gas','water','internet','mobile'];
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Pacific/Auckland'}).format(new Date());
 const after=(date,days)=>new Date(Date.parse(date)+days*86400000).toISOString().slice(0,10);
@@ -103,11 +105,31 @@ for(const ref of directory.benchmarks)review(ref,ref.country+' '+ref.regions[0]+
  directory.benchmarks.filter(r=>r.country===ref.country&&r.utility===ref.utility&&ref.regions.every(region=>r.regions.includes(region))));
 const cards=new Map();
 const found=coverage(directory,today,cards);
+// Expiry on an installed phone happens even if no deployment runs. Keep
+// reporting it, but don't let an unrelated expiration block valid updates.
+const priorCards=new Map();
+const prior=gate?JSON.parse(fs.readFileSync('prior-deployment.json','utf8')):null;
+if(gate){
+  coverage(prior,today,priorCards);
+  for(const [key,amount] of priorCards){
+    if(amount>0)assert((cards.get(key)??0)>=amount,'Lost an active price: '+key);
+  }
+  assert(Date.parse(directory.updatedAt)>=Date.parse(prior.updatedAt),'stale timestamp');
+}
 const named=JSON.parse(fs.readFileSync('scripts/providers.json','utf8'));
 for(const [code,service,name,minimum,regions] of named){
   for(const region of regions){
     const count=cards.get(JSON.stringify([code,service,name,region]))??0;
-    if(count<minimum)problems.push([code,region,service,name].join('/')+' lost prices. Found '+count+', expected at least '+minimum);
+    if(count<minimum){
+      if(gate){
+        const p=directory.providers[code][service].find(x=>x.name===name&&x.regions.includes(region));
+        const rate=p&&activeProvider(p,today);
+        const oldSample=code==='NZ'&&service==='electricity'&&directory.comparisonExtras?.samples?.[region]?.rows?.[name]?.annual>0;
+        assert(rate&&(oldSample||(!rate.plans[0].quoteOnly&&rate.plans.length>=minimum&&rate.reviewBy<today)),
+          'Unverified change to a protected provider: '+[code,region,service,name].join('/'));
+      }
+      problems.push([code,region,service,name].join('/')+' lost prices. Found '+count+', expected at least '+minimum);
+    }
   }
 }
 const quotes=new Map();
@@ -184,8 +206,15 @@ if(process.argv.includes('--published')){
   const res=await fetch(url,{signal:AbortSignal.timeout(20000)});
   assert(res.ok&&res.headers.get('access-control-allow-origin')==='*','Pages not accessible to the app');
   const live=await res.json();
-  assert.equal(live.updatedAt,directory.updatedAt,'Deployment timestamp differs');
-  assert.deepEqual(live,directory,'Published feed differs from main');
+  if(process.argv.includes('--built')||live.updatedAt===directory.updatedAt){
+    assert.equal(live.updatedAt,directory.updatedAt,'Deployment timestamp differs');
+    assert.deepEqual(live,directory,'Published feed differs from validated data');
+  }else{
+    const meta=await (await fetch(url.replace('fair-data-v2','rate-state'),{signal:AbortSignal.timeout(20000)})).json();
+    const digest=d=>createHash('sha256').update(JSON.stringify(d)).digest('hex');
+    assert.equal(meta.input,digest(directory),'Unpublished source change');
+    assert.equal(meta.output,digest(live),'Unrecognized deployment');
+  }
 }
 if(process.argv.includes('--aer')){
  const seen=new Set();
@@ -215,5 +244,15 @@ if(process.argv.includes('--aer')){
  console.log('Australian reference records checked:',seen.size);
  assert(seen.size>=110,'Fewer Australian records than expected');
 }
-for(const line of problems)console.error('::error::'+line);
-if(problems.length)process.exitCode=1;
+if(gate){
+  for(const key of expectedRefs){
+    if(!references.has(key)){
+      const [c,r,s]=key.split('/');
+      assert(directory.benchmarks.some(b=>b.country===c&&b.regions.includes(r)&&b.utility===s&&b.reviewBy<today)||
+       (c==='NZ'&&s==='gas'&&gas?.areas?.[r]&&gas.reviewBy<today),'Removed reference '+key);
+    }
+  }
+  assert(directory.providers.NZ.electricity.flatMap(p=>p.meterRates??[]).length>=82);
+}
+for(const line of problems)console.error((gate?'::warning::':'::error::')+line);
+if(problems.length&&!gate)process.exitCode=1;
