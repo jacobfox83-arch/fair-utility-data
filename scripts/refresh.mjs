@@ -5,7 +5,27 @@ import {promisify} from 'node:util';
 import {isDeepStrictEqual} from 'node:util';
 
 export const digest=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+// Leave time for validation and publication even during an upstream outage.
+// A single host has one worker. Unread records still pass through inherit().
+export function requestWindow(now=Date.now){
+ const end=now()+15*60*1000;
+ return ()=>{
+  if(now()>=end)throw Error('Supplier request budget exhausted');
+ };
+}
 const plus=(day,n)=>new Date(Date.parse(day)+n*86400000).toISOString().slice(0,10);
+// An unavailable source can be retried briefly. Treat a changed or unreadable
+// tariff as an immediate problem. Nothing here advances an app review date.
+export function sourceFailure(job,prior,err){
+ const rate=job.p.detailedRates??job.p,day=job.day;
+ const lastRead=prior?.lastRead??rate.checkedAt;
+ const recent=typeof lastRead==='string'&&lastRead<=day&&lastRead>=plus(day,-7);
+ const transient=err.name==='TimeoutError'||err.message==='fetch failed'||
+   /^(HTTP (403|408|429|5\d\d)|Source requests human verification)$/.test(err.message);
+ const retry=!!(transient&&recent&&rate.checkedAt<=day&&rate.reviewBy>plus(day,14));
+ return {state:retry?'retry':'review',lastRead,attempt:day,
+   reason:transient?err.message:'Source or tariff validation failed'};
+}
 export function replaceRecord(target,next) {
  const copy=structuredClone(next);
  for(const key of Object.keys(target))delete target[key];

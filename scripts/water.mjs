@@ -38,7 +38,7 @@ const sources=[
  }],
  ['NZ','Christchurch City Council','https://ccc.govt.nz/services/rates-and-valuations/setting-rates-and-valuations/this-years-rates',(t,y,s,p)=>{
    const table=t.split('Our rates for '+y+'/'+(y+1)+' are shown in the table below.');
-   assert.equal(table.length,2);
+   assert.equal(table.length,2,'Missing or ambiguous Christchurch annual charges table');
    t=table[1].slice(0,2500);
    assert(t.includes('average house with a capital value (CV) of $845,000.'));
    const [rate,total]=values(t,/ Water Connected (\d+\.\d+) cents per \$ CV \$(\d+\.\d\d) Water not Connected /g);

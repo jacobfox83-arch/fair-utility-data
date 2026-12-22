@@ -68,6 +68,8 @@ The app stops displaying expired prices when the local review date ends. New pro
 
 Every refresh downloads the complete directory. Phones can skip months of updates and do not need to receive each intermediate version. The publisher retries incomplete Pages deployments and keeps a verified result for each unchanged input. A failed source check leaves its prior terms in place up to the original review deadline.
 
+The [public verification log](https://jacobfox83-arch.github.io/fair-utility-data/rate-state.json) tracks the latest direct checks separately from the date on each offer. A temporary outage with a verified price from the past week and more than 14 days remaining creates a warning and a retry the following day. Missing prices, inconsistent terms, failures near expiry and widespread outages require immediate review. Supplier requests stop after 15 minutes to allow other verified rates to publish. No failed check extends a price.
+
 The daily source list covers 159 listings across all five services. In addition to energy, it checks 20 broadband and mobile listings and five dated council or water company tariffs. The [UK updater](scripts/octopus.mjs) matches both Direct Debit charges for each quarter in London time, including clock changes. [Promotion dates](scripts/providers.json) allow a temporary plan to end without removing the normal plans.
 
 A separate [annual data check](scripts/eia.py) reconciles 172 historical US electricity and gas examples against the underlying EIA files on manual refresh, monthly and as review dates approach. Only an exact match can renew the review window. Prices and the visible survey year remain untouched. The 2025 dataset requires a new review before September 2027.

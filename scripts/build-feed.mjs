@@ -6,7 +6,7 @@ import {sourceJobs,approvedChanges,validateTransition} from './publish-rates.mjs
 import {telecomJobs} from './telecom.mjs';
 import {northAmericaJobs} from './north-america.mjs';
 import {waterJobs} from './water.mjs';
-import {digest,readDeployment,inherit,replaceRecord,updateTelecom,verifyEia} from './refresh.mjs';
+import {digest,readDeployment,inherit,replaceRecord,updateTelecom,verifyEia,sourceFailure,requestWindow} from './refresh.mjs';
 
 const root='https://jacobfox83-arch.github.io/fair-utility-data/';
 const feed='fair-data-v2.json';
@@ -17,15 +17,17 @@ const api=process.argv.includes('--refresh');
 const now=new Date();
 const dayIn=timeZone=>new Intl.DateTimeFormat('sv-SE',{timeZone}).format(now);
 const today=dayIn('Pacific/Auckland');
-const results=[], issues=[];
+const results=[], issues=[], retries=[];
 const directory='site';
 fs.mkdirSync(directory,{recursive:true});
 const write=(file,obj)=>fs.writeFileSync(directory+'/'+file,JSON.stringify(obj,null,2)+'\n');
 const read=async(url,headers={},html=false)=>{
  const res=await fetch(url,{signal:AbortSignal.timeout(15000),headers:{accept:html?'text/html':'application/json',...headers},redirect:html?'follow':'error'});
- assert.equal(new URL(url).host,new URL(res.url).host);
+ assert.equal(new URL(url).host,new URL(res.url).host,'Unexpected redirect to a different site');
  if(!res.ok)throw Error('HTTP '+res.status);
  const text=await res.text();assert(text.length<6000000,'response size');
+ if(html&&/<title[^>]*>\s*(?:Just a moment\.{3}|Access Denied|Human Verification|Attention Required! \| Cloudflare)\s*<\/title>/i.test(text))
+   throw Error('Source requests human verification');
  return html?text:JSON.parse(text);
 };
 const get=path=>read(root+path+'?fair_refresh='+Date.now());
@@ -33,7 +35,7 @@ const {live,oldState}=await readDeployment(get,delay);
 fs.writeFileSync('prior-deployment.json',JSON.stringify(live));
 const changes=approvedChanges(d,local('scripts/approved-rates.json'),dayIn('America/Toronto'));
 results.push(...changes.map(n=>n+' scheduled rate'));
-const state={input:digest(base),sources:{}};
+const state={input:digest(base),sources:{},checks:{}};
 const queue=sourceJobs(d,dayIn('Australia/Sydney'),dayIn('Europe/London'),{
  'FortisBC Energy':dayIn('America/Vancouver'),'Liberty New Brunswick':dayIn('America/Moncton')},today);
 queue.push(...telecomJobs(d,{AU:dayIn('Australia/Sydney'),NZ:today}));
@@ -41,11 +43,14 @@ queue.push(...northAmericaJobs(d,{US:dayIn('America/New_York'),CA:dayIn('America
 queue.push(...waterJobs(d,{UK:dayIn('Europe/London'),NZ:today}));
 assert(queue.length>=159);
 const total=queue.length;
+const checkBudget=requestWindow();
 let verified=0,retained=0;
 async function update(job){
  const {code,service,p,day}=job;
  const {id,reused}=inherit(job,live,oldState,state);
  if(reused)retained++;
+ const prior=reused?oldState.checks?.[id]:undefined;
+ if(prior)state.checks[id]=prior;
  if(!api)return;
  const copy=structuredClone(p);
  try{
@@ -53,7 +58,8 @@ async function update(job){
   for(const url of job.urls){
     let v;
     for(let n=0;n<2;n++){
-      try{v=await read(url,code==='AU'?{'x-v':'3'}:{},job.html);break;}
+      checkBudget();
+      try{v=await read(url,p.aer?{'x-v':'3'}:{},job.html);break;}
       catch(e){if(n)throw e;await delay(1500);}
     }
     data.push(v);
@@ -64,11 +70,14 @@ async function update(job){
    replaceRecord(p,copy);
    results.push(id+' as of '+day);
   }
+  state.checks[id]={state:'verified',lastRead:day};
   verified++;
  }catch(e){
-  const warning=id+' — '+e.message.split('\n')[0].slice(0,100);
+  const check=state.checks[id]=sourceFailure(job,prior,e);
+  const warning=id+' — '+e.message.split('\n')[0].slice(0,100)+' (last verified '+check.lastRead+')';
   console.warn('::warning::'+warning);
-  issues.push(warning);
+  (check.state==='retry'?retries:issues).push(warning);
+  if(e.message==='Supplier request budget exhausted')return;
  }
  await delay(1000);
 }
@@ -106,6 +115,7 @@ for(const job of queue){
 const groups=[...byHost.values()].sort((a,b)=>b.length-a.length);
 async function worker(){while(groups.length)for(const job of groups.shift())await update(job);}
 await Promise.all([annual(),worker(),worker(),worker(),worker()]);
+if(retries.length>total*.05)issues.push('More than 5% of supplier checks are unavailable');
 validateTransition(base,d);
 const same=isDeepStrictEqual({...d,updatedAt:live.updatedAt},live);
 if(same)d.updatedAt=live.updatedAt;
@@ -119,7 +129,8 @@ write(feed,d);write('rate-state.json',state);
 for(const file of ['privacy-policy.html','app-ads.txt','sponsor.json','fair-data.json'])fs.copyFileSync(file,directory+'/'+file);
 const summary=['### FAIR price publication · '+today,
  api?verified+'/'+total+' supplier records verified.':retained+' previous API results preserved.',
- 'Feed '+d.updatedAt, ...results.map(x=>'- Updated '+x),...issues.map(x=>'- Needs review '+x)].join('\n')+'\n';
+ 'Feed '+d.updatedAt, ...results.map(x=>'- '+x),...retries.map(x=>'- Retained dated prices, retry next run '+x),
+ ...issues.map(x=>'- Needs review '+x)].join('\n')+'\n';
 console.log(summary);
 if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
 if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'issues='+issues.length+'\n');

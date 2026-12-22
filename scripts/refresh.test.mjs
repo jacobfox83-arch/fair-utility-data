@@ -2,9 +2,35 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {checkpoint} from './price-history.mjs';
-import {digest,readDeployment,inherit,replaceRecord,updateTelecom,reconcileEia} from './refresh.mjs';
+import {digest,readDeployment,inherit,replaceRecord,updateTelecom,reconcileEia,sourceFailure,requestWindow} from './refresh.mjs';
 
 const data=()=>JSON.parse(fs.readFileSync('fair-data-v2.json'));
+test('unresponsive suppliers cannot exhaust the 25 minute workflow deadline',()=>{
+ let ms=0,attempts=0;
+ const allow=requestWindow(()=>ms);
+ for(let i=0;i<110;i++){
+   try{allow();attempts++;ms+=32500;}
+   catch(e){assert.match(e.message,/budget exhausted/);}
+ }
+ assert.equal(attempts,28);
+ assert(ms<16*60000);
+});
+test('outages keep the verified dates, never reset the retry limit and expire into review',()=>{
+ const p={detailedRates:{checkedAt:'2026-12-01',reviewBy:'2027-03-31'}};
+ const job={day:'2026-12-06',p},before=structuredClone(p);
+ const denied=new Error('HTTP 403');
+ const a=sourceFailure(job,undefined,denied);
+ assert.equal(a.state,'retry');
+ job.day='2026-12-09';
+ assert.equal(sourceFailure(job,a,denied).state,'review');
+ const fresh={lastRead:'2026-12-08'};
+ assert.equal(sourceFailure(job,fresh,denied).state,'retry');
+ for(const reason of ['HTTP 404','Unexpected subscription change','Missing or ambiguous official water charges'])
+   assert.equal(sourceFailure(job,fresh,new Error(reason)).state,'review');
+ job.day='2027-03-17';
+ assert.equal(sourceFailure(job,{lastRead:job.day},denied).state,'review');
+ assert.deepEqual(p,before);
+});
 const state=feed=>({input:digest(feed),output:digest(feed),sources:{}});
 test('an inconsistent Pages rollout is retried and never mixed with an older state',async()=>{
  const feed=data(),meta=state(feed);
