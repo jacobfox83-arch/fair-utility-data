@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T12:08:26.067Z",
+  "updatedAt": "2026-12-22T12:27:35.352Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -2837,6 +2837,32 @@
               ]
             }
           ]
+        },
+        {
+          "name": "LPG4U · Christchurch",
+          "website": "https://lpg4u.nz/our-services/gas-prices",
+          "regions": [
+            "Canterbury"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "source": "https://lpg4u.nz/our-services/gas-prices",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-31",
+          "tagline": "Christchurch metro base price. Delivery and supply surcharges extra.",
+          "plans": [
+            {
+              "name": "45 kg LPG · from $155 plus fees",
+              "unitRate": 0.2530612244897959,
+              "unit": "kWh",
+              "dailyCharge": 0,
+              "monthlyFee": 9.333333333333334,
+              "features": [
+                "Average cost over time using about 612.5 kWh per refill. Includes $56 per year each for two bottles. Check the weekly surcharges before ordering."
+              ]
+            }
+          ]
         }
       ],
       "water": [
@@ -2935,6 +2961,408 @@
               ]
             }
           ]
+        },
+        {
+          "name": "Tauranga City Council",
+          "website": "https://www.tauranga.govt.nz/property-and-rates/water-rates",
+          "regions": [
+            "Bay of Plenty"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "source": "https://www.tauranga.govt.nz/property-and-rates/water-rates",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15",
+          "tagline": "Metered use only. Excludes fixed council rates and wastewater.",
+          "plans": [
+            {
+              "name": "Water usage only",
+              "unitRate": 4.16,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
+              "features": [
+                "Local council supply area only. Add any property, supply or connection fees."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Whangārei District Council",
+          "website": "https://www.wdc.govt.nz/Council/Council-documents/Fees-and-Charges/Water-Fees",
+          "regions": [
+            "Northland"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "source": "https://www.wdc.govt.nz/Council/Council-documents/Fees-and-Charges/Water-Fees",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15",
+          "tagline": "Metered use only. Excludes fixed council rates and wastewater.",
+          "plans": [
+            {
+              "name": "Water usage only",
+              "unitRate": 4.38,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
+              "features": [
+                "Local council supply area only. Add any property, supply or connection fees."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nelson City Council",
+          "website": "https://www.nelson.govt.nz/2services/1fees-and-charges",
+          "regions": [
+            "Nelson-Marlborough"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "source": "https://www.nelson.govt.nz/2services/1fees-and-charges",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15",
+          "tagline": "Metered use only. Excludes fixed council rates and wastewater.",
+          "plans": [
+            {
+              "name": "Water usage only",
+              "unitRate": 2.989,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
+              "features": [
+                "Local council supply area only. Add any property, supply or connection fees. First 10,000 m³ each year."
+              ],
+              "maxUsage": 833.33
+            }
+          ]
+        },
+        {
+          "name": "Timaru District Council",
+          "website": "https://www.timaru.govt.nz/__data/assets/pdf_file/0006/1156956/Resolution-to-Set-Rates-2026-27.pdf#page=3",
+          "regions": [
+            "Canterbury"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Timaru urban scheme. Connected, unmetered dwelling. Excludes wastewater.",
+          "plans": [
+            {
+              "name": "Confirm local charges",
+              "quoteOnly": true,
+              "features": [
+                "Confirm eligibility and the council rate for your address."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.timaru.govt.nz/__data/assets/pdf_file/0006/1156956/Resolution-to-Set-Rates-2026-27.pdf#page=3",
+            "tagline": "Timaru urban scheme. Connected, unmetered dwelling. Excludes wastewater.",
+            "reviewBy": "2027-03-31",
+            "checkedAt": "2026-12-22",
+            "plans": [
+              {
+                "name": "Urban water supply only",
+                "monthlyPrice": 70.37666666666667,
+                "features": [
+                  "$844.52 a year divided by 12. Timaru urban scheme. Connected, unmetered dwelling. Excludes wastewater."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Palmerston North City Council",
+          "website": "https://www.pncc.govt.nz/files/assets/public/v/7/documents/rates/rates-booklet-2026.pdf#page=10",
+          "regions": [
+            "Manawatū-Whanganui"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Connected Palmerston North household. Excludes wastewater.",
+          "plans": [
+            {
+              "name": "Confirm local charges",
+              "quoteOnly": true,
+              "features": [
+                "Confirm eligibility and the council rate for your address."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.pncc.govt.nz/files/assets/public/v/7/documents/rates/rates-booklet-2026.pdf#page=10",
+            "tagline": "Connected Palmerston North household. Excludes wastewater.",
+            "reviewBy": "2027-03-31",
+            "checkedAt": "2026-12-22",
+            "plans": [
+              {
+                "name": "Water supply only",
+                "monthlyPrice": 37.416666666666664,
+                "features": [
+                  "$449.00 a year divided by 12. Connected Palmerston North household. Excludes wastewater."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Hastings District Council",
+          "website": "https://www.hastingsdc.govt.nz/services/properties-and-rates/rates/rates-charges/",
+          "regions": [
+            "Hawke's Bay"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "One connected Hastings household. Excludes wastewater and extraordinary use.",
+          "plans": [
+            {
+              "name": "Confirm local charges",
+              "quoteOnly": true,
+              "features": [
+                "Confirm eligibility and the council rate for your address."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.hastingsdc.govt.nz/services/properties-and-rates/rates/rates-charges/",
+            "tagline": "One connected Hastings household. Excludes wastewater and extraordinary use.",
+            "reviewBy": "2027-03-31",
+            "checkedAt": "2026-12-22",
+            "plans": [
+              {
+                "name": "Water supply only",
+                "monthlyPrice": 66.91666666666667,
+                "features": [
+                  "$803.00 a year divided by 12. One connected Hastings household. Excludes wastewater and extraordinary use."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Stratford District Council",
+          "website": "https://www.stratford.govt.nz/repository/libraries/id%3A2cvuccagl1cxbygm8445/hierarchy/Council%20Documents/Annual%20Plans%20and%20Reports/Annual%20Plans/Annual%20Plan%202026-2027%20PDF#page=117",
+          "regions": [
+            "Taranaki"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "One standard Stratford household connection. Excludes wastewater and extraordinary use.",
+          "plans": [
+            {
+              "name": "Confirm local charges",
+              "quoteOnly": true,
+              "features": [
+                "Confirm eligibility and the council rate for your address."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.stratford.govt.nz/repository/libraries/id%3A2cvuccagl1cxbygm8445/hierarchy/Council%20Documents/Annual%20Plans%20and%20Reports/Annual%20Plans/Annual%20Plan%202026-2027%20PDF#page=117",
+            "tagline": "One standard Stratford household connection. Excludes wastewater and extraordinary use.",
+            "reviewBy": "2027-03-31",
+            "checkedAt": "2026-12-22",
+            "plans": [
+              {
+                "name": "Water supply only",
+                "monthlyPrice": 71.33333333333333,
+                "features": [
+                  "$856.00 a year divided by 12. One standard Stratford household connection. Excludes wastewater and extraordinary use."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Queenstown Lakes District Council",
+          "website": "https://www.qldc.govt.nz/services/water-services-cco/what-you-pay-for-water-wastewater-and-stormwater",
+          "regions": [
+            "Otago"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Water only. Council example with $340 fixed and $297.69 based on property value.",
+          "plans": [
+            {
+              "name": "Confirm local charges",
+              "quoteOnly": true,
+              "features": [
+                "Confirm eligibility and the council rate for your address."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.qldc.govt.nz/services/water-services-cco/what-you-pay-for-water-wastewater-and-stormwater",
+            "tagline": "Water only. Council example with $340 fixed and $297.69 based on property value.",
+            "reviewBy": "2027-03-31",
+            "checkedAt": "2026-12-22",
+            "plans": [
+              {
+                "name": "Example · $1.5m Queenstown home",
+                "monthlyPrice": 53.14083333333334,
+                "features": [
+                  "$637.69 a year divided by 12. Water only. Council example with $340 fixed and $297.69 based on property value."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Waikato District Council · IAWAI",
+          "website": "https://www.waikatodistrict.govt.nz/services-facilities/water/water-supply/water-meters/how-much-am-i-charged-for-water",
+          "regions": [
+            "Waikato"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "source": "https://www.waikatodistrict.govt.nz/services-facilities/water/water-supply/water-meters/how-much-am-i-charged-for-water",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15",
+          "tagline": "Waikato District metered homes only. Excludes wastewater.",
+          "plans": [
+            {
+              "name": "Metered water supply",
+              "unitRate": 2.74,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 49.501666666666665,
+              "features": [
+                "Includes the annual connected rate of $594.02 spread over 12 months."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Kāpiti Coast District Council",
+          "website": "https://www.kapiticoast.govt.nz/WaterRatesChange",
+          "regions": [
+            "Wellington"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "source": "https://www.kapiticoast.govt.nz/WaterRatesChange",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15",
+          "tagline": "Kāpiti only. Excludes annual fixed rates and wastewater.",
+          "plans": [
+            {
+              "name": "Water usage only",
+              "unitRate": 2.27,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
+              "features": [
+                "Metered drinking water including GST."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Gisborne District Council",
+          "website": "https://www.gdc.govt.nz/council/fees-and-charges",
+          "regions": [
+            "Gisborne"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "source": "https://www.gdc.govt.nz/council/fees-and-charges",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15",
+          "tagline": "Metered supply only. Excludes fixed charges and wastewater.",
+          "plans": [
+            {
+              "name": "Water usage only",
+              "unitRate": 2.668,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
+              "features": [
+                "$2.32 per cubic metre plus 15% GST."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Southland District Council",
+          "website": "https://www.southlanddc.govt.nz/assets/Annual-and-Long-Term-Plans/Plans/2026-2027-Annual-Plan.pdf#page=13",
+          "regions": [
+            "Southland"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Council residential example for a standard water connection. Check your township. Excludes wastewater.",
+          "plans": [
+            {
+              "name": "Confirm local charges",
+              "quoteOnly": true,
+              "features": [
+                "Confirm eligibility and the council rate for your address."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.southlanddc.govt.nz/assets/Annual-and-Long-Term-Plans/Plans/2026-2027-Annual-Plan.pdf#page=13",
+            "tagline": "Council residential example for a standard water connection. Check your township. Excludes wastewater.",
+            "reviewBy": "2027-03-31",
+            "checkedAt": "2026-12-22",
+            "plans": [
+              {
+                "name": "District water example",
+                "monthlyPrice": 93,
+                "features": [
+                  "$1116.00 a year divided by 12. Council residential example for a standard water connection. Check your township. Excludes wastewater."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Westland District Council",
+          "website": "https://westlanddc.govt.nz/media/luhhoe5o/annual-plan-2026-27-adopted.pdf#page=28",
+          "regions": [
+            "West Coast"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Connected, unmetered Westland home. Excludes sewerage and extra local levies.",
+          "plans": [
+            {
+              "name": "Confirm local charges",
+              "quoteOnly": true,
+              "features": [
+                "Confirm eligibility and the council rate for your address."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://westlanddc.govt.nz/media/luhhoe5o/annual-plan-2026-27-adopted.pdf#page=28",
+            "tagline": "Connected, unmetered Westland home. Excludes sewerage and extra local levies.",
+            "reviewBy": "2027-03-31",
+            "checkedAt": "2026-12-22",
+            "plans": [
+              {
+                "name": "Treated water supply",
+                "monthlyPrice": 76.83333333333333,
+                "features": [
+                  "$922.00 a year divided by 12. Connected, unmetered Westland home. Excludes sewerage and extra local levies."
+                ]
+              }
+            ]
+          }
         }
       ],
       "internet": [
@@ -6734,7 +7162,7 @@
           ],
           "plans": [
             {
-              "name": "Bottled LPG",
+              "name": "LPG · local delivery quote",
               "quoteOnly": true,
               "features": [
                 "Ask for a delivered cylinder price, bottle size, annual rental and any extra delivery fees. Compare the average monthly cost."
@@ -11305,7 +11733,23 @@
                 "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
               ]
             }
-          ]
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/CA1910067",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Los Angeles, CA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 94.65,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "NYC Water Board",
@@ -11342,6 +11786,3246 @@
                   "Converted from $13.86 per 100 cubic feet. Minimum $1.27 per day over 30 days. Excludes special programmes."
                 ],
                 "dailyMinimum": 1.27
+              }
+            ]
+          }
+        },
+        {
+          "name": "Central Arkansas Water",
+          "website": "https://whatwatercosts.org/utility/AR0000465",
+          "regions": [
+            "Arkansas"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Little Rock, AR area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/AR0000465",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Little Rock, AR · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 33.45,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Denver Water",
+          "website": "https://whatwatercosts.org/utility/CO0116001",
+          "regions": [
+            "Colorado"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Denver, CO area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/CO0116001",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Denver, CO · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 42.55,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective June 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "South Central Connecticut Regional Water Authority",
+          "website": "https://whatwatercosts.org/utility/CT0930011",
+          "regions": [
+            "Connecticut"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Milford city, CT area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/CT0930011",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Milford city, CT · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 67.02,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 2, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "DC Water",
+          "website": "https://whatwatercosts.org/utility/DC0000002",
+          "regions": [
+            "District of Columbia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Washington, DC area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/DC0000002",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Washington, DC · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 73.79,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Miami-Dade Water and Sewer Department",
+          "website": "https://whatwatercosts.org/utility/FL4130871",
+          "regions": [
+            "Florida"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Miami, FL area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/FL4130871",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Miami, FL · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 27.18,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Honolulu Board of Water Supply",
+          "website": "https://whatwatercosts.org/utility/HI0000331",
+          "regions": [
+            "Hawaii"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Urban Honolulu, HI area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/HI0000331",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Urban Honolulu, HI · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 57.18,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Chicago Department of Water Management",
+          "website": "https://whatwatercosts.org/utility/IL0316000",
+          "regions": [
+            "Illinois"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Chicago, IL area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/IL0316000",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Chicago, IL · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 29.82,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published September 28, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Des Moines Water Works",
+          "website": "https://whatwatercosts.org/utility/IA7727031",
+          "regions": [
+            "Iowa"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Des Moines, IA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/IA7727031",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Des Moines, IA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 49.9,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Wichita Water & Sewer",
+          "website": "https://whatwatercosts.org/utility/KS2017308",
+          "regions": [
+            "Kansas"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Wichita, KS area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/KS2017308",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Wichita, KS · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 43.14,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Louisville Water",
+          "website": "https://whatwatercosts.org/utility/KY0560258",
+          "regions": [
+            "Kentucky"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Louisville/Jefferson County, KY area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/KY0560258",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Louisville/Jefferson County, KY · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 40.02,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Baton Rouge Water Company",
+          "website": "https://whatwatercosts.org/utility/LA1033005",
+          "regions": [
+            "Louisiana"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Baton Rouge, LA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/LA1033005",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Baton Rouge, LA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 19.87,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Portland Water District",
+          "website": "https://whatwatercosts.org/utility/ME0091300",
+          "regions": [
+            "Maine"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Portland, ME area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/ME0091300",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Portland, ME · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 35.4,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Washington Suburban Sanitary Commission (WSSC)",
+          "website": "https://whatwatercosts.org/utility/MD0150005",
+          "regions": [
+            "Maryland"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Clinton, MD area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MD0150005",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Clinton, MD · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 70.32,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Detroit Water and Sewerage Department",
+          "website": "https://whatwatercosts.org/utility/MI0001800",
+          "regions": [
+            "Michigan"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Detroit, MI area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MI0001800",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Detroit, MI · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 36.16,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Minneapolis Water Works",
+          "website": "https://whatwatercosts.org/utility/MN1270024",
+          "regions": [
+            "Minnesota"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Minneapolis, MN area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MN1270024",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Minneapolis, MN · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 42.87,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "JXN Water",
+          "website": "https://whatwatercosts.org/utility/MS0250008",
+          "regions": [
+            "Mississippi"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Jackson, MS area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MS0250008",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Jackson, MS · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 50,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Billings Water System",
+          "website": "https://whatwatercosts.org/utility/MT0000153",
+          "regions": [
+            "Montana"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Billings, MT area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MT0000153",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Billings, MT · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 40.07,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Metropolitan Utilities District",
+          "website": "https://whatwatercosts.org/utility/NE3105507",
+          "regions": [
+            "Nebraska"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Omaha, NE area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NE3105507",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Omaha, NE · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 37.19,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 2, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Las Vegas Valley Water District",
+          "website": "https://whatwatercosts.org/utility/NV0000090",
+          "regions": [
+            "Nevada"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Las Vegas, NV area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NV0000090",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Las Vegas, NV · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 46.18,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Manchester Water Works",
+          "website": "https://whatwatercosts.org/utility/NH1471010",
+          "regions": [
+            "New Hampshire"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Manchester, NH area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NH1471010",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Manchester, NH · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 29.29,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Veolia Water New Jersey – Hackensack",
+          "website": "https://whatwatercosts.org/utility/NJ0238001",
+          "regions": [
+            "New Jersey"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Paramus, NJ area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NJ0238001",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Paramus, NJ · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 75.81,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective August 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Albuquerque Bernalillo County Water Utility Authority",
+          "website": "https://whatwatercosts.org/utility/NM3510701",
+          "regions": [
+            "New Mexico"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Albuquerque, NM area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NM3510701",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Albuquerque, NM · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 36.75,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Charlotte Water",
+          "website": "https://whatwatercosts.org/utility/NC0160010",
+          "regions": [
+            "North Carolina"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Charlotte, NC area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NC0160010",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Charlotte, NC · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 27.77,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Fargo Water Department",
+          "website": "https://whatwatercosts.org/utility/ND0900336",
+          "regions": [
+            "North Dakota"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Fargo, ND area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/ND0900336",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Fargo, ND · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 33.2,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 13, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Cleveland Water",
+          "website": "https://whatwatercosts.org/utility/OH1801212",
+          "regions": [
+            "Ohio"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Cleveland, OH area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/OH1801212",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Cleveland, OH · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 39.65,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Portland Water Bureau",
+          "website": "https://whatwatercosts.org/utility/OR4100657",
+          "regions": [
+            "Oregon"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Portland, OR area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/OR4100657",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Portland, OR · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 97.94,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Philadelphia Water Department",
+          "website": "https://whatwatercosts.org/utility/PA1510001",
+          "regions": [
+            "Pennsylvania"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Philadelphia, PA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/PA1510001",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Philadelphia, PA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 69.17,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective September 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Providence Water",
+          "website": "https://whatwatercosts.org/utility/RI1592024",
+          "regions": [
+            "Rhode Island"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Cranston, RI area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/RI1592024",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Cranston, RI · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 48.59,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Greenville Water",
+          "website": "https://whatwatercosts.org/utility/SC2310001",
+          "regions": [
+            "South Carolina"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Greenville, SC area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/SC2310001",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Greenville, SC · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 17.55,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Sioux Falls Water Division",
+          "website": "https://whatwatercosts.org/utility/SD4600294",
+          "regions": [
+            "South Dakota"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Sioux Falls, SD area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/SD4600294",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Sioux Falls, SD · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 38.93,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Metro Water Services",
+          "website": "https://whatwatercosts.org/utility/TN0000494",
+          "regions": [
+            "Tennessee"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Nashville-Davidson, TN area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/TN0000494",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Nashville-Davidson, TN · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 36.44,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Houston Water",
+          "website": "https://whatwatercosts.org/utility/TX1010013",
+          "regions": [
+            "Texas"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Houston, TX area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/TX1010013",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Houston, TX · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 62.98,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective April 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Burlington Water Resources",
+          "website": "https://whatwatercosts.org/utility/VT0005053",
+          "regions": [
+            "Vermont"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Burlington, VT area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/VT0005053",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Burlington, VT · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 50.99,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Fairfax Water",
+          "website": "https://whatwatercosts.org/utility/VA6059501",
+          "regions": [
+            "Virginia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "McLean, VA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/VA6059501",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "McLean, VA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 31.95,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective April 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Seattle Public Utilities",
+          "website": "https://whatwatercosts.org/utility/WA5377050",
+          "regions": [
+            "Washington"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Seattle, WA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/WA5377050",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Seattle, WA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 73.58,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "West Virginia American Water – Kanawha Valley Water System",
+          "website": "https://whatwatercosts.org/utility/WV3302016",
+          "regions": [
+            "West Virginia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Charleston, WV area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/WV3302016",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Charleston, WV · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 149.47,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Cheyenne Board of Public Utilities",
+          "website": "https://whatwatercosts.org/utility/WY5600011",
+          "regions": [
+            "Wyoming"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Cheyenne, WY area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/WY5600011",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Cheyenne, WY · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 48.01,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City and Borough of Juneau Water Utility",
+          "website": "https://whatwatercosts.org/utility/AK2110342",
+          "regions": [
+            "Alaska"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Juneau, AK area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/AK2110342",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Juneau, AK · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 38.98,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Tucson Water",
+          "website": "https://whatwatercosts.org/utility/AZ0410112",
+          "regions": [
+            "Arizona"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Tucson, AZ area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/AZ0410112",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Tucson, AZ · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 52.54,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Fayetteville Utilities Department",
+          "website": "https://whatwatercosts.org/utility/AR0000569",
+          "regions": [
+            "Arkansas"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Fayetteville, AR area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/AR0000569",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Fayetteville, AR · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 39.13,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "East Bay Municipal Utility District",
+          "website": "https://whatwatercosts.org/utility/CA0110005",
+          "regions": [
+            "California"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Oakland, CA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/CA0110005",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Oakland, CA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 97.34,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Aurora Water",
+          "website": "https://whatwatercosts.org/utility/CO0103005",
+          "regions": [
+            "Colorado"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Aurora, CO area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/CO0103005",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Aurora, CO · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 51.99,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "The Metropolitan District",
+          "website": "https://whatwatercosts.org/utility/CT0640011",
+          "regions": [
+            "Connecticut"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "West Hartford, CT area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/CT0640011",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "West Hartford, CT · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 86.16,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Wilmington Water Utility",
+          "website": "https://whatwatercosts.org/utility/DE0000663",
+          "regions": [
+            "Delaware"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Wilmington, DE area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/DE0000663",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Wilmington, DE · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 62.32,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "JEA Major Grid",
+          "website": "https://whatwatercosts.org/utility/FL2161328",
+          "regions": [
+            "Florida"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Jacksonville, FL area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/FL2161328",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Jacksonville, FL · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 26.47,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Gwinnett County Department of Water Resources",
+          "website": "https://whatwatercosts.org/utility/GA1350004",
+          "regions": [
+            "Georgia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Mulberry, GA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/GA1350004",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Mulberry, GA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 42.18,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Meridian Water Division",
+          "website": "https://whatwatercosts.org/utility/ID4010097",
+          "regions": [
+            "Idaho"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Meridian, ID area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/ID4010097",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Meridian, ID · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 20.55,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Aurora Water",
+          "website": "https://whatwatercosts.org/utility/IL0894070",
+          "regions": [
+            "Illinois"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Aurora, IL area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/IL0894070",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Aurora, IL · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 55.44,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Fort Wayne City Utilities",
+          "website": "https://whatwatercosts.org/utility/IN5202020",
+          "regions": [
+            "Indiana"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Fort Wayne, IN area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/IN5202020",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Fort Wayne, IN · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 41.57,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective June 22, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Kentucky American Water – Central Division",
+          "website": "https://whatwatercosts.org/utility/KY0340250",
+          "regions": [
+            "Kentucky"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Lexington-Fayette, KY area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/KY0340250",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Lexington-Fayette, KY · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 67.08,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Kennebunk, Kennebunkport & Wells Water District",
+          "website": "https://whatwatercosts.org/utility/ME0090760",
+          "regions": [
+            "Maine"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Kennebunk, ME area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/ME0090760",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Kennebunk, ME · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 57.41,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective March 2, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Baltimore City Water System",
+          "website": "https://whatwatercosts.org/utility/MD0300002",
+          "regions": [
+            "Maryland"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Baltimore, MD area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MD0300002",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Baltimore, MD · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 62.29,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Springfield Water and Sewer Commission",
+          "website": "https://whatwatercosts.org/utility/MA1281000",
+          "regions": [
+            "Massachusetts"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Springfield, MA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MA1281000",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Springfield, MA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 65.77,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Grand Rapids Water System",
+          "website": "https://whatwatercosts.org/utility/MI0002790",
+          "regions": [
+            "Michigan"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Grand Rapids, MI area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MI0002790",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Grand Rapids, MI · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 36.72,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Saint Paul Regional Water Services",
+          "website": "https://whatwatercosts.org/utility/MN1620026",
+          "regions": [
+            "Minnesota"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "St. Paul, MN area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MN1620026",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "St. Paul, MN · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 52.36,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Kansas City Water Services Department (KC Water)",
+          "website": "https://whatwatercosts.org/utility/MO1010415",
+          "regions": [
+            "Missouri"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Kansas City, MO area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MO1010415",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Kansas City, MO · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 71.66,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective May 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Missoula Water",
+          "website": "https://whatwatercosts.org/utility/MT0000294",
+          "regions": [
+            "Montana"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Missoula, MT area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MT0000294",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Missoula, MT · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 43.33,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Lincoln Water System",
+          "website": "https://whatwatercosts.org/utility/NE3110926",
+          "regions": [
+            "Nebraska"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Lincoln, NE area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NE3110926",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Lincoln, NE · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 26.14,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 9, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Pennichuck Water Works",
+          "website": "https://whatwatercosts.org/utility/NH1621010",
+          "regions": [
+            "New Hampshire"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Nashua, NH area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NH1621010",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Nashua, NH · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 69.07,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 2, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "New Jersey American Water Raritan System",
+          "website": "https://whatwatercosts.org/utility/NJ2004002",
+          "regions": [
+            "New Jersey"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Princeton, NJ area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NJ2004002",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Princeton, NJ · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 92.82,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective September 15, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Rio Rancho Utilities Department",
+          "website": "https://whatwatercosts.org/utility/NM3509623",
+          "regions": [
+            "New Mexico"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Rio Rancho, NM area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NM3509623",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Rio Rancho, NM · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 57.5,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Raleigh Water",
+          "website": "https://whatwatercosts.org/utility/NC0392010",
+          "regions": [
+            "North Carolina"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Raleigh, NC area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NC0392010",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Raleigh, NC · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 44.73,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Bismarck Water Utility",
+          "website": "https://whatwatercosts.org/utility/ND0800080",
+          "regions": [
+            "North Dakota"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Bismarck, ND area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/ND0800080",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Bismarck, ND · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 26.51,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Columbus Water & Power",
+          "website": "https://whatwatercosts.org/utility/OH2504412",
+          "regions": [
+            "Ohio"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Columbus, OH area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/OH2504412",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Columbus, OH · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 49.59,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Tulsa Water and Sewer",
+          "website": "https://whatwatercosts.org/utility/OK1020418",
+          "regions": [
+            "Oklahoma"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Tulsa, OK area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/OK1020418",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Tulsa, OK · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 37.05,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Pawtucket Water Supply Board",
+          "website": "https://whatwatercosts.org/utility/RI1592021",
+          "regions": [
+            "Rhode Island"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Pawtucket, RI area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/RI1592021",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Pawtucket, RI · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 55.23,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Charleston Water System",
+          "website": "https://whatwatercosts.org/utility/SC1010001",
+          "regions": [
+            "South Carolina"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Charleston, SC area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/SC1010001",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Charleston, SC · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 33.39,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Rapid City Water Division",
+          "website": "https://whatwatercosts.org/utility/SD4600406",
+          "regions": [
+            "South Dakota"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Rapid City, SD area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/SD4600406",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Rapid City, SD · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 65.41,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "San Antonio Water System",
+          "website": "https://whatwatercosts.org/utility/TX0150018",
+          "regions": [
+            "Texas"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "San Antonio, TX area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/TX0150018",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "San Antonio, TX · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 33.54,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 8, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Granger-Hunter Improvement District",
+          "website": "https://whatwatercosts.org/utility/UTAH18007",
+          "regions": [
+            "Utah"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "West Valley City, UT area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/UTAH18007",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "West Valley City, UT · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 29.4,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "South Burlington Water Division",
+          "website": "https://whatwatercosts.org/utility/VT0005091",
+          "regions": [
+            "Vermont"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "South Burlington, VT area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/VT0005091",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "South Burlington, VT · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 37.7,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Virginia Beach Public Utilities",
+          "website": "https://whatwatercosts.org/utility/VA3810900",
+          "regions": [
+            "Virginia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Virginia Beach, VA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/VA3810900",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Virginia Beach, VA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 45.54,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Tacoma Water Division",
+          "website": "https://whatwatercosts.org/utility/WA5386800",
+          "regions": [
+            "Washington"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Tacoma, WA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/WA5386800",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Tacoma, WA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 58.1,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Huntington District",
+          "website": "https://whatwatercosts.org/utility/WV3300608",
+          "regions": [
+            "West Virginia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Huntington, WV area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/WV3300608",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Huntington, WV · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 149.47,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 19, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Madison Water Utility",
+          "website": "https://whatwatercosts.org/utility/WI1130224",
+          "regions": [
+            "Wisconsin"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Madison, WI area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/WI1130224",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Madison, WI · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 54.23,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective May 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Casper Water",
+          "website": "https://whatwatercosts.org/utility/WY5601415",
+          "regions": [
+            "Wyoming"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Casper, WY area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/WY5601415",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Casper, WY · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 35.98,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Mobile Area Water & Sewer System",
+          "website": "https://whatwatercosts.org/utility/AL0001005",
+          "regions": [
+            "Alabama"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Mobile, AL area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/AL0001005",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Mobile, AL · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 26.55,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Mesa Water Resources",
+          "website": "https://whatwatercosts.org/utility/AZ0407095",
+          "regions": [
+            "Arizona"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Mesa, AZ area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/AZ0407095",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Mesa, AZ · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 44.88,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective April 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "DeKalb County Department of Watershed Management",
+          "website": "https://whatwatercosts.org/utility/GA0890001",
+          "regions": [
+            "Georgia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Stonecrest, GA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/GA0890001",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Stonecrest, GA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 24.98,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Nampa Waterworks Division",
+          "website": "https://whatwatercosts.org/utility/ID3140080",
+          "regions": [
+            "Idaho"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Nampa, ID area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/ID3140080",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Nampa, ID · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 20.55,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective February 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Indiana American Water – Northwest Indiana Operations",
+          "website": "https://whatwatercosts.org/utility/IN5245015",
+          "regions": [
+            "Indiana"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Gary, IN area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/IN5245015",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Gary, IN · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 84.01,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates published October 25, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Cedar Rapids Water Department",
+          "website": "https://whatwatercosts.org/utility/IA5715093",
+          "regions": [
+            "Iowa"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Cedar Rapids, IA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/IA5715093",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Cedar Rapids, IA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 46.66,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Olathe Water",
+          "website": "https://whatwatercosts.org/utility/KS2009115",
+          "regions": [
+            "Kansas"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Olathe, KS area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/KS2009115",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Olathe, KS · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 53.22,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "E Jefferson Ww District 1",
+          "website": "https://whatwatercosts.org/utility/LA1051001",
+          "regions": [
+            "Louisiana"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Metairie, LA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/LA1051001",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Metairie, LA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 31.18,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Cambridge Water Department",
+          "website": "https://whatwatercosts.org/utility/MA3049000",
+          "regions": [
+            "Massachusetts"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Cambridge, MA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/MA3049000",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Cambridge, MA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 34.6,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective April 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of North Las Vegas Utilities Department",
+          "website": "https://whatwatercosts.org/utility/NV0000175",
+          "regions": [
+            "Nevada"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "North Las Vegas, NV area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/NV0000175",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "North Las Vegas, NV · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 50.22,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Broken Arrow Municipal Authority",
+          "website": "https://whatwatercosts.org/utility/OK1021508",
+          "regions": [
+            "Oklahoma"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Broken Arrow, OK area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/OK1021508",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Broken Arrow, OK · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 54.91,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "City of Salem Water Services",
+          "website": "https://whatwatercosts.org/utility/OR4100731",
+          "regions": [
+            "Oregon"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Salem, OR area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/OR4100731",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Salem, OR · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 40.56,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective January 1, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Pennsylvania American Water – Pittsburgh System",
+          "website": "https://whatwatercosts.org/utility/PA5020039",
+          "regions": [
+            "Pennsylvania"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Pittsburgh, PA area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/PA5020039",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Pittsburgh, PA · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 139.71,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective August 13, 2026."
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "Knoxville Utilities Board (KUB)",
+          "website": "https://whatwatercosts.org/utility/TN0000366",
+          "regions": [
+            "Tennessee"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Knoxville, TN area. Confirm your local drinking water utility.",
+          "plans": [
+            {
+              "name": "Check local rate",
+              "quoteOnly": true,
+              "features": [
+                "Confirm the address and meter size with this utility."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://whatwatercosts.org/utility/TN0000366",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-01-22",
+            "tagline": "Knoxville, TN · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "plans": [
+              {
+                "name": "Example · 6,000 US gal",
+                "monthlyPrice": 51,
+                "features": [
+                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
+                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                ]
               }
             ]
           }
@@ -14337,22 +18021,27 @@
           "website": "https://www.stwater.co.uk/my-account/our-charges/metered-charges/",
           "regions": [
             "West Midlands",
-            "East Midlands",
-            "Wales"
+            "East Midlands"
           ],
-          "tagline": "Check the tariff for your address and property type.",
+          "tagline": "Zones 1–8 · standard metered supply. Excludes sewerage and drainage.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Water supply only",
+              "unitRate": 2.5503,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 4.319166666666667,
               "features": [
-                "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
+                "Includes the annual water standing charge of £51.83 spread over 12 months. Check your supply zone."
               ]
             }
-          ]
+          ],
+          "source": "https://www.stwater.co.uk/my-account/our-charges/metered-charges/",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15"
         },
         {
           "name": "United Utilities",
@@ -14386,19 +18075,25 @@
           "regions": [
             "Yorkshire"
           ],
-          "tagline": "Check York Waterworks or Yorkshire rates and the drainage services on your bill.",
+          "tagline": "Yorkshire outside York Waterworks. Excludes sewerage and drainage.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Water supply only",
+              "unitRate": 2.1838,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 4.508333333333334,
               "features": [
-                "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
+                "Includes the annual water standing charge of £54.10 spread over 12 months. Check your supply zone."
               ]
             }
-          ]
+          ],
+          "source": "https://www.yorkshirewater.com/bill-account/how-we-work-out-your-bill/customers-with-a-meter/",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15"
         },
         {
           "name": "Anglian Water",
@@ -14582,19 +18277,25 @@
           "regions": [
             "Wales"
           ],
-          "tagline": "Check the tariff for your address and property type.",
+          "tagline": "Dŵr Cymru · domestic meter below 30 mm. Excludes sewerage and drainage.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Water supply only",
+              "unitRate": 1.9527,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 4.885833333333333,
               "features": [
-                "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
+                "Includes the annual water standing charge of £58.63 spread over 12 months. Check your supply zone."
               ]
             }
-          ]
+          ],
+          "source": "https://corporate.dwrcymru.com/-/media/project/files/page-documents/corporate/library/leaflets-and-publications/your-water-meter/english/your-water-meter-2026-2027.ashx#page=2",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-02-15"
         },
         {
           "name": "NI Water",
@@ -14602,16 +18303,42 @@
           "regions": [
             "Northern Ireland"
           ],
-          "tagline": "Domestic households usually pay through rates. Check any mixed-use or metered business charges.",
+          "tagline": "Most households have no separate water bill. Mixed-use premises may have charges.",
           "supplies": [
             "water"
           ],
           "plans": [
             {
-              "name": "Check availability",
+              "name": "No separate domestic bill",
               "quoteOnly": true,
               "features": [
-                "Confirm your service address and meter size. Include any separate wastewater, drainage and standing charges."
+                "Domestic water is publicly funded. Check NI Water for business or mixed use."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Wessex Water",
+          "website": "https://www.wessexwater.co.uk/bills-and-accounts/our-charges/metered-charges",
+          "regions": [
+            "South West"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "source": "https://www.wessexwater.co.uk/bills-and-accounts/our-charges/metered-charges",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-03-31",
+          "tagline": "Wessex Water area only. Excludes sewerage and drainage.",
+          "plans": [
+            {
+              "name": "Metered water supply only",
+              "unitRate": 3.0573,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 2.5,
+              "features": [
+                "Includes the £30 annual standing charge spread over 12 months."
               ]
             }
           ]
@@ -15603,7 +19330,31 @@
                 "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
               ]
             }
-          ]
+          ],
+          "detailedRates": {
+            "source": "https://www.hydroone.com/RatesAndBilling_/ratesandcharges_/Pages/customer-choice.aspx",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-02-15",
+            "tagline": "Energy only. Excludes delivery, other charges, taxes and rebates.",
+            "plans": [
+              {
+                "name": "Winter tiered · energy only",
+                "unitRate": 0.112,
+                "unit": "kWh",
+                "dailyCharge": 0,
+                "monthlyFee": 0,
+                "features": [
+                  "Ontario residential tiered supply. First 1,000 kWh each month at 11.2¢, then 13.2¢. Actual bills also include network charges."
+                ],
+                "bands": [
+                  {
+                    "above": 1000,
+                    "unitRate": 0.132
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "Toronto Hydro",
@@ -15623,7 +19374,31 @@
                 "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
               ]
             }
-          ]
+          ],
+          "detailedRates": {
+            "source": "https://www.torontohydro.com/en/for-home/rates",
+            "checkedAt": "2026-12-22",
+            "reviewBy": "2027-02-15",
+            "tagline": "Energy only. Excludes delivery, other charges, taxes and rebates.",
+            "plans": [
+              {
+                "name": "Winter tiered · energy only",
+                "unitRate": 0.112,
+                "unit": "kWh",
+                "dailyCharge": 0,
+                "monthlyFee": 0,
+                "features": [
+                  "Ontario residential tiered supply. First 1,000 kWh each month at 11.2¢, then 13.2¢. Actual bills also include network charges."
+                ],
+                "bands": [
+                  {
+                    "above": 1000,
+                    "unitRate": 0.132
+                  }
+                ]
+              }
+            ]
+          }
         },
         {
           "name": "BC Hydro",
@@ -15683,19 +19458,26 @@
           "regions": [
             "Alberta"
           ],
-          "tagline": "Calgary and eligible Alberta addresses. Add regulated delivery and local access fees.",
+          "tagline": "Energy only. Excludes admin, delivery, local fees and tax.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Easymax · 1 year supply only",
+              "unitRate": 0.0799,
+              "unit": "kWh",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
               "features": [
-                "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
+                "Advertised combined offer. Confirm bundle eligibility. Budget about $0.36 per day extra for electricity administration.",
+                "Fixed energy component only. The total on your bill will be higher."
               ]
             }
-          ]
+          ],
+          "source": "https://www.enmax.com/sign-up/build-my-plan?ct=Residential&e=Fixed&g=Fixed&group_id=8&te=1&tg=1",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-15"
         },
         {
           "name": "EPCOR",
@@ -15703,19 +19485,26 @@
           "regions": [
             "Alberta"
           ],
-          "tagline": "Alberta. Check your city and regulated or competitive contract type.",
+          "tagline": "Energy only. Excludes admin, delivery, local fees and tax.",
           "supplies": [
             "electricity"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Encor · 1 year supply only",
+              "unitRate": 0.0699,
+              "unit": "kWh",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
               "features": [
-                "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
+                "Check your address and current service fee with Encor by EPCOR.",
+                "Fixed energy component only. The total on your bill will be higher."
               ]
             }
-          ]
+          ],
+          "source": "https://www.epcor.com/ca/en/ab/other/start-services/home/compare-electricity-rates/encor-electricity-plans.html",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-15"
         },
         {
           "name": "Manitoba Hydro",
@@ -15880,19 +19669,25 @@
           "regions": [
             "British Columbia"
           ],
-          "tagline": "Check your service region and conversion between cubic metres and gigajoules.",
+          "tagline": "Mainland and Vancouver Island. Excludes taxes and local charges.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Residential · 30 days",
+              "unitRate": 0.49415686274509807,
+              "unit": "m³",
+              "dailyCharge": 0.4216,
+              "monthlyFee": 0,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "$12.601/GJ for gas, delivery, storage and transport plus a daily charge. Approx. 25.5 m³/GJ. Check the conversion on your bill."
               ]
             }
-          ]
+          ],
+          "source": "https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2026-12-31"
         },
         {
           "name": "ATCO Gas",
@@ -15972,19 +19767,25 @@
           "regions": [
             "Quebec"
           ],
-          "tagline": "Confirm your local distributor and current gas supply rate.",
+          "tagline": "Traditional gas only. Excludes transport, balancing, distribution and tax.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Gas supply only · December",
+              "unitRate": 0.0951,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "9.510¢ per m³. Check renewable gas surcharges and your full bill."
               ]
             }
-          ]
+          ],
+          "source": "https://energir.com/files/energir_common/import/Fichiers/Affaires/Tarif/CST-EN-1dec2026.pdf#page=38",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2026-12-31"
         },
         {
           "name": "Eastward Energy",
@@ -16012,16 +19813,48 @@
           "regions": [
             "New Brunswick"
           ],
-          "tagline": "Check the current delivery and gas supply charges in GJ.",
+          "tagline": "Liberty Utility Gas December example, before taxes.",
           "supplies": [
             "gas"
           ],
           "plans": [
             {
-              "name": "Check availability",
-              "quoteOnly": true,
+              "name": "Residential · December",
+              "unitRate": 0.8180392156862745,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 22.5,
               "features": [
-                "Ask for the supply price, delivery charges, fixed fees and fuel adjustments for the same billing period."
+                "Gas $9.62/GJ plus delivery $11.24/GJ and the $22.50 monthly charge. Approx. 25.5 m³/GJ. Check the conversion on your bill."
+              ]
+            }
+          ],
+          "source": "https://naturalgasnb.com/en/for-home/accounts-billing/gas-price-update",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2026-12-31"
+        },
+        {
+          "name": "Encor by EPCOR",
+          "website": "https://www.epcor.com/ca/en/ab/other/start-services/home/encor-natural-gas-plans.html",
+          "regions": [
+            "Alberta"
+          ],
+          "supplies": [
+            "gas"
+          ],
+          "source": "https://www.epcor.com/ca/en/ab/other/start-services/home/encor-natural-gas-plans.html",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2027-01-15",
+          "tagline": "Gas only. Excludes admin, delivery, fees and tax.",
+          "plans": [
+            {
+              "name": "1 year fixed · supply only",
+              "unitRate": 0.13686274509803922,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
+              "features": [
+                "Fixed energy rate $3.49/GJ. Approx. 25.5 m³/GJ. Check the conversion on your bill."
               ]
             }
           ]
@@ -16361,6 +20194,88 @@
           "source": "https://www.fredericton.ca/media/file/law-no-w-3-arrete-no-w-3pdf-0",
           "checkedAt": "2026-12-21",
           "reviewBy": "2027-03-21"
+        },
+        {
+          "name": "City of Vancouver",
+          "website": "https://vancouver.ca/home-property-development/metered-rates.aspx",
+          "regions": [
+            "British Columbia"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "source": "https://vancouver.ca/home-property-development/metered-rates.aspx",
+          "checkedAt": "2026-12-22",
+          "reviewBy": "2026-12-31",
+          "tagline": "City meters only. Low season with the 5% billing discount. Excludes meter and sewer fees.",
+          "plans": [
+            {
+              "name": "Water usage only",
+              "unitRate": 1.4447230151679389,
+              "unit": "m³",
+              "dailyCharge": 0,
+              "monthlyFee": 0,
+              "features": [
+                "October 16 to April 30. One billing unit is 100 cubic feet."
+              ]
+            }
+          ],
+          "nextRates": [
+            {
+              "source": "https://bylaws.vancouver.ca/consolidated/14932.pdf",
+              "checkedAt": "2026-12-22",
+              "reviewBy": "2027-03-31",
+              "tagline": "City meters only. Low season. Excludes meter and sewer fees.",
+              "plans": [
+                {
+                  "name": "Water usage only",
+                  "unitRate": 1.5531854781748835,
+                  "unit": "m³",
+                  "dailyCharge": 0,
+                  "monthlyFee": 0,
+                  "features": [
+                    "January to April. $4.398 per 2,831.6 litres."
+                  ]
+                }
+              ],
+              "startsAt": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Ville de Québec",
+          "website": "https://www.ville.quebec.qc.ca/apropos/profil-financier/docs/budget2026-Detaille.pdf#page=247",
+          "regions": [
+            "Quebec"
+          ],
+          "supplies": [
+            "water"
+          ],
+          "tagline": "Québec City only. Annual charge per residential dwelling.",
+          "plans": [
+            {
+              "name": "Confirm local charges",
+              "quoteOnly": true,
+              "features": [
+                "Confirm eligibility and the council rate for your address."
+              ]
+            }
+          ],
+          "detailedRates": {
+            "source": "https://www.ville.quebec.qc.ca/apropos/profil-financier/docs/budget2026-Detaille.pdf#page=247",
+            "tagline": "Québec City only. Annual charge per residential dwelling.",
+            "reviewBy": "2026-12-31",
+            "checkedAt": "2026-12-22",
+            "plans": [
+              {
+                "name": "2026 · water and sewer",
+                "monthlyPrice": 32.166666666666664,
+                "features": [
+                  "$386.00 a year divided by 12. Québec City only. Annual charge per residential dwelling."
+                ]
+              }
+            ]
+          }
         }
       ],
       "internet": [
@@ -18890,6 +22805,76 @@
       "dailyCharge": 0,
       "monthlyFee": 0,
       "unit": "therms"
+    },
+    {
+      "country": "CA",
+      "utility": "gas",
+      "regions": [
+        "Ontario"
+      ],
+      "source": "https://www.oeb.ca/sites/default/files/ENBRIDGE-QRAM%20BG-January%202027.pdf",
+      "label": "Enbridge Gas Distribution zone · OEB example $999.95 at 2,400 m³/year. Includes fixed charges. Scaling to your use is approximate.",
+      "unitRate": 0.4166458333333333,
+      "unit": "m³",
+      "dailyCharge": 0,
+      "monthlyFee": 0,
+      "startsAt": "2026-12-22",
+      "checkedAt": "2026-12-22",
+      "reviewBy": "2026-12-31"
+    },
+    {
+      "country": "CA",
+      "utility": "gas",
+      "regions": [
+        "Ontario"
+      ],
+      "source": "https://www.oeb.ca/sites/default/files/ENBRIDGE-QRAM%20BG-January%202027.pdf",
+      "label": "Enbridge Gas Distribution zone · OEB example $1037.04 at 2,400 m³/year. Includes fixed charges. Scaling to your use is approximate.",
+      "unitRate": 0.4321,
+      "unit": "m³",
+      "dailyCharge": 0,
+      "monthlyFee": 0,
+      "startsAt": "2027-01-01",
+      "checkedAt": "2026-12-22",
+      "reviewBy": "2027-03-31"
+    },
+    {
+      "country": "CA",
+      "utility": "gas",
+      "regions": [
+        "Nova Scotia"
+      ],
+      "source": "https://eastwardenergy.com/for-home/rates/",
+      "label": "Eastward Energy · June 2026 household example before tax. $29 fixed and $29.091/GJ. About 25.5 m³/GJ. Check current charges.",
+      "unitRate": 1.1408235294117648,
+      "unit": "m³",
+      "dailyCharge": 0,
+      "monthlyFee": 29,
+      "startsAt": "2026-12-22",
+      "checkedAt": "2026-12-22",
+      "reviewBy": "2027-01-15"
+    },
+    {
+      "country": "NZ",
+      "utility": "gas",
+      "regions": [
+        "Canterbury",
+        "Otago",
+        "Northland",
+        "Southland",
+        "Nelson-Marlborough",
+        "West Coast",
+        "Gisborne"
+      ],
+      "source": "https://github.com/EECA-NZ/home-efficiency-calculator/blob/64474f55f646d3fabec533216142b1d4a76a989d/app/services/configuration/energy_costs_default.py#L92-L105",
+      "label": "Bottled LPG · NZ-wide 2026 EECA model with two 45 kg bottle rentals. Local delivery and refill prices vary.",
+      "unitRate": 0.244,
+      "unit": "kWh",
+      "dailyCharge": 0,
+      "monthlyFee": 11.5,
+      "startsAt": "2026-12-22",
+      "checkedAt": "2026-12-22",
+      "reviewBy": "2027-02-15"
     }
   ],
   "comparisonExtras": {

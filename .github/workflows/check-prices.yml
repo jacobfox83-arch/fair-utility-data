@@ -1,0 +1,33 @@
+name: FAIR pricing checks
+on:
+  push:
+    branches: [main]
+    paths: ['fair-data-v2.json', 'scripts/**', '.github/workflows/check-prices.yml']
+  pull_request:
+    paths: ['fair-data-v2.json', 'scripts/**', '.github/workflows/check-prices.yml']
+  schedule:
+    - cron: '23 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: node scripts/check-prices.mjs
+      - run: node --test scripts/prices.test.mjs
+  live:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: node scripts/check-prices.mjs --published --aer
