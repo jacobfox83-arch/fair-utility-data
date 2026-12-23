@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import fs from 'node:fs';
+import {verifyAssets} from './public-files.mjs';
+import {validateContentData} from './client-contract.mjs';
 import {setTimeout as sleep} from 'node:timers/promises';
 
 const origin='https://jacobfox83-arch.github.io/fair-utility-data/';
@@ -16,10 +18,13 @@ for(let n=0;n<12;n++){
   const [state,output]=await Promise.all(['rate-state.json','fair-data-v2.json'].map(fetchFile));
   assert.equal(state.input,digest(input));
   assert.equal(state.output,digest(output));
+  const client=validateContentData(output);
+  assert(client.valid,'Incompatible public feed: '+client.errors.join(', '));
   if(process.env.GITHUB_RUN_ID)assert.equal(state.publication,process.env.GITHUB_RUN_ID,'Stale publication');
   assert(state.maintenance?.page,'Missing monitoring report');
   const status=await fetchFile('status.html');
   assert.equal(state.maintenance.page,createHash('sha256').update(status).digest('hex'),'Stale status report');
+  await verifyAssets(origin);
   fs.mkdirSync('site',{recursive:true});
   fs.writeFileSync('site/status.html',status);
   fs.writeFileSync('site/fair-data-v2.json',JSON.stringify(output,null,2)+'\n');

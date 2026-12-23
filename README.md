@@ -44,7 +44,16 @@ FAIR 1.0.4 and later read [fair-data-v2.json](https://jacobfox83-arch.github.io/
 3. Use positive `monthlyPrice` for internet and mobile recurring fees. For metered plans, set `dailyCharge`, `monthlyFee`, `unitRate` and `unit` in the local currency and unit. Set unused fixed charges to zero. The app calculates 30 days of daily fees plus monthly fees and usage. Describe eligibility, taxes and exclusions in `tagline` and `features`. An optional positive `maxUsage` limits the estimate.
 4. For address-specific or unconfirmed prices, retain the provider website and a single plan with `quoteOnly` set to true, a name and a list of features. Omit prices, source and date fields. Omit ratings, price histories and duplicate service totals for all providers.
 5. Store public reference figures under `benchmarks` with the location, utility, source and applicable dates. Each region and utility can have one active reference at a time. These figures only appear in the separate budgeting calculator.
-6. Validate before publishing with `npm run validate:live -- --file PATH` from the app project, then commit the reviewed file to main and check the published feed with `npm run validate:live` after Pages deploys. To roll back, republish known good data with a fresh timestamp.
+6. Validate before publishing with `npm run validate:live -- --file PATH` from the app project, then commit the reviewed file to main and check the published feed with `npm run validate:live` after Pages deploys.
+
+## Recover an automatic price update
+
+1. Pick a verified [price-history commit](https://github.com/jacobfox83-arch/fair-utility-data/commits/price-history/) from before the problem. The editable directory must still match the version used by that archive. The live directory and state must be readable. To correct a manual edit, fix the editable data on main and advance its timestamp instead.
+2. Open [FAIR pricing checks](https://github.com/jacobfox83-arch/fair-utility-data/actions/workflows/check-prices.yml), choose **Run workflow** on main, and put the full 40-character lowercase commit ID into `recover_sha` only. A successful recovery issues a newer timestamp so installed apps accept the replacement. It keeps original rate deadlines. Incompatible snapshots and losses of current price coverage block publication.
+3. Check the live job and [price status](https://jacobfox83-arch.github.io/fair-utility-data/status.html). Supplier changes stay paused until resumed. Sponsor and privacy edits can still publish. A hold cannot keep expired rates on screen.
+4. Fix the supplier issue and run the workflow again with the same archive ID in `resume_sha` only. Confirm the live job succeeds and the hold clears. Leave both fields empty for a normal run.
+
+Every build checks the installed Android format, seller record, policy and sponsor settings. Only the selected sponsor logo is copied. Live verification checks these files after publication.
 
 The app refreshes on launch, reconnection, returning to the app and every ten minutes while visible. If the feed is unavailable, older than the saved version or fails validation, FAIR keeps the last usable copy.
 

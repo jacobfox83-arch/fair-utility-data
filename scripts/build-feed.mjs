@@ -10,12 +10,20 @@ import {eonJobs} from './eon.mjs';
 import {sampleJobs} from './nz-samples.mjs';
 import {fixedGroups} from './uk-fixed.mjs';
 import {usGroups} from './us-references.mjs';
+import {stageAssets} from './public-files.mjs';
+import {validateContentData} from './client-contract.mjs';
+import {recoveryPlan} from './recovery.mjs';
 import {digest,readDeployment,inherit,replaceRecord,updateTelecom,verifyEia,eiaTables,sourceFailure,requestWindow} from './refresh.mjs';
 
 const root='https://jacobfox83-arch.github.io/fair-utility-data/';
 const feed='fair-data-v2.json';
 const local=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const base=local(feed);
+const compatible=data=>{
+ const check=validateContentData(data);
+ assert(check.valid,'FAIR 1.0.10 compatibility: '+check.errors.join(', '));
+};
+compatible(base);
 const d=structuredClone(base);
 const api=process.argv.includes('--refresh');
 const retryOnly=!api&&process.argv.includes('--retry');
@@ -38,12 +46,22 @@ const read=async(url,headers={},html=false)=>{
 const get=path=>read(root+path+'?fair_refresh='+Date.now());
 const {live,oldState}=await readDeployment(get,delay);
 fs.writeFileSync('prior-deployment.json',JSON.stringify(live));
+fs.writeFileSync('prior-state.json',JSON.stringify(oldState));
+stageAssets(directory);
+const candidate=await recoveryPlan({base,live,oldState,validateContentData,validateTransition});
+if(candidate){
+ compatible(candidate.feed);
+ write(feed,candidate.feed);
+ write('rate-state.json',candidate.state);
+ const note='FAIR price recovery hold at '+candidate.state.recovery.sha+'. Supplier updates are paused until manual resume. Review dates still apply.';
+ console.warn('::warning::'+note);
+ if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,note+'\n');
+}else{
 const changes=approvedChanges(d,local('scripts/approved-rates.json'),dayIn('America/Toronto'));
 results.push(...changes.map(n=>n+' scheduled rate'));
 const state={input:digest(base),sources:{},extras:{},checks:{},additional:{},
  lastRefresh:api?now.toISOString():oldState.lastRefresh??null,
  publication:process.env.GITHUB_RUN_ID??'local'};
-fs.writeFileSync('prior-state.json',JSON.stringify(oldState));
 const queue=sourceJobs(d,dayIn('Australia/Sydney'),dayIn('Europe/London'),{
  'FortisBC Energy':dayIn('America/Vancouver'),'Liberty New Brunswick':dayIn('America/Moncton')},today);
 queue.push(...telecomJobs(d,{AU:dayIn('Australia/Sydney'),NZ:today}));
@@ -179,13 +197,13 @@ else if(!isDeepStrictEqual(d,base)||Date.parse(base.updatedAt)<=Date.parse(live.
  d.updatedAt=new Date(Math.max(Date.now(),Date.parse(live.updatedAt)+1)).toISOString();
 }
 assert(Date.parse(d.updatedAt)>=Date.parse(live.updatedAt));
+compatible(d);
 state.output=digest(d);
 write(feed,d);write('rate-state.json',state);
-// All other public assets remain byte-for-byte as committed.
-for(const file of ['privacy-policy.html','app-ads.txt','sponsor.json','fair-data.json'])fs.copyFileSync(file,directory+'/'+file);
 const summary=['### FAIR price publication · '+today,
  api?verified+'/'+total+' supplier records verified.':retained+' previous source results retained. '+verified+' supplier records recovered.',
  'Feed '+d.updatedAt, ...results.map(x=>'- '+x),...retries.map(x=>'- Retained dated prices, retry next run '+x),
  ...issues.map(x=>'- Needs review '+x)].join('\n')+'\n';
 console.log(summary);
 if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary);
+}

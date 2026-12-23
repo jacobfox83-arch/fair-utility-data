@@ -7,6 +7,15 @@ on:
     - cron: '23 18 * * *'
     - cron: '12 5 1 * *'
   workflow_dispatch:
+    inputs:
+      recover_sha:
+        description: 'Optional full price-history commit to restore and hold'
+        required: false
+        type: string
+      resume_sha:
+        description: 'Optional full commit of the active hold to resume checks'
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -26,6 +35,9 @@ jobs:
       - run: node --test scripts/*.test.mjs
       - run: python3 scripts/eia_test.py
       - id: prices
+        env:
+          FAIR_RECOVER_SHA: ${{ inputs.recover_sha }}
+          FAIR_RESUME_SHA: ${{ inputs.resume_sha }}
         run: node scripts/build-feed.mjs ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && '--refresh' || (github.event_name == 'push' && '--retry' || '') }}
       - run: node scripts/check-prices.mjs --built --gate --monitor
       - if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'

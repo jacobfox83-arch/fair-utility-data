@@ -4,12 +4,17 @@ import {createHash} from 'node:crypto';
 import { setTimeout as delay } from 'node:timers/promises';
 import { calculate } from './au-prices.mjs';
 import {report} from './maintenance.mjs';
+import {validateContentData} from './client-contract.mjs';
 import {approvedChanges} from './publish-rates.mjs';
 
 const gate=process.argv.includes('--gate');
 const monitor=process.argv.includes('--monitor');
 const scheduled=monitor?JSON.parse(fs.readFileSync('scripts/approved-rates.json')):[];
 const directory=JSON.parse(fs.readFileSync((process.argv.includes('--built')?'site/':'')+'fair-data-v2.json','utf8'));
+if(process.argv.includes('--built')){
+ const client=validateContentData(directory);
+ assert(client.valid,'Incompatible with FAIR 1.0.10: '+client.errors.join(', '));
+}
 const services=['electricity','gas','water','internet','mobile'];
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Pacific/Auckland'}).format(new Date());
 const after=(date,days)=>new Date(Date.parse(date)+days*86400000).toISOString().slice(0,10);
