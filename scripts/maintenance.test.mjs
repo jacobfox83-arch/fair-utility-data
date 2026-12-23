@@ -1,12 +1,24 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {maintenance} from './maintenance.mjs';
+import {maintenance,forecastRisks,forecastHtml} from './maintenance.mjs';
 import {annualGas,monthlyPower,usGroups,validateReferences} from './us-references.mjs';
 import {parseFixed,fixedGroups} from './uk-fixed.mjs';
 import {eonJobs} from './eon.mjs';
 import {inherit,digest,eiaTables} from './refresh.mjs';
 const data=()=>JSON.parse(fs.readFileSync('fair-data-v2.json'));
+
+test('31-day preview sees temporary gaps, excludes existing gaps and counts each area once',()=>{
+ const risks=forecastRisks({'US/A':[1,0,3],'CA/B':[1,1,1]},['gas','water','mobile'],n=>({
+   when:'day '+n,counts:{'US/A':[n===2?0:1,0,2],'CA/B':[1,n>4?0:1,n===31?0:1]}
+ }));
+ assert.deepEqual(risks.map(x=>[x.region,x.service,x.when]),[['A','gas','day 2'],['B','water','day 5'],['B','mobile','day 31']]);
+});
+test('source list escapes supplier names and rejects non-HTTPS links',()=>{
+ const html=forecastHtml({deadlines:[['2027-01-01','a <b>','https://example.org/?a=1&b=2']]});
+ assert(html.includes('a &lt;b&gt;')&&html.includes('?a=1&amp;b=2'));
+ assert.throws(()=>forecastHtml({deadlines:[['2027-01-01','a','javascript:void(0)']]}));
+});
 
 test('live EIA calculator downloads validate all 102 state references',{skip:process.env.FAIR_LIVE_EIA!=='1'},async()=>{
  const d=data();

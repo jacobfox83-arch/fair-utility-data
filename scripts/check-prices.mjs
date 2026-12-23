@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import { setTimeout as delay } from 'node:timers/promises';
 import { calculate } from './au-prices.mjs';
-import {report} from './maintenance.mjs';
+import {report,forecastRisks} from './maintenance.mjs';
 import {validateContentData} from './client-contract.mjs';
 import {approvedChanges} from './publish-rates.mjs';
 
@@ -22,7 +22,7 @@ const validDate=d=>/^\d{4}-\d\d-\d\d$/.test(d)&&Number.isFinite(Date.parse(d))&&
 const active=(x,day)=>x&&x.checkedAt<=day&&(!x.startsAt||x.startsAt<=day)&&day<=x.reviewBy;
 const activeProvider=(p,day)=>p.detailedRates??p.nextRates?.find(x=>active(x,day))??p;
 const priced=(p,day)=>active(p,day)&&p.plans.some(plan=>!plan.quoteOnly&&(plan.unitRate>0||plan.monthlyPrice>0));
-const due=[],problems=[];
+const due=[],problems=[],deadlines=[];
 function requireRate(r,key){
   assert(r.source?.startsWith('https://')&&new URL(r.source).hostname,key+' must have an HTTPS source');
   assert(validDate(r.checkedAt)&&validDate(r.reviewBy)&&r.checkedAt<=r.reviewBy,key+' review dates');
@@ -33,6 +33,7 @@ function review(r,key,successors=[]){
   if(successors.some(x=>x.startsAt===after(r.reviewBy,1)))return;
   if(r.reviewBy<today)problems.push(key+' expired '+r.reviewBy);
   else if(r.reviewBy<=after(today,14))due.push(r.reviewBy+' '+key);
+  if(r.reviewBy>=today&&r.reviewBy<=after(today,31))deadlines.push([r.reviewBy,key,r.source]);
 }
 function checkListing(p,service,areas,key){
   assert(p.name&&p.tagline&&p.website&&p.regions.length&&p.regions.every(r=>areas.includes(r)),key);
@@ -274,5 +275,10 @@ if(gate){
 for(const line of problems)console.error((gate||monitor?'::warning::':'::error::')+line);
 if(monitor){
  assert(process.argv.includes('--built')&&(gate||process.argv.includes('--published')));
- report({gate,problems,today,due,stats:{priced:[...cards.values()].reduce((s,n)=>s+n,0),empty:emptyCards}});
+ const risks=gate?forecastRisks(found,services,n=>{
+   const when=after(today,n),f=structuredClone(directory);
+   approvedChanges(f,scheduled,when);
+   return {when,counts:coverage(f,when)};
+ }):[];
+ report({gate,problems,today,due,stats:{risks,deadlines,priced:[...cards.values()].reduce((s,n)=>s+n,0),empty:emptyCards}});
 }else if(problems.length&&!gate)process.exitCode=1;

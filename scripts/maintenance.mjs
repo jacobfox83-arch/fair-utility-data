@@ -33,6 +33,38 @@ export function maintenance(state,prior,day,problems){
  if(state.lastRefresh&&age(day,state.lastRefresh.slice(0,10))>3)add('The supplier refresh is overdue');
  return {day,alerts,notify,problems:sorted(problems),waiting,review};
 }
+// Compare each day with today's coverage. A later replacement must not
+// hide an intervening gap. Count each region and service just once.
+export function forecastRisks(found,services,dayAt){
+ const first=new Map();
+ for(let offset=1;offset<=31;offset++){
+  const {when,counts}=dayAt(offset);
+  for(const [key,rows] of Object.entries(found))rows.forEach((count,i)=>{
+   const id=key+'/'+services[i];
+   if(count>0&&counts[key][i]===0&&!first.has(id)){
+    const [country,...parts]=key.split('/');
+    first.set(id,{country,service:services[i],region:parts.join('/'),when});
+   }
+  });
+ }
+ return [...first.values()];
+}
+export function forecastHtml({risks=[],deadlines=[]}){
+ const grouped=new Map();
+ for(const r of risks){
+  const key=r.when+' · '+r.country+' '+r.service;
+  if(!grouped.has(key))grouped.set(key,[]);
+  grouped.get(key).push(r.region);
+ }
+ const summary=[...grouped].map(([k,names])=>'<li><b>'+esc(k)+'</b> · '+names.length+' '+(names.length===1?'region':'regions')+'<br>'+esc(names.sort().join(', '))+'</li>').join('');
+ const links=[...deadlines].sort(([a,x],[b,y])=>a.localeCompare(b)||x.localeCompare(y)).map(([date,name,url])=>{
+   assert(new URL(url).protocol==='https:');
+   return '<li>'+esc(date)+' · <a rel="noreferrer" href="'+esc(url)+'">'+esc(name)+'</a></li>';
+ }).join('');
+ return '<section><h2>Next 31 days</h2><p>If no new rates arrive, <b>'+risks.length+'</b> currently priced region and service combinations could lose their last provider price. Scheduled replacements are included. Automatic checks may prevent these gaps.</p>'+
+  (summary?'<details><summary>First day without a provider price</summary><ul>'+summary+'</ul></details>':'')+
+  (links?'<details><summary>Source links by review date · '+deadlines.length+'</summary><p>Each date is the last day of a price, reference or offer unless it is renewed.</p><ul>'+links+'</ul></details>':'')+'</section>';
+}
 function displayStatus(state,m,stats,due){
  const text=lines=>lines.length?'<ul>'+lines.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>':'<p>None</p>';
  const details=list=>text(list.map(([id,c])=>id+' — '+c.reason+(c.lastRead?' · last verified '+c.lastRead:'')));
@@ -47,6 +79,7 @@ function displayStatus(state,m,stats,due){
  '<p>Prices include estimates. Each plan counts once per region where it appears. '+stats.empty+' cards have no direct price.</p>'+
  '<section><h2>Supplier checks to review</h2>'+details(m.review)+'</section>'+
  '<section><h2>Automatic retries</h2>'+details(m.waiting)+'<p>FAIR keeps the previous verified prices until their original deadlines. A failed check never renews a price.</p></section>'+
+ forecastHtml(stats)+
  '<details '+(m.problems.length?'open':'')+'><summary>Coverage alerts · '+m.problems.length+'</summary>'+text(m.problems)+'</details>'+
  '<details><summary>Reviews due within 14 days · '+due.length+'</summary><p>Dates are the last day of each price. Confirmed scheduled replacements are excluded.</p>'+text(sorted(due))+'</details>'+
  '<details><summary>Regional and historical checks</summary>'+text(Object.entries(state.additional).map(([id,c])=>id+' · '+c.state+(c.lastRead?' · '+c.lastRead:'')))+'</details>'+
