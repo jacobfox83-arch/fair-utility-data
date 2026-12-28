@@ -6,9 +6,9 @@ import {sampleJobs,validateSamples} from './nz-samples.mjs';
 
 const file=new URL('../fair-data-v2.json',import.meta.url);
 const data=()=>JSON.parse(fs.readFileSync(file));
-const day='2026-12-23';
-const providers=['Meridian Energy','Mercury','Genesis Energy','Powershop','Contact Energy','Nova Energy','Electric Kiwi'];
-const slugs=['meridian','mercury','genesis','powershop','contact','nova-energy','electric-kiwi'];
+const day='2026-12-28';
+const providers=['Meridian Energy','Mercury','Genesis Energy','Powershop','Contact Energy','Nova Energy','Electric Kiwi','2degrees','Slingshot','Pulse Energy'];
+const slugs=['meridian','mercury','genesis','powershop','contact','nova-energy','electric-kiwi','2degrees','slingshot','pulse-energy'];
 const shares=[2,1,1,4,1,1,1,1].map(n=>n/12);
 const months=['December–January','February','March','April–July','August','September','October','November'];
 function fixture() {
@@ -20,7 +20,8 @@ function fixture() {
    const levy=i===4||i===5?{name:'EA Levy',share:1,kwh:6800,rate:.002,total:13.6}:null;
    const variable=row.annual-730-(levy?.total??0);
    return {name:row.plan,provider:{name:i===1?'Mercury Energy':name,slug:slugs[i]},certified:'2026-12-01',
-    meter:'Uncontrolled',user_type:i===6?null:'low',dynamic:false,tax_included:true,condition:null,solar:null,
+    meter:'Uncontrolled',user_type:i===6?null:'low',dynamic:false,tax_included:true,
+    condition:name==='Slingshot'?'Sold only bundled with an eligible Slingshot broadband plan.':null,solar:null,
     benefit:i===6?'Not counted in this price: optional bonus':null,
     tariff:seasonal?'Monthly anytime':'Anytime',bands:seasonal?'tou':'anytime',total:row.annual,
     fixed:[{name:'Daily Charge',per_day:2,year:730}],levy,
@@ -39,7 +40,7 @@ test('matches the exact flat tariff alongside a cheaper plan with the same name'
  actual.total+=36.5;
  job.apply(sample,[body]);
  assert.equal(sample.rows.Mercury.annual,Math.round(actual.total));
- assert.equal(sample.reviewBy,'2027-01-22');
+ assert.equal(sample.reviewBy,'2027-01-27');
  validateSamples(before,d.comparisonExtras);
 });
 test('unverified components never change an area or extend its dates',()=>{
@@ -50,7 +51,8 @@ test('unverified components never change an area or extend its dates',()=>{
    b=>b.network.id++,b=>b.network.name='Vector (Northern / Waitemata)',b=>b.consumption++,
    b=>b.tax_included=false,b=>b.segment='business',b=>b.data.push({...b.data[0]}),
    b=>b.data.pop(),b=>b.data[3].usage.reverse(),b=>b.data[3].usage[0].kwh+=100,
-   b=>b.data[2].certified='2026-01-01',b=>b.data[2].certified='2026-12-24',
+   b=>b.data[2].certified='2026-01-01',b=>b.data[2].certified='2026-12-29',
+   b=>b.data[8].condition=null,
    b=>b.data[5].total+=1,b=>b.data[0].provider.slug='other',b=>b.data[1].name+=' new',
    b=>b.data[5].levy=null,b=>b.data[4].condition='bundle',b=>b.data[4].meter='Controlled',
    b=>b.data[6].usage[0].rate*=1.1,b=>b.data[1].dynamic=true,
@@ -92,5 +94,5 @@ test('live NZ household comparison sources',{skip:process.env.FAIR_LIVE_NZ!=='1'
    }
    await wait(450);
  }
- assert.equal(count,88);
+ assert.equal(count,129);
 });

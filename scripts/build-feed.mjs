@@ -5,7 +5,9 @@ import {setTimeout as delay} from 'node:timers/promises';
 import {sourceJobs,approvedChanges,validateTransition} from './publish-rates.mjs';
 import {telecomJobs} from './telecom.mjs';
 import {northAmericaJobs} from './north-america.mjs';
+import {canadaJobs,canadaEnergyJobs,handleCanadaExamples} from './canada.mjs';
 import {waterJobs} from './water.mjs';
+import {usWaterJobs} from './us-water.mjs';
 import {eonJobs} from './eon.mjs';
 import {sampleJobs} from './nz-samples.mjs';
 import {fixedGroups} from './uk-fixed.mjs';
@@ -64,9 +66,13 @@ const state={input:digest(base),sources:{},extras:{},checks:{},additional:{},
  publication:process.env.GITHUB_RUN_ID??'local'};
 const queue=sourceJobs(d,dayIn('Australia/Sydney'),dayIn('Europe/London'),{
  'FortisBC Energy':dayIn('America/Vancouver'),'Liberty New Brunswick':dayIn('America/Moncton')},today);
+handleCanadaExamples(queue);
+queue.push(...canadaJobs(d,dayIn('America/Toronto')));
+queue.push(...canadaEnergyJobs(d,dayIn));
 queue.push(...telecomJobs(d,{AU:dayIn('Australia/Sydney'),NZ:today}));
 queue.push(...northAmericaJobs(d,{US:dayIn('America/New_York'),CA:dayIn('America/Toronto')}));
 queue.push(...waterJobs(d,{UK:dayIn('Europe/London'),NZ:today}));
+queue.push(...usWaterJobs(d,dayIn));
 queue.push(...eonJobs(d,dayIn('Europe/London')),...sampleJobs(d,today));
 for(const g of fixedGroups(d,dayIn('Europe/London'))){
  queue.push({day:g.day,urls:[g.url],html:true,members:g.records,apply:(copies,[html])=>g.apply(copies,html)});
@@ -85,7 +91,8 @@ async function update(job){
    if(prior)checks[id]=prior;
    return {id,prior,p:m.p,copy:structuredClone(m.p)};
  });
- if(!api&&!(retryOnly&&members.some(m=>m.prior&&m.prior.state!=='verified')))return;
+ // Verify new and edited monitored records on publication, as well as prior failures.
+ if(!api&&!(retryOnly&&members.some(m=>m.prior?.state!=='verified')))return;
  try{
   const data=[];
   for(const url of job.urls){

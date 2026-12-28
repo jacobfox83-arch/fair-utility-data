@@ -22,7 +22,8 @@ const areas={
 const suppliers={
  'Mercury':'mercury','Genesis Energy':'genesis','Contact Energy':'contact',
  'Electric Kiwi':'electric-kiwi','Nova Energy':'nova-energy',
- 'Powershop':'powershop','Meridian Energy':'meridian'
+ 'Powershop':'powershop','Meridian Energy':'meridian',
+ 'Slingshot':'slingshot','2degrees':'2degrees','Pulse Energy':'pulse-energy'
 };
 const plus=(day,n)=>new Date(Date.parse(day)+86400000*n).toISOString().slice(0,10);
 const validDay=day=>typeof day==='string'&&Number.isFinite(Date.parse(day))&&plus(day,0)===day;
@@ -33,7 +34,9 @@ function identity(region,sample) {
  const source=kwh===7000?'https://selectra.nz/energy/electricity-prices/compare-electricity-prices-nz#compare':
    'https://selectra.nz/energy/power-companies/'+city.toLowerCase();
  assert(sample.city===city&&sample.network===label&&sample.kwh===kwh&&sample.source===source,'Changed NZ household example: '+region);
- assert(Object.keys(sample.rows).length===([4032,4034,4031,4025].includes(id)?7:6),'Unexpected provider count');
+ const expected=Object.keys(suppliers).filter(n=>n==='Nova Energy'?[4032,4034,4031,4025].includes(id):
+    n!=='Pulse Energy'||id!==4022);
+ assert.deepEqual(Object.keys(sample.rows).sort(),expected.sort(),'Unexpected providers for '+region);
  assert(validDay(sample.checkedAt)&&validDay(sample.reviewBy)&&sample.checkedAt<=sample.reviewBy,'Invalid NZ review dates');
  return {id,network,kwh};
 }
@@ -50,7 +53,8 @@ function price(body,name,old,day) {
    r.tariff===(ps?'Monthly anytime':'Anytime')&&r.bands===(ps?'tou':'anytime'));
  assert(matches.length===1,'Missing or ambiguous flat plan for '+name);
  const r=matches[0];
- assert(r.tax_included===true&&r.dynamic===false&&r.condition===null&&r.solar===null,'Plan basis changed for '+name);
+ const condition=name==='Slingshot'?'Sold only bundled with an eligible Slingshot broadband plan.':null;
+ assert(r.tax_included===true&&r.dynamic===false&&r.condition===condition&&r.solar===null,'Plan basis changed for '+name);
  assert(name==='Electric Kiwi'?r.benefit?.includes('Not counted in this price:'):r.benefit===null,'Included benefits changed for '+name);
  // A live response alone does not prove that a supplier was recently reviewed.
  assert(validDay(r.certified)&&r.certified<=day&&r.certified>=plus(day,-180),'Check certification for '+name);

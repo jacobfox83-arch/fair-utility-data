@@ -122,7 +122,24 @@ const priorCards=new Map();
 const prior=gate?JSON.parse(fs.readFileSync('prior-deployment.json','utf8')):null;
 if(gate){
   coverage(prior,today,priorCards);
+  // One migration from the previous all-state catalogue. Only the unsupported
+  // regions of the two assistance-only listings may be removed. The corrected
+  // coverage and per-provider floors still apply to every supported region.
+  const allStateImport=createHash('sha256').update(JSON.stringify(prior)).digest('hex')===
+    '5733106c7376d37443904b963395c0c9b6f5e23b254057a18d219ba382c640e6';
+  const retired=new Set();
+  if(allStateImport){
+    const omitted={Xfinity:['Alaska','Hawaii','Montana','Nebraska','Nevada','North Dakota','Oklahoma','South Dakota','Wyoming'],
+       Spectrum:['Alaska','Delaware','District of Columbia','North Dakota','South Dakota','Utah']};
+    for(const [name,regions] of Object.entries(omitted)){
+      const listing=directory.providers.US.internet.find(p=>p.name===name);
+      for(const region of regions){
+        if(listing && !listing.regions.includes(region))retired.add(JSON.stringify(['US','internet',name,region]));
+      }
+    }
+  }
   for(const [key,amount] of priorCards){
+    if(retired.has(key)) continue;
     if(amount>0)assert((cards.get(key)??0)>=amount,'Lost an active price: '+key);
   }
   assert(Date.parse(directory.updatedAt)>=Date.parse(prior.updatedAt),'stale timestamp');
