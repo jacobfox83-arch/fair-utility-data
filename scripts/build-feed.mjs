@@ -8,6 +8,7 @@ import {northAmericaJobs} from './north-america.mjs';
 import {canadaJobs,canadaEnergyJobs,handleCanadaExamples} from './canada.mjs';
 import {waterJobs} from './water.mjs';
 import {usWaterJobs} from './us-water.mjs';
+import {corroborate} from './secondary.mjs';
 import {eonJobs} from './eon.mjs';
 import {sampleJobs} from './nz-samples.mjs';
 import {fixedGroups} from './uk-fixed.mjs';
@@ -117,6 +118,15 @@ async function update(job){
   }
  }catch(e){
   for(const {id,prior,p} of members){
+   // An independent public document can confirm an unchanged amount. It
+   // cannot override a conflict or change any rate or its review date.
+   const confirmed=await corroborate(id,p,day,e,checkBudget);
+   if(confirmed){
+    checks[id]={state:'verified',lastRead:day,secondary:confirmed,primaryIssue:e.message.slice(0,100)};
+    verified++;
+    results.push(id+' matched the independent rate document '+confirmed+' (primary check unavailable)');
+    continue;
+   }
    const check=checks[id]=sourceFailure({day,p},prior,e);
    const warning=id+' — '+e.message.split('\n')[0].slice(0,100)+' (last verified '+check.lastRead+')';
    console.warn('::warning::'+warning);

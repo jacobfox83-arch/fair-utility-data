@@ -69,7 +69,8 @@ function displayStatus(state,m,stats,due){
  const text=lines=>lines.length?'<ul>'+lines.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>':'<p>None</p>';
  const details=list=>text(list.map(([id,c])=>id+' — '+c.reason+(c.lastRead?' · last verified '+c.lastRead:'')));
  const rows=Object.values(state.checks);
- const summary=[['Direct checks passed',rows.filter(c=>c.state==='verified').length+' / '+(Object.keys(state.sources).length-172)],
+ const secondary=Object.entries(state.checks).filter(([,c])=>c.state==='verified'&&c.secondary);
+ const summary=[['Supplier checks passed',rows.filter(c=>c.state==='verified').length+' / '+(Object.keys(state.sources).length-172)],
    ['Cards with an amount',stats.priced.toLocaleString('en-US')],['Retrying',m.waiting.length],['Needs review',m.review.length]];
  const when=state.lastRefresh?state.lastRefresh.slice(0,16).replace('T',' ')+' UTC':'Awaiting first supplier refresh';
  return '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'+
@@ -79,6 +80,7 @@ function displayStatus(state,m,stats,due){
  '<p>Prices include estimates. Each plan counts once per region where it appears. '+stats.empty+' cards have no direct price.</p>'+
  '<section><h2>Supplier checks to review</h2>'+details(m.review)+'</section>'+
  '<section><h2>Automatic retries</h2>'+details(m.waiting)+'<p>FAIR keeps the previous verified prices until their original deadlines. A failed check never renews a price.</p></section>'+
+ (secondary.length?'<section><h2>Confirmed by other official documents</h2>'+text(secondary.map(([id,c])=>id+' · '+c.lastRead+' · '+c.secondary))+'<p>The primary page was unavailable. This check confirms the amount without changing the original deadline.</p></section>':'')+
  forecastHtml(stats)+
  '<details '+(m.problems.length?'open':'')+'><summary>Coverage alerts · '+m.problems.length+'</summary>'+text(m.problems)+'</details>'+
  '<details><summary>Reviews due within 14 days · '+due.length+'</summary><p>Dates are the last day of each price. Confirmed scheduled replacements are excluded.</p>'+text(sorted(due))+'</details>'+
