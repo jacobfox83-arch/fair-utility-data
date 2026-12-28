@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T22:08:11.854Z",
+  "updatedAt": "2026-12-28T04:06:34.138Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -2589,6 +2589,104 @@
               "quoteOnly": true,
               "features": [
                 "Check your bill for the network, meter type and rate code. Compare supply, delivery, fixed fees and any usage adjustments for the same period."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "2degrees",
+          "website": "https://www.2degrees.nz/help/broadband-help/getting-started/help-with-power",
+          "regions": [
+            "Auckland",
+            "Wellington",
+            "Canterbury",
+            "Waikato",
+            "Bay of Plenty",
+            "Manawatū-Whanganui",
+            "Otago",
+            "Hawke's Bay",
+            "Northland",
+            "Taranaki",
+            "Southland",
+            "Nelson-Marlborough",
+            "West Coast",
+            "Gisborne"
+          ],
+          "tagline": "Power for eligible broadband customers. Check availability at your address.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Address and meter quote",
+              "quoteOnly": true,
+              "features": [
+                "Power for eligible broadband customers. Check availability at your address."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Slingshot",
+          "website": "https://www.slingshot.co.nz/power",
+          "regions": [
+            "Auckland",
+            "Wellington",
+            "Canterbury",
+            "Waikato",
+            "Bay of Plenty",
+            "Manawatū-Whanganui",
+            "Otago",
+            "Hawke's Bay",
+            "Northland",
+            "Taranaki",
+            "Southland",
+            "Nelson-Marlborough",
+            "West Coast",
+            "Gisborne"
+          ],
+          "tagline": "Requires eligible Slingshot broadband. Check your address and meter.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Address and meter quote",
+              "quoteOnly": true,
+              "features": [
+                "Requires eligible Slingshot broadband. Check your address and meter."
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pulse Energy",
+          "website": "https://www.pulseenergy.co.nz/",
+          "regions": [
+            "Auckland",
+            "Wellington",
+            "Canterbury",
+            "Waikato",
+            "Bay of Plenty",
+            "Manawatū-Whanganui",
+            "Otago",
+            "Hawke's Bay",
+            "Taranaki",
+            "Southland",
+            "Nelson-Marlborough",
+            "West Coast",
+            "Gisborne"
+          ],
+          "tagline": "Check your address, network and meter type for the current price.",
+          "supplies": [
+            "electricity"
+          ],
+          "plans": [
+            {
+              "name": "Address and meter quote",
+              "quoteOnly": true,
+              "features": [
+                "Check your address, network and meter type for the current price."
               ]
             }
           ]
@@ -16809,17 +16907,17 @@
             }
           ],
           "detailedRates": {
-            "source": "https://whatwatercosts.org/utility/DC0000002",
-            "checkedAt": "2026-12-22",
-            "reviewBy": "2027-01-22",
-            "tagline": "Washington, DC · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "source": "https://www.dcwater.com/fy-2027-and-fy-2028-rates",
+            "checkedAt": "2026-12-27",
+            "reviewBy": "2027-02-25",
+            "tagline": "Washington, DC · Household water example at 6,000 US gal/month.",
             "plans": [
               {
                 "name": "Example · 6,000 US gal",
                 "monthlyPrice": 73.79,
                 "features": [
-                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
-                  "WhatWaterCosts.org (CC BY 4.0) · rates effective October 1, 2026."
+                  "Fixed monthly example for about 22.7 m³. Rates effective 2026-10-02.",
+                  "Water only with 5/8-inch meter and system fees. Excludes pass-through fees, sewer and stormwater."
                 ]
               }
             ]
@@ -16881,17 +16979,17 @@
             }
           ],
           "detailedRates": {
-            "source": "https://whatwatercosts.org/utility/HI0000331",
-            "checkedAt": "2026-12-22",
-            "reviewBy": "2027-01-22",
-            "tagline": "Urban Honolulu, HI · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "source": "https://www.boardofwatersupply.com/rates/fy2024-to-fy2029",
+            "checkedAt": "2026-12-27",
+            "reviewBy": "2027-02-25",
+            "tagline": "Honolulu, HI · Household water example at 6,000 US gal/month.",
             "plans": [
               {
                 "name": "Example · 6,000 US gal",
                 "monthlyPrice": 57.18,
                 "features": [
-                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
-                  "WhatWaterCosts.org (CC BY 4.0) · rates effective July 1, 2026."
+                  "Fixed monthly example for about 22.7 m³. Rates effective 2026-07-01.",
+                  "Single-family water only, 5/8- or 3/4-inch meter. Includes the customer charge."
                 ]
               }
             ]
@@ -19365,17 +19463,17 @@
             }
           ],
           "detailedRates": {
-            "source": "https://whatwatercosts.org/utility/WI1130224",
-            "checkedAt": "2026-12-22",
-            "reviewBy": "2027-01-22",
-            "tagline": "Madison, WI · Household example at 6,000 US gal/month from WhatWaterCosts.org.",
+            "source": "https://www.cityofmadison.com/water/billing-rates/view-current-rates-fees",
+            "checkedAt": "2026-12-27",
+            "reviewBy": "2027-02-25",
+            "tagline": "Madison, WI · Household water example at 6,000 US gal/month.",
             "plans": [
               {
                 "name": "Example · 6,000 US gal",
                 "monthlyPrice": 54.23,
                 "features": [
-                  "Fixed example for about 22.7 m³ per month in this service area. Your usage and meter can change your bill. Check separate sewer charges.",
-                  "WhatWaterCosts.org (CC BY 4.0) · rates effective May 1, 2026."
+                  "Fixed monthly example for about 22.7 m³. Rates effective 2026-05-01.",
+                  "Single-family water only, including the base charge. Excludes other municipal services."
                 ]
               }
             ]
@@ -20671,7 +20769,6 @@
           "website": "xfinity.com",
           "regions": [
             "Alabama",
-            "Alaska",
             "Arizona",
             "Arkansas",
             "California",
@@ -20681,7 +20778,6 @@
             "District of Columbia",
             "Florida",
             "Georgia",
-            "Hawaii",
             "Idaho",
             "Illinois",
             "Indiana",
@@ -20696,22 +20792,16 @@
             "Minnesota",
             "Mississippi",
             "Missouri",
-            "Montana",
-            "Nebraska",
-            "Nevada",
             "New Hampshire",
             "New Jersey",
             "New Mexico",
             "New York",
             "North Carolina",
-            "North Dakota",
             "Ohio",
-            "Oklahoma",
             "Oregon",
             "Pennsylvania",
             "Rhode Island",
             "South Carolina",
-            "South Dakota",
             "Tennessee",
             "Texas",
             "Utah",
@@ -20719,8 +20809,7 @@
             "Virginia",
             "Washington",
             "West Virginia",
-            "Wisconsin",
-            "Wyoming"
+            "Wisconsin"
           ],
           "tagline": "Assistance plans only. Income or public program eligibility required.",
           "supplies": [
@@ -20753,14 +20842,11 @@
           "website": "www.spectrum.com",
           "regions": [
             "Alabama",
-            "Alaska",
             "Arizona",
             "Arkansas",
             "California",
             "Colorado",
             "Connecticut",
-            "Delaware",
-            "District of Columbia",
             "Florida",
             "Georgia",
             "Hawaii",
@@ -20786,17 +20872,14 @@
             "New Mexico",
             "New York",
             "North Carolina",
-            "North Dakota",
             "Ohio",
             "Oklahoma",
             "Oregon",
             "Pennsylvania",
             "Rhode Island",
             "South Carolina",
-            "South Dakota",
             "Tennessee",
             "Texas",
-            "Utah",
             "Vermont",
             "Virginia",
             "Washington",
@@ -28671,14 +28754,14 @@
               "dailyCharge": 0,
               "monthlyFee": 0,
               "features": [
-                "Check your address and current service fee with Encor by EPCOR.",
-                "Fixed energy component only. The total on your bill will be higher."
+                "Supply only. Add $0.32 per day for administration, plus delivery, fees and taxes.",
+                "Confirm availability at your address with Encor by EPCOR."
               ]
             }
           ],
           "source": "https://www.epcor.com/ca/en/ab/other/start-services/home/compare-electricity-rates/encor-electricity-plans.html",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-15"
+          "checkedAt": "2026-12-27",
+          "reviewBy": "2027-01-26"
         },
         {
           "name": "Manitoba Hydro",
@@ -28889,7 +28972,29 @@
           ],
           "source": "https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "source": "https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates",
+              "checkedAt": "2026-12-22",
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-01-14",
+              "tagline": "Historical December example only. Mainland and Vancouver Island. Rates rise in January.",
+              "plans": [
+                {
+                  "name": "Dec 2026 · BC example",
+                  "unitRate": 0.49415686274509807,
+                  "unit": "m³",
+                  "dailyCharge": 0.4216,
+                  "monthlyFee": 0,
+                  "features": [
+                    "December 2026 only, before tax. Check the current tariff before switching.",
+                    "$12.601/GJ for gas, delivery, storage and transport plus a daily charge. Approx. 25.5 m³/GJ. Check the conversion on your bill."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "ATCO Gas",
@@ -29078,7 +29183,29 @@
           ],
           "source": "https://naturalgasnb.com/en/for-home/accounts-billing/gas-price-update",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31"
+          "reviewBy": "2026-12-31",
+          "nextRates": [
+            {
+              "source": "https://naturalgasnb.com/en/for-home/accounts-billing/gas-price-update",
+              "checkedAt": "2026-12-22",
+              "startsAt": "2027-01-01",
+              "reviewBy": "2027-01-14",
+              "tagline": "Historical December example only. Check January gas prices with Liberty.",
+              "plans": [
+                {
+                  "name": "Dec 2026 · NB example",
+                  "unitRate": 0.8180392156862745,
+                  "unit": "m³",
+                  "dailyCharge": 0,
+                  "monthlyFee": 22.5,
+                  "features": [
+                    "December 2026 only, before tax. Check the current tariff before switching.",
+                    "Gas $9.62/GJ plus delivery $11.24/GJ and the $22.50 monthly charge. Approx. 25.5 m³/GJ. Check the conversion on your bill."
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "name": "Encor by EPCOR",
@@ -29090,8 +29217,8 @@
             "gas"
           ],
           "source": "https://www.epcor.com/ca/en/ab/other/start-services/home/encor-natural-gas-plans.html",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-15",
+          "checkedAt": "2026-12-27",
+          "reviewBy": "2027-01-26",
           "tagline": "Gas only. Excludes admin, delivery, fees and tax.",
           "plans": [
             {
@@ -29101,7 +29228,8 @@
               "dailyCharge": 0,
               "monthlyFee": 0,
               "features": [
-                "Fixed energy rate $3.49/GJ. Approx. 25.5 m³/GJ. Check the conversion on your bill."
+                "Supply only. Add $0.32 per day for administration, plus delivery, fees and taxes.",
+                "Fixed energy rate $3.49/GJ. Approx. 25.5 m³/GJ. Check your bill for the exact conversion."
               ]
             }
           ]
@@ -30223,12 +30351,11 @@
           "website": "https://www.freedommobile.ca/",
           "regions": [
             "Ontario",
-            "Quebec",
             "British Columbia",
             "Alberta",
             "Manitoba"
           ],
-          "tagline": "Bring your phone. Includes the $5 Digital Discount. Check Auto Pay eligibility.",
+          "tagline": "Bring your phone. Includes $5 Digital Discount with Auto Pay and code redemption.",
           "supplies": [
             "mobile"
           ],
@@ -30237,20 +30364,20 @@
               "name": "10 GB",
               "monthlyPrice": 35,
               "features": [
-                "Check the current offer, connection fee and taxes. Rates can change during Boxing Week."
+                "Limited-time price. Check subscription area, connection fee and tax. Discount starts after redemption."
               ]
             },
             {
               "name": "70 GB",
               "monthlyPrice": 40,
               "features": [
-                "Check the current offer, connection fee and taxes. Rates can change during Boxing Week."
+                "Limited-time price. Check subscription area, connection fee and tax. Discount starts after redemption."
               ]
             }
           ],
           "source": "https://www.freedommobile.ca/en-CA/special-offers/boxing-week",
-          "checkedAt": "2026-12-21",
-          "reviewBy": "2026-12-26"
+          "checkedAt": "2026-12-27",
+          "reviewBy": "2026-12-29"
         },
         {
           "name": "Public Mobile",
@@ -32455,8 +32582,8 @@
         "city": "Auckland",
         "network": "Vector",
         "kwh": 6800,
-        "checkedAt": "2026-12-21",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/power-companies/auckland",
         "rows": {
           "Meridian Energy": {
@@ -32486,6 +32613,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 4007
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3261
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3261
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3382
           }
         }
       },
@@ -32493,8 +32632,8 @@
         "city": "Wellington",
         "network": "Wellington Electricity",
         "kwh": 6900,
-        "checkedAt": "2026-12-21",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/power-companies/wellington",
         "rows": {
           "Meridian Energy": {
@@ -32520,6 +32659,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 3865
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3042
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3042
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3222
           }
         }
       },
@@ -32527,8 +32678,8 @@
         "city": "Christchurch",
         "network": "Orion",
         "kwh": 8100,
-        "checkedAt": "2026-12-21",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/power-companies/christchurch",
         "rows": {
           "Meridian Energy": {
@@ -32554,6 +32705,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 4413
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3736
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3736
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 2842
           }
         }
       },
@@ -32561,8 +32724,8 @@
         "city": "Hamilton",
         "network": "WEL Networks",
         "kwh": 6700,
-        "checkedAt": "2026-12-21",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/power-companies/hamilton",
         "rows": {
           "Meridian Energy": {
@@ -32592,6 +32755,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 3976
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3378
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3378
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3360
           }
         }
       },
@@ -32599,8 +32774,8 @@
         "city": "Tauranga",
         "network": "Powerco",
         "kwh": 6800,
-        "checkedAt": "2026-12-21",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/power-companies/tauranga",
         "rows": {
           "Meridian Energy": {
@@ -32626,6 +32801,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 4322
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3527
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3527
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3477
           }
         }
       },
@@ -32633,8 +32820,8 @@
         "city": "Whanganui",
         "network": "Powerco",
         "kwh": 6400,
-        "checkedAt": "2026-12-21",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/power-companies/whanganui",
         "rows": {
           "Meridian Energy": {
@@ -32660,6 +32847,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 3900
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3455
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3455
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3424
           }
         }
       },
@@ -32667,8 +32866,8 @@
         "city": "Dunedin",
         "network": "Aurora Energy",
         "kwh": 7800,
-        "checkedAt": "2026-12-21",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/power-companies/dunedin",
         "rows": {
           "Meridian Energy": {
@@ -32694,6 +32893,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 5387
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 4442
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 4442
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 4111
           }
         }
       },
@@ -32701,8 +32912,8 @@
         "city": "Napier",
         "network": "Unison (Hawke's Bay)",
         "kwh": 7000,
-        "checkedAt": "2026-12-22",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/electricity-prices/compare-electricity-prices-nz#compare",
         "rows": {
           "Mercury": {
@@ -32732,6 +32943,18 @@
           "Nova Energy": {
             "plan": "Electricity (Low User)",
             "annual": 3638
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3630
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3630
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3725
           }
         }
       },
@@ -32739,8 +32962,8 @@
         "city": "Whangārei",
         "network": "Northpower",
         "kwh": 7000,
-        "checkedAt": "2026-12-22",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/electricity-prices/compare-electricity-prices-nz#compare",
         "rows": {
           "Mercury": {
@@ -32766,6 +32989,14 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 4521
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3885
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3885
           }
         }
       },
@@ -32773,8 +33004,8 @@
         "city": "New Plymouth",
         "network": "Powerco (Taranaki)",
         "kwh": 7000,
-        "checkedAt": "2026-12-22",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/electricity-prices/compare-electricity-prices-nz#compare",
         "rows": {
           "Mercury": {
@@ -32804,6 +33035,18 @@
           "Nova Energy": {
             "plan": "Electricity (Low User)",
             "annual": 3675
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3708
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3708
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3674
           }
         }
       },
@@ -32811,8 +33054,8 @@
         "city": "Invercargill",
         "network": "Electricity Invercargill",
         "kwh": 7000,
-        "checkedAt": "2026-12-22",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/electricity-prices/compare-electricity-prices-nz#compare",
         "rows": {
           "Mercury": {
@@ -32838,6 +33081,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 4049
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3311
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3311
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3077
           }
         }
       },
@@ -32845,8 +33100,8 @@
         "city": "Nelson Central",
         "network": "Nelson Electricity",
         "kwh": 7000,
-        "checkedAt": "2026-12-22",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/electricity-prices/compare-electricity-prices-nz#compare",
         "rows": {
           "Mercury": {
@@ -32872,6 +33127,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 3981
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 3439
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 3439
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3075
           }
         }
       },
@@ -32879,8 +33146,8 @@
         "city": "Greymouth",
         "network": "Westpower",
         "kwh": 7000,
-        "checkedAt": "2026-12-22",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/electricity-prices/compare-electricity-prices-nz#compare",
         "rows": {
           "Mercury": {
@@ -32906,6 +33173,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 4818
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 4561
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 4561
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3726
           }
         }
       },
@@ -32913,8 +33192,8 @@
         "city": "Gisborne",
         "network": "Firstlight Network",
         "kwh": 7000,
-        "checkedAt": "2026-12-22",
-        "reviewBy": "2027-02-15",
+        "checkedAt": "2026-12-28",
+        "reviewBy": "2027-01-27",
         "source": "https://selectra.nz/energy/electricity-prices/compare-electricity-prices-nz#compare",
         "rows": {
           "Mercury": {
@@ -32940,6 +33219,18 @@
           "Electric Kiwi": {
             "plan": "Everyday",
             "annual": 4921
+          },
+          "2degrees": {
+            "plan": "Power (Low User)",
+            "annual": 4223
+          },
+          "Slingshot": {
+            "plan": "Power (Low User)",
+            "annual": 4223
+          },
+          "Pulse Energy": {
+            "plan": "Anytime Plan (Low User)",
+            "annual": 3976
           }
         }
       }
