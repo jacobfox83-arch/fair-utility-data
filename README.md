@@ -4,11 +4,15 @@ Live content data for the FAIR utility comparison app.
 
 Providers, pricing, regional references and sponsor content can change through GitHub Pages without rebuilding the Android app.
 
+## How to save a change
+
+Select **Edit** on the file, make the change and choose **Create a new branch** when saving. Open a pull request into main and wait for the GitHub Actions **build** check to pass. Update the branch if main has advanced. Merge the checked change, then confirm that **publish** and **live** succeed. You can do this as the sole owner. This applies to sponsor files as well as prices. The scheduled price checks and archives still run automatically.
+
 ## Sponsor banner for FAIR 1.0.3 and later
 
 [Edit sponsor.json](https://github.com/jacobfox83-arch/fair-utility-data/edit/main/sponsor.json) on the main branch. This file is public. Keep passwords, keys, private customer data and agreements out of it.
 
-1. To run a sponsor, replace the sample values below with approved copy and a real HTTPS link. Set `enabled` to `true` and commit to `main`. To return to Google banners, set `enabled` to `false` and commit. No provider, price or timestamp edits are needed.
+1. To run a sponsor, replace the sample values below with approved copy and a real HTTPS link. Set `enabled` to `true` and propose a change. To return to Google banners, set `enabled` to `false` and commit. No provider, price or timestamp edits are needed.
 2. Wait for GitHub Pages to finish publishing. Check the [published settings](https://jacobfox83-arch.github.io/fair-utility-data/sponsor.json), then reopen FAIR or return to it and view a matching region. The app also checks every ten minutes while open.
 3. Check the label, copy and destination. Only the Visit button opens the website. The sponsor takes the place of the Google results banner. It does not change price rankings or the separate full-screen ad limits.
 
@@ -44,7 +48,7 @@ FAIR 1.0.4 and later read [fair-data-v2.json](https://jacobfox83-arch.github.io/
 3. Use positive `monthlyPrice` for internet and mobile recurring fees. For metered plans, set `dailyCharge`, `monthlyFee`, `unitRate` and `unit` in the local currency and unit. Set unused fixed charges to zero. The app calculates 30 days of daily fees plus monthly fees and usage. Describe eligibility, taxes and exclusions in `tagline` and `features`. An optional positive `maxUsage` limits the estimate.
 4. For address-specific or unconfirmed prices, retain the provider website and a single plan with `quoteOnly` set to true, a name and a list of features. Omit prices, source and date fields. Omit ratings, price histories and duplicate service totals for all providers.
 5. Store public reference figures under `benchmarks` with the location, utility, source and applicable dates. Each region and utility can have one active reference at a time. These figures only appear in the separate budgeting calculator.
-6. Validate before publishing with `npm run validate:live -- --file PATH` from the app project, then commit the reviewed file to main and check the published feed with `npm run validate:live` after Pages deploys.
+6. Validate before publishing with `npm run validate:live -- --file PATH` from the app project, then merge the checked pull request into main and check the published feed with `npm run validate:live` after Pages deploys.
 
 ## Recover an automatic price update
 
@@ -139,3 +143,5 @@ The household comparison checks validate 129 electricity examples on 14 New Zeal
 The previous US assistance plan imports covered every state. The Xfinity state filter follows its [local directory](https://www.xfinity.com/local/). The [Spectrum coverage list](https://www.technowifi.com/internet-coverage-map/) is checked against [Charter’s footprint](https://corporate.charter.com/about-charter). These are coarse filters. Customers still need an eligible address. The migration applies only to the previous all-state feed digest. Changes to any other protected price still fail publication.
 
 The [Canada checks](scripts/canada.mjs) verify limited-time Freedom offers, Encor electricity and gas, and Eastward gas. The [US water checks](scripts/us-water.mjs) verify Honolulu, Madison and DC against utility tariff tables. Updated listings and sources waiting for review are rechecked on publication. Automatic renewals require a matching source. An unavailable source never extends the date.
+
+If a supplier page is unavailable, [secondary checks](scripts/secondary.mjs) can corroborate existing amounts against Dodo’s published plan summary, the Christchurch rates resolution and the reviewed Whangārei assessment sheet. A matching secondary reference is recorded in rate-state.json. The check cannot change amounts, extend deadlines or override a conflicting supplier price.
