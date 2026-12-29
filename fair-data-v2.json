@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T04:06:34.138Z",
+  "updatedAt": "2026-12-29T02:01:50.964Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -23533,8 +23533,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · South East",
@@ -23559,8 +23559,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · South West",
@@ -23585,8 +23585,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · West Midlands",
@@ -23611,8 +23611,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · East Midlands",
@@ -23637,8 +23637,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · North West",
@@ -23663,8 +23663,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · North East",
@@ -23689,8 +23689,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · Yorkshire",
@@ -23715,8 +23715,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · East of England",
@@ -23741,8 +23741,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · South Scotland",
@@ -23767,8 +23767,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · South Wales",
@@ -23793,8 +23793,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · London",
@@ -23819,8 +23819,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · South East",
@@ -23845,8 +23845,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · South West",
@@ -23871,8 +23871,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · West Midlands",
@@ -23897,8 +23897,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · East Midlands",
@@ -23923,8 +23923,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · North West",
@@ -23949,8 +23949,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · North East",
@@ -23975,8 +23975,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · Yorkshire",
@@ -24001,8 +24001,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · East of England",
@@ -24027,8 +24027,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · South Scotland",
@@ -24053,8 +24053,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · South Wales",
@@ -24079,8 +24079,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Utilita",
@@ -26022,8 +26022,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · South East",
@@ -26048,8 +26048,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · South West",
@@ -26074,8 +26074,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · West Midlands",
@@ -26100,8 +26100,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · East Midlands",
@@ -26126,8 +26126,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · North West",
@@ -26152,8 +26152,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · North East",
@@ -26178,8 +26178,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · Yorkshire",
@@ -26204,8 +26204,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · East of England",
@@ -26230,8 +26230,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · South Scotland",
@@ -26256,8 +26256,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "OVO Energy · South Wales",
@@ -26282,8 +26282,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/ovo-energy/tariffs/fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · London",
@@ -26308,8 +26308,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · South East",
@@ -26334,8 +26334,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · South West",
@@ -26360,8 +26360,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · West Midlands",
@@ -26386,8 +26386,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · East Midlands",
@@ -26412,8 +26412,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · North West",
@@ -26438,8 +26438,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · North East",
@@ -26464,8 +26464,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · Yorkshire",
@@ -26490,8 +26490,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · East of England",
@@ -26516,8 +26516,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · South Scotland",
@@ -26542,8 +26542,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "Scottish Power · South Wales",
@@ -26568,8 +26568,8 @@
             }
           ],
           "source": "https://www.energyplus.co.uk/suppliers/scottish-power/tariffs/green-fixed",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2027-01-05"
+          "checkedAt": "2026-12-29",
+          "reviewBy": "2027-01-12"
         },
         {
           "name": "firmus energy",
@@ -30376,8 +30376,8 @@
             }
           ],
           "source": "https://www.freedommobile.ca/en-CA/special-offers/boxing-week",
-          "checkedAt": "2026-12-27",
-          "reviewBy": "2026-12-29"
+          "checkedAt": "2026-12-28",
+          "reviewBy": "2026-12-30"
         },
         {
           "name": "Public Mobile",

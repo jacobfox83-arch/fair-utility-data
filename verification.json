@@ -1,9 +1,9 @@
 {
-  "observed": "2026-12-28",
-  "feedUpdatedAt": "2026-12-28T04:06:34.138Z",
+  "observed": "2026-12-29",
+  "feedUpdatedAt": "2026-12-29T02:01:50.964Z",
   "input": "c325e49265cf22da6ee681ec42a8439e944d877b47583398738410bf8b05fd61",
-  "output": "0c994bbe10d126c27c01decff87d88ef04381dfe34a349eda3748064654d27c4",
+  "output": "a5ab13391b758833a24643a70f3835fcfeb2d3e424f793a8e2e7eb3d54ad48ba",
   "regions": 100,
   "monitoredListings": 404,
-  "verificationRun": "https://github.com/jacobfox83-arch/fair-utility-data/actions/runs/52221607982"
+  "verificationRun": "https://github.com/jacobfox83-arch/fair-utility-data/actions/runs/52429399462"
 }
