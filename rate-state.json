@@ -177,8 +177,8 @@
     "UK/electricity/Octopus Energy · London": "0c78173d459e76553088a613d1981d800897b502cb91dfe2fd3ef67d41741fbe",
     "UK/electricity/E.ON Next · London": "d14114a75aed8925b7b8dc0d40666204f43ec7652ce046e01bb8dc4ffb441435",
     "UK/electricity/Octopus Energy · South Eastern": "cc0190feab5e762b32d4b1a0108592954b3b64541809866088e76b4fd24af445",
-    "UK/electricity/E.ON Next · South East": "87f1d15ae0309ee68f801db6c73e416fd3ece4ae890e10f3176951fcd0a1a862",
     "AU/electricity/AGL · NSW": "7830a6be2385f517c81578745b46cf1f722943db6b7186a10d7c9b4cea4aa0e9",
+    "UK/electricity/E.ON Next · South East": "87f1d15ae0309ee68f801db6c73e416fd3ece4ae890e10f3176951fcd0a1a862",
     "UK/electricity/Octopus Energy · South Western": "6c4b2f24b675c85f80b07c97daa6fc3d01d372b6b5896559ccba3412bfc3035b",
     "UK/electricity/E.ON Next · South West": "ffa2b26c3420d8f7be1899c2c257365358959912bd856b20cc03fd393ef1ecdb",
     "AU/electricity/AGL · VIC": "07d33cdfd08411a8fe19e292559debdf42a1a2eaa962e5e8aec39c67c8c78fd3",
@@ -193,48 +193,56 @@
     "AU/electricity/Alinta Energy · NSW": "0676958c4750ae9a1f68dcde6b3cb69011d97c2f8fcad0e23d96a255df7a1c6f",
     "UK/electricity/Octopus Energy · Northern": "d9febcaaa1bce6ca1cc0b47cc3fd43c60dacfe5fbc9d9d92867bf2b8ea90a7b3",
     "UK/electricity/E.ON Next · North East": "2da29a2b2521b1671c851cb5399d7252d579a048a6cdbadae43887aa52ecb8b5",
-    "UK/electricity/Octopus Energy · Yorkshire": "f0635bab9ddfc5860631bdc49bca164d8ea93700a90fa1643d5af99087fc9490",
     "AU/electricity/Alinta Energy · VIC": "adb01d5932bb4ae7301733c0c080ee0616a6622f38248537e3bd2abd774b053a",
+    "UK/electricity/Octopus Energy · Yorkshire": "f0635bab9ddfc5860631bdc49bca164d8ea93700a90fa1643d5af99087fc9490",
+    "AU/electricity/Alinta Energy · QLD": "6e1f5e9a6fd24830dcba3a8ebeac96872a4a477596de674f314b850940a8dd8b",
     "UK/electricity/E.ON Next · Yorkshire": "b9691116ad001038195b383d137528ec6090ae695e76d148c3030f2b9faa924c",
     "UK/electricity/Octopus Energy · Eastern": "62294966017b5ef0d9e5c99617940ced008a666cceedd132ecef317f8a012db9",
-    "AU/electricity/Alinta Energy · QLD": "6e1f5e9a6fd24830dcba3a8ebeac96872a4a477596de674f314b850940a8dd8b",
     "UK/electricity/E.ON Next · East of England": "ddc471ca5c9a2513390fe8216976af57d334110370f7f096b6273421582c4f90",
-    "UK/electricity/Octopus Energy · South Scotland": "0a44d980d2f07885004fab0e223854dad7b96cc7e629e876831b929e006cc143",
     "AU/electricity/Alinta Energy · SA": "b395e288354d557d57f7a78878d1ac142250dcc696c0e31c5eaac64c73d5de62",
+    "UK/electricity/Octopus Energy · South Scotland": "0a44d980d2f07885004fab0e223854dad7b96cc7e629e876831b929e006cc143",
     "UK/electricity/E.ON Next · South Scotland": "4c15a2e1892914b00c375aabf7f7d3ec353583fe5bdeb32a2776a612176997c5",
-    "UK/electricity/Octopus Energy · South Wales": "f6a157f9a07a2cbacd3ff402f8a18debbe73cd5b86e533588f053e9b58076d34",
     "AU/electricity/EnergyAustralia · NSW": "1e71c93d06a5a659be6fd3080a7f1bcc0a76cd23ce5031d8da9223c6494ca8dc",
-    "UK/gas/Octopus Energy · London": "2c2276c243feff415c31f77dc072b3b189b190c9b0feb05957a25e0f51df3506",
+    "UK/electricity/Octopus Energy · South Wales": "f6a157f9a07a2cbacd3ff402f8a18debbe73cd5b86e533588f053e9b58076d34",
     "UK/electricity/E.ON Next · South Wales": "9bf786f1ae3ff959340b8a98e9975224faead8bbbfec4a2ec1f932cb4ae461e4",
     "AU/electricity/EnergyAustralia · VIC": "3b4d83f6ab711a4bdaccdaa53abb239481a7cdf249e10a1365ebaba4abdf2961",
-    "UK/gas/Octopus Energy · South Eastern": "d2584c3b1a4d654de7117fd0e32f438fa6cedfbc405d3d107179c8cf493237d4",
+    "UK/gas/Octopus Energy · London": "2c2276c243feff415c31f77dc072b3b189b190c9b0feb05957a25e0f51df3506",
     "UK/gas/E.ON Next · London": "dceb4ed33c2fa65b74c843c6e60d7eb1f6aef566e956f5844b7006649b4e9bbe",
     "AU/electricity/EnergyAustralia · QLD": "fe65a4bd3b629f33edf010864fa1f678fcd321dcaea83f063f898fdd7e80c172",
-    "UK/gas/Octopus Energy · South Western": "c95c840e7ff0ba3bee8b9fb66495bb8b0f895ef04fa3ef08a0147d70cc44acad",
+    "UK/gas/Octopus Energy · South Eastern": "d2584c3b1a4d654de7117fd0e32f438fa6cedfbc405d3d107179c8cf493237d4",
     "UK/gas/E.ON Next · South East": "0338198a9636e1fefefdd14887441be1e7634a76055c18822384d85697c89ce2",
     "AU/electricity/EnergyAustralia · ACT": "f8c58776104e58d3d21b5c3346ad2c11472c2e4f7f9b20c712d9cf1441aac937",
-    "UK/gas/Octopus Energy · Midlands": "695158796748f9b9989c6720ed7391a24fc48a04e7b222da5c43ca41cf53c002",
+    "UK/gas/Octopus Energy · South Western": "c95c840e7ff0ba3bee8b9fb66495bb8b0f895ef04fa3ef08a0147d70cc44acad",
     "UK/gas/E.ON Next · South West": "f446af591718be2ba7fca8468b6eab6cd0443dab5bd6eb96d4c66adcde3f8428",
     "AU/electricity/EnergyAustralia · SA": "22f1f11ac164a8178eb6c1248210d8350755b39c2d23500194274414944395a8",
-    "NZ/internet/Skinny": "0175f7060b5589be6d17ac27ae54cd9a8ca45fd08b79c625eb3cdea39a033f60",
-    "UK/gas/Octopus Energy · East Midlands": "e4887d64d179f7a5ddafe37a1b2edbab5099c412ad5a8d46e20b2c12eb48f9ad",
+    "UK/gas/Octopus Energy · Midlands": "695158796748f9b9989c6720ed7391a24fc48a04e7b222da5c43ca41cf53c002",
     "UK/gas/E.ON Next · West Midlands": "59d1efec7fc04fd5c460aa0217edbd2b55966ef67ecc139ab8290bd2fe4612c3",
-    "UK/gas/Octopus Energy · North Western": "ae2a07823891f15d23765b53601a03bf9b1b8ff2aada18c14f9df6b844bf3c7c",
     "AU/electricity/Ergon Energy": "8314705dde7c53ec33ef97b6132b1003e15195ea8707cf90df608cee56ffa406",
-    "UK/gas/E.ON Next · East Midlands": "768524f47bc4344ec648b82fd3c698da9414310b3759a9f92802b5b3907a511c",
-    "NZ/mobile/Skinny Mobile": "dfc6f6550db2606286abeeeed349cd67425ccdac26fc3b550d69e7012a10c8e3",
-    "UK/gas/Octopus Energy · Northern": "e255fa299a6e8ab0a8a148e819c411b0c9326d314266fbeb2d464117f6bfc5d0",
+    "UK/gas/Octopus Energy · East Midlands": "e4887d64d179f7a5ddafe37a1b2edbab5099c412ad5a8d46e20b2c12eb48f9ad",
     "AU/electricity/Lumo Energy · VIC": "67a5e270d585371c5d485e42d88f5bcb11b3c6568b3cedb6f7f508aa76642150",
+    "UK/gas/E.ON Next · East Midlands": "768524f47bc4344ec648b82fd3c698da9414310b3759a9f92802b5b3907a511c",
+    "UK/gas/Octopus Energy · North Western": "ae2a07823891f15d23765b53601a03bf9b1b8ff2aada18c14f9df6b844bf3c7c",
     "UK/gas/E.ON Next · North West": "d385f57d3ba07bb376880cf7b57eddceaa306350e8891dbf52da67600af1d95e",
-    "CA/electricity/EPCOR": "8d2a17c2ad900a9ab631c37ec8f25cda8c20056891c1e00508feec982fce9359",
-    "UK/gas/Octopus Energy · Yorkshire": "26a324d598747093811a6519acc73004b9fe7086c51609a151c1917c35384309",
-    "UK/gas/E.ON Next · North East": "c1344017065915a01be8b6a7d040e467605082b317d1a034223d0f499180c052",
     "AU/electricity/Lumo Energy · SA": "0240c711a3c4e0187a5e2e5023264131354bb1127660d8047afd81149d34fd55",
-    "UK/gas/Octopus Energy · Eastern": "be7c5b209f3168be48f628421456a9b62b6f60c758221a8580c93ec845d943bb",
-    "CA/gas/Encor by EPCOR": "36c8b26ee0bd52c59cc200ace42a857ddf06c7a41bd1f467305ff1383d05426d",
-    "UK/gas/E.ON Next · Yorkshire": "6f61f8e60b7b3c3a5925afe8d657e8d7e16182d352213d4a34ea51d504cbfd8b",
-    "UK/gas/Octopus Energy · South Scotland": "e4d31bbfde83dd739599a4555613f085a8d777e62c34ce4f8cbf10b755f087f5",
+    "UK/gas/Octopus Energy · Northern": "e255fa299a6e8ab0a8a148e819c411b0c9326d314266fbeb2d464117f6bfc5d0",
+    "NZ/internet/Skinny": "0175f7060b5589be6d17ac27ae54cd9a8ca45fd08b79c625eb3cdea39a033f60",
+    "UK/gas/E.ON Next · North East": "c1344017065915a01be8b6a7d040e467605082b317d1a034223d0f499180c052",
     "AU/electricity/Origin Energy · NSW": "63c2acdbfbfd28fe078c98ff139f316383d2aeaec1eac20ea1005b1d8e266235",
+    "UK/gas/Octopus Energy · Yorkshire": "26a324d598747093811a6519acc73004b9fe7086c51609a151c1917c35384309",
+    "AU/electricity/Origin Energy · VIC": "fe17fdd08713b3795fc573989335280b279b0474c892fc7bf4836303623a8036",
+    "UK/gas/E.ON Next · Yorkshire": "6f61f8e60b7b3c3a5925afe8d657e8d7e16182d352213d4a34ea51d504cbfd8b",
+    "NZ/mobile/Skinny Mobile": "dfc6f6550db2606286abeeeed349cd67425ccdac26fc3b550d69e7012a10c8e3",
+    "UK/gas/Octopus Energy · Eastern": "be7c5b209f3168be48f628421456a9b62b6f60c758221a8580c93ec845d943bb",
+    "AU/electricity/Origin Energy · QLD": "dd0d176fddd57d6b9c39d8c511bb86448cf8489936af512a28cb8f494756be43",
+    "UK/gas/E.ON Next · East of England": "8b62e7eaffbdf746c4cb61cf1fc720ce800c2a77a417d43d0ad42f426fb20ec1",
+    "CA/electricity/EPCOR": "8d2a17c2ad900a9ab631c37ec8f25cda8c20056891c1e00508feec982fce9359",
+    "UK/gas/Octopus Energy · South Scotland": "e4d31bbfde83dd739599a4555613f085a8d777e62c34ce4f8cbf10b755f087f5",
+    "AU/electricity/Origin Energy · Ergon": "98125f1678c342a277e3320ca423a7a334a6bb4c68e94918fd5cb73488fe6719",
+    "UK/gas/E.ON Next · South Scotland": "541aebf43cee159eebffeca2f6d2fc9e2d58e742258c07da7af592515f0b4b91",
+    "CA/gas/Encor by EPCOR": "36c8b26ee0bd52c59cc200ace42a857ddf06c7a41bd1f467305ff1383d05426d",
+    "UK/gas/Octopus Energy · South Wales": "abaa6b5b37123175f25dc60337e49b7716bb1a729a213ccb7b8e4929e6814b58",
+    "UK/gas/E.ON Next · South Wales": "6e0d36cceb0beb9388a993dd8a08deddf494bb195f97f1161cb5c4151a9bf8c2",
+    "AU/electricity/Origin Energy · ACT": "99a058878f1f3fc21cd578f5c07a4b79e82e36691d34e4385eb6c16c26a2f744",
     "UK/electricity/OVO Energy · London": "6385bf0bb0843bc44317d55bc46baf2f0a44c05205cc7b18147d7923072d3af1",
     "UK/electricity/OVO Energy · South East": "30205766bb77c4d0d5e79fb14fe5ea4cf90b59572ca0e8394c49bda7efdd059e",
     "UK/electricity/OVO Energy · South West": "6c030626f97d3c792dc9859e244a02db67f4c6106a0c746277bc29a433a415bb",
@@ -257,8 +265,9 @@
     "UK/gas/OVO Energy · East of England": "0178e7f944b133a5b403fb0fe5d609d3e8f2671767118310f5936540812e2ffa",
     "UK/gas/OVO Energy · South Scotland": "79ed87970c188fa1b9c108a6ebe4bc79f354fddc3307cf161cef39abed669b63",
     "UK/gas/OVO Energy · South Wales": "e89f37e25fd476b3f856e48cb9067bd1f8754b38ab19f2b3362dd778ce8f571c",
-    "UK/gas/E.ON Next · East of England": "8b62e7eaffbdf746c4cb61cf1fc720ce800c2a77a417d43d0ad42f426fb20ec1",
-    "UK/gas/Octopus Energy · South Wales": "abaa6b5b37123175f25dc60337e49b7716bb1a729a213ccb7b8e4929e6814b58",
+    "CA/gas/FortisBC Energy": "5db6d591514807589d963618547b6fdd7c64ca778ad5d22e55d98afa411a3176",
+    "CA/gas/Liberty New Brunswick": "682b3afb77361d6683f1e69ede220659afb86796efd80872f497eb39460255ad",
+    "AU/electricity/Origin Energy · SA": "07407e64dbbff94bfadfd04d67293d02956b3ddf9094ec8450a82cc92115a60f",
     "UK/electricity/Scottish Power · London": "511b7f4bf8166f49f421d7ccdcc59b55923943c1c4543bc5286af691b7539c01",
     "UK/electricity/Scottish Power · South East": "7a9cbdc787aecc759154c6e988710cebfaafada441cdf153cf72a7bbd9a4a20c",
     "UK/electricity/Scottish Power · South West": "2cd6978660600f2cc7bc0878bf88ba60b6a6130cc5faea3be2afbe9416e9ee7c",
@@ -281,55 +290,46 @@
     "UK/gas/Scottish Power · East of England": "6c58558f976a867d760cad8445a12dd884369536289f6ff27f24973eb529a44e",
     "UK/gas/Scottish Power · South Scotland": "314498634f7a36870b2a74f80b9ea0eaa8e891be80961d1550557b8afd74d573",
     "UK/gas/Scottish Power · South Wales": "58ae0c8b50b28d5e11e4f8de9c33b457f808b359ba2314d183267dd70daeaad2",
-    "AU/electricity/Origin Energy · VIC": "fe17fdd08713b3795fc573989335280b279b0474c892fc7bf4836303623a8036",
-    "UK/gas/E.ON Next · South Scotland": "541aebf43cee159eebffeca2f6d2fc9e2d58e742258c07da7af592515f0b4b91",
-    "CA/gas/FortisBC Energy": "5db6d591514807589d963618547b6fdd7c64ca778ad5d22e55d98afa411a3176",
-    "CA/gas/Liberty New Brunswick": "682b3afb77361d6683f1e69ede220659afb86796efd80872f497eb39460255ad",
-    "UK/gas/E.ON Next · South Wales": "6e0d36cceb0beb9388a993dd8a08deddf494bb195f97f1161cb5c4151a9bf8c2",
-    "AU/electricity/Origin Energy · QLD": "dd0d176fddd57d6b9c39d8c511bb86448cf8489936af512a28cb8f494756be43",
     "NZ/mobile/Rocket Mobile": "5acd0e7c9da6a94fa20b6791e0d7ed458b32bd98e4998cbdcf76a0c034e2b986",
     "CA/mobile/Freedom Mobile": "27757b2d0e4568bc227af9e94efb1075cbc4db304d54a9b0b149c0759bae6248",
     "CA/gas/Eastward Energy": "711f01f94af6a031a3b20aa153537b4a275e3c183749e138ad2762d3c31b2739",
-    "AU/electricity/Origin Energy · Ergon": "98125f1678c342a277e3320ca423a7a334a6bb4c68e94918fd5cb73488fe6719",
+    "AU/electricity/Powershop AU · NSW": "a6288368c67368e80579d55ffbb413822cb643192a5db0cb9e71eeefee0f977f",
+    "AU/electricity/Powershop AU · VIC": "04ec51b4bc0f6adc6f821556db524c921f2178f5267c072ea59a07b5f477136b",
     "NZ/mobile/2degrees": "a0066001d9b37834e7ba0fa89b58c10603610bc7c8b28ef98fdbfb598f34352c",
     "NZ/mobile/One NZ": "c71e8ad2176bbbf91a5d5086a0918141a4c2d56fbecee5f2b4d0968d0d10b1b1",
-    "AU/electricity/Origin Energy · ACT": "99a058878f1f3fc21cd578f5c07a4b79e82e36691d34e4385eb6c16c26a2f744",
     "NZ/mobile/Electric Kiwi Mobile": "ad1e2279f16bb38eb196a6dd678b8dce63044c33e64e1aed772ee74a5e3b934b",
+    "AU/electricity/Powershop AU · QLD": "551fd1813b80ed7ce7bf8ab631955886ca2337c242126144e0547821b579999b",
     "NZ/internet/Mercury": "25932c843bb8676703e6f052991a5e982a707a9323c737877cf76345b5546e6c",
-    "AU/electricity/Origin Energy · SA": "07407e64dbbff94bfadfd04d67293d02956b3ddf9094ec8450a82cc92115a60f",
-    "AU/electricity/Powershop AU · NSW": "a6288368c67368e80579d55ffbb413822cb643192a5db0cb9e71eeefee0f977f",
+    "AU/electricity/Powershop AU · SA": "7c9d18b1180bb0395dbdd42ccac1018b6dc967432b0ce8d187b1a5fd370c87ef",
     "NZ/internet/Slingshot": "e8fc55ac35a34f29b24428a40bab0a1f9b858b9362f85cca88a17b4e028eff96",
     "AU/mobile/Telstra": "4441073916c507d583ea542e42303dba865cfbf5cd2e5294d9de8057f21eec6f",
+    "AU/electricity/Red Energy · NSW": "e547b7ef45e61e0a4362fc6dee8f4a6bbf2021eb36db8af2c1bfbc33bcfd18be",
     "AU/internet/Dodo": "45d5985af52b14fe6619934cf2774c9edffb17152308f7c3d5774347e6922633",
-    "AU/electricity/Powershop AU · VIC": "04ec51b4bc0f6adc6f821556db524c921f2178f5267c072ea59a07b5f477136b",
     "AU/internet/Aussie Broadband": "3cf11635c7b6a370ee66d8857e1d4082accd9474ff0d71a41dc4488661673844",
     "AU/internet/Superloop": "03d955e2b698538428520bcdb4020d062b0f1f5d8a51fa3402addf223456bbd2",
-    "AU/electricity/Powershop AU · QLD": "551fd1813b80ed7ce7bf8ab631955886ca2337c242126144e0547821b579999b",
+    "AU/electricity/Red Energy · VIC": "5d5d549f2ca1e8418279bb26abb47c889a8505619add97a884bdcd8580f7ed29",
     "US/mobile/Visible": "7f8828b37344945216a2f4b657b192f4d7ed1654a4ce6072e192d123b3d7822b",
+    "AU/electricity/Red Energy · QLD": "b83b3da64b3eadf68a9784efe4dfa7a85b940b5844632f37fd24eb6cc0ba0c34",
     "US/mobile/T-Mobile": "dc5266ea7fb33fde05acb090059f7d738d6955456a3ed2e5292eadeea618b798",
     "US/mobile/Google Fi Wireless": "97462d14ed3820900258c4ac95a184628b1f3febbc3ba8c8d2bdd0e6120668d0",
     "US/mobile/Boost Mobile": "85cb3ed198829ef8b9f29adb56a8f999bd1fefe1e2fbf636be434c4f6aa46a8b",
-    "AU/electricity/Powershop AU · SA": "7c9d18b1180bb0395dbdd42ccac1018b6dc967432b0ce8d187b1a5fd370c87ef",
+    "AU/electricity/Red Energy · ACT": "3b131c6bdba7435ceffdcffd8c40c8a0e7b8c718872487e93927644602e89034",
     "US/internet/Xfinity": "5f927c01f31209bd1d8ad0f3a0abf6b28b9c60d950204e848d2a61411ac6fbb6",
     "CA/internet/Rogers": "e3dd20c10658d2308f469aa47bc705c65f2a8d6df45df61a9ac659ae19c2a0a9",
+    "AU/electricity/Red Energy · SA": "10ee68ca0a8f24ecb446776e287364276083b1204a8212f398a788170b764307",
     "CA/mobile/chatr": "0744c58d48c4e7c9392f672840766a9c9eac20201d636c1da2f77d101511e782",
-    "AU/electricity/Red Energy · NSW": "e547b7ef45e61e0a4362fc6dee8f4a6bbf2021eb36db8af2c1bfbc33bcfd18be",
     "CA/mobile/Koodo Mobile": "060e69bcfe64ba243b4ade95a878d7f54eda126877e04fb06977446b128cf8b7",
     "UK/water/Yorkshire Water": "eeabd1f070325746e02c25c7daaff39a8f20f6ed11e7775973507f0a5cf0918f",
+    "AU/electricity/Tango Energy · NSW": "f2202831ae51362f98cb5a442d218eddc457085db90d295b26be5d12a8125523",
     "UK/water/Northumbrian Water": "fd5ed41cc104e4db97c694d39dd968a0fd5a0dccb4241679b4f5957139d3470d",
-    "AU/electricity/Red Energy · VIC": "5d5d549f2ca1e8418279bb26abb47c889a8505619add97a884bdcd8580f7ed29",
     "NZ/water/Christchurch City Council": "fd21175a09629f0cef1a4b38190b4d97093260fd9f6140fe0917fe239df41b1e",
     "NZ/water/Whangārei District Council": "e06f30267d31c32d36dee06f517d018388d2cf553691b3c5f1fb287511f7a188",
+    "AU/electricity/Tango Energy · VIC": "38e8736ad1a0e323a0d508ad468769ab151fd9505d3a8779a76e801a17e7d9be",
     "NZ/water/Waikato District Council · IAWAI": "8e471dac3f06c950c121ac8c49338187a468e8bf99aef279c005304f5a314b32",
-    "AU/electricity/Red Energy · QLD": "b83b3da64b3eadf68a9784efe4dfa7a85b940b5844632f37fd24eb6cc0ba0c34",
     "US/water/Honolulu Board of Water Supply": "b1669537ab7913783b6a0535b945fd7bf9cb6d560cf904a42d7a67f63878801d",
     "US/water/Madison Water Utility": "24076db5fd82cf7bc2958c5a54653771309d83ffc4419b23dc338fcbc293af39",
-    "AU/electricity/Red Energy · ACT": "3b131c6bdba7435ceffdcffd8c40c8a0e7b8c718872487e93927644602e89034",
-    "US/water/DC Water": "e7da9ccfb8c9671ab9a59b4ae8fc6b4b8574f1c68fbc1ff595d25c156e3f1266",
-    "AU/electricity/Red Energy · SA": "10ee68ca0a8f24ecb446776e287364276083b1204a8212f398a788170b764307",
-    "AU/electricity/Tango Energy · NSW": "f2202831ae51362f98cb5a442d218eddc457085db90d295b26be5d12a8125523",
-    "AU/electricity/Tango Energy · VIC": "38e8736ad1a0e323a0d508ad468769ab151fd9505d3a8779a76e801a17e7d9be",
     "AU/electricity/Tango Energy · QLD": "aaa4a5abb2f23629277068c2a98aebefe0572a5c49e5ede816af06344eff060e",
+    "US/water/DC Water": "e7da9ccfb8c9671ab9a59b4ae8fc6b4b8574f1c68fbc1ff595d25c156e3f1266",
     "AU/electricity/Tango Energy · SA": "e9f138b4f4082f96cafb09b891839b06f57e053c29fea99a55a241bc401490de",
     "AU/electricity/AGL · AusNet": "bb39a9ad1a612e396a373ce990674a7e1bd957aac6498a3acefc4b8e36750612",
     "AU/electricity/AGL · Endeavour": "8add5b8f3c2e97f85424fa4e7b32726ff009278de74b8635c92491cf0a753d92",
@@ -427,937 +427,937 @@
   "checks": {
     "AU/electricity/ActewAGL": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "UK/electricity/Octopus Energy · London": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · London": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/Octopus Energy · South Eastern": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/E.ON Next · South East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/AGL · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "UK/electricity/E.ON Next · South East": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/Octopus Energy · South Western": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · South West": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/AGL · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "UK/electricity/Octopus Energy · Midlands": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · West Midlands": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/AGL · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "UK/electricity/Octopus Energy · East Midlands": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · East Midlands": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/AGL · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "UK/electricity/Octopus Energy · North Western": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · North West": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Alinta Energy · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "UK/electricity/Octopus Energy · Northern": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · North East": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Octopus Energy · Yorkshire": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Alinta Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/electricity/E.ON Next · Yorkshire": {
+    "UK/electricity/Octopus Energy · Yorkshire": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Octopus Energy · Eastern": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Alinta Energy · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "UK/electricity/E.ON Next · Yorkshire": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Octopus Energy · Eastern": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · East of England": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Octopus Energy · South Scotland": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Alinta Energy · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "UK/electricity/Octopus Energy · South Scotland": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · South Scotland": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Octopus Energy · South Wales": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/EnergyAustralia · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/gas/Octopus Energy · London": {
+    "UK/electricity/Octopus Energy · South Wales": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/electricity/E.ON Next · South Wales": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/EnergyAustralia · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/gas/Octopus Energy · South Eastern": {
+    "UK/gas/Octopus Energy · London": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/gas/E.ON Next · London": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/EnergyAustralia · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/gas/Octopus Energy · South Western": {
+    "UK/gas/Octopus Energy · South Eastern": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/gas/E.ON Next · South East": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/EnergyAustralia · ACT": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/gas/Octopus Energy · Midlands": {
+    "UK/gas/Octopus Energy · South Western": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/gas/E.ON Next · South West": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/EnergyAustralia · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "NZ/internet/Skinny": {
+    "UK/gas/Octopus Energy · Midlands": {
       "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "UK/gas/Octopus Energy · East Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "UK/gas/E.ON Next · West Midlands": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Octopus Energy · North Western": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Ergon Energy": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/gas/E.ON Next · East Midlands": {
+    "UK/gas/Octopus Energy · East Midlands": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "NZ/mobile/Skinny Mobile": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "UK/gas/Octopus Energy · Northern": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Lumo Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "UK/gas/E.ON Next · East Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Octopus Energy · North Western": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "UK/gas/E.ON Next · North West": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "CA/electricity/EPCOR": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Octopus Energy · Yorkshire": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/E.ON Next · North East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Lumo Energy · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/gas/Octopus Energy · Eastern": {
+    "UK/gas/Octopus Energy · Northern": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
-    "CA/gas/Encor by EPCOR": {
+    "NZ/internet/Skinny": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2027-01-01"
     },
-    "UK/gas/E.ON Next · Yorkshire": {
+    "UK/gas/E.ON Next · North East": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Octopus Energy · South Scotland": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Origin Energy · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/electricity/OVO Energy · London": {
+    "UK/gas/Octopus Energy · Yorkshire": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · South East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · South West": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · West Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · East Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · North West": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · North East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · Yorkshire": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · East of England": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · South Scotland": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/OVO Energy · South Wales": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · London": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · South East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · South West": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · West Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · East Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · North West": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · North East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · Yorkshire": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · East of England": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · South Scotland": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/OVO Energy · South Wales": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/E.ON Next · East of England": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Octopus Energy · South Wales": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · London": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · South East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · South West": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · West Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · East Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · North West": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · North East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · Yorkshire": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · East of England": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · South Scotland": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/electricity/Scottish Power · South Wales": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · London": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · South East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · South West": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · West Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · East Midlands": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · North West": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · North East": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · Yorkshire": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · East of England": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · South Scotland": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/Scottish Power · South Wales": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Origin Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "UK/gas/E.ON Next · South Scotland": {
+    "UK/gas/E.ON Next · Yorkshire": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
-    "CA/gas/FortisBC Energy": {
+    "NZ/mobile/Skinny Mobile": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2027-01-01"
     },
-    "CA/gas/Liberty New Brunswick": {
+    "UK/gas/Octopus Energy · Eastern": {
       "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/gas/E.ON Next · South Wales": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Origin Energy · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "NZ/mobile/Rocket Mobile": {
+    "UK/gas/E.ON Next · East of England": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2026-12-31"
     },
-    "CA/mobile/Freedom Mobile": {
+    "CA/electricity/EPCOR": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
-    "CA/gas/Eastward Energy": {
+    "UK/gas/Octopus Energy · South Scotland": {
       "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Origin Energy · Ergon": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "NZ/mobile/2degrees": {
+    "UK/gas/E.ON Next · South Scotland": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2026-12-31"
     },
-    "NZ/mobile/One NZ": {
+    "CA/gas/Encor by EPCOR": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Octopus Energy · South Wales": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/E.ON Next · South Wales": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Origin Energy · ACT": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
-    "NZ/mobile/Electric Kiwi Mobile": {
+    "UK/electricity/OVO Energy · London": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2026-12-31"
     },
-    "NZ/internet/Mercury": {
+    "UK/electricity/OVO Energy · South East": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · South West": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · West Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · East Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · North West": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · North East": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · Yorkshire": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · East of England": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · South Scotland": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/OVO Energy · South Wales": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · London": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · South East": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · South West": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · West Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · East Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · North West": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · North East": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · Yorkshire": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · East of England": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · South Scotland": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/OVO Energy · South Wales": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "CA/gas/FortisBC Energy": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "CA/gas/Liberty New Brunswick": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Origin Energy · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "UK/electricity/Scottish Power · London": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · South East": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · South West": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · West Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · East Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · North West": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · North East": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · Yorkshire": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · East of England": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · South Scotland": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/electricity/Scottish Power · South Wales": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · London": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · South East": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · South West": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · West Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · East Midlands": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · North West": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · North East": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · Yorkshire": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · East of England": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · South Scotland": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/gas/Scottish Power · South Wales": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "NZ/mobile/Rocket Mobile": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "CA/mobile/Freedom Mobile": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "CA/gas/Eastward Energy": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Powershop AU · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "AU/electricity/Powershop AU · VIC": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "NZ/mobile/2degrees": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "NZ/mobile/One NZ": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "NZ/mobile/Electric Kiwi Mobile": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "AU/electricity/Powershop AU · QLD": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "NZ/internet/Mercury": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "AU/electricity/Powershop AU · SA": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
     },
     "NZ/internet/Slingshot": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/mobile/Telstra": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "AU/electricity/Red Energy · NSW": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
     },
     "AU/internet/Dodo": {
       "state": "retry",
       "lastRead": "2026-12-28",
-      "attempt": "2026-12-30",
+      "attempt": "2027-01-01",
       "reason": "HTTP 403"
-    },
-    "AU/electricity/Powershop AU · VIC": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
     },
     "AU/internet/Aussie Broadband": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/internet/Superloop": {
       "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "AU/electricity/Powershop AU · QLD": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "US/mobile/Visible": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "US/mobile/T-Mobile": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "US/mobile/Google Fi Wireless": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "US/mobile/Boost Mobile": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "AU/electricity/Powershop AU · SA": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "US/internet/Xfinity": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "CA/internet/Rogers": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "CA/mobile/chatr": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "AU/electricity/Red Energy · NSW": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "CA/mobile/Koodo Mobile": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/water/Yorkshire Water": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "UK/water/Northumbrian Water": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Red Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "US/mobile/Visible": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "AU/electricity/Red Energy · QLD": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "US/mobile/T-Mobile": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "US/mobile/Google Fi Wireless": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "US/mobile/Boost Mobile": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "AU/electricity/Red Energy · ACT": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "US/internet/Xfinity": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "CA/internet/Rogers": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "AU/electricity/Red Energy · SA": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "CA/mobile/chatr": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "CA/mobile/Koodo Mobile": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "UK/water/Yorkshire Water": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "AU/electricity/Tango Energy · NSW": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "UK/water/Northumbrian Water": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "NZ/water/Christchurch City Council": {
       "state": "review",
       "lastRead": "2026-12-23",
-      "attempt": "2026-12-30",
+      "attempt": "2027-01-01",
       "reason": "Source or tariff validation failed"
     },
     "NZ/water/Whangārei District Council": {
-      "state": "retry",
+      "state": "review",
       "lastRead": "2026-12-23",
-      "attempt": "2026-12-30",
+      "attempt": "2027-01-01",
       "reason": "HTTP 403"
-    },
-    "NZ/water/Waikato District Council · IAWAI": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "AU/electricity/Red Energy · QLD": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "US/water/Honolulu Board of Water Supply": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "US/water/Madison Water Utility": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "AU/electricity/Red Energy · ACT": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "US/water/DC Water": {
-      "state": "verified",
-      "lastRead": "2026-12-29"
-    },
-    "AU/electricity/Red Energy · SA": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
-    },
-    "AU/electricity/Tango Energy · NSW": {
-      "state": "verified",
-      "lastRead": "2026-12-30"
     },
     "AU/electricity/Tango Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "NZ/water/Waikato District Council · IAWAI": {
+      "state": "verified",
+      "lastRead": "2027-01-01"
+    },
+    "US/water/Honolulu Board of Water Supply": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
+    },
+    "US/water/Madison Water Utility": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Tango Energy · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
+    },
+    "US/water/DC Water": {
+      "state": "verified",
+      "lastRead": "2026-12-31"
     },
     "AU/electricity/Tango Energy · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/AGL · AusNet": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/AGL · Endeavour": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/AGL · Essential": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/AGL · Jemena": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/AGL · Powercor": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/AGL · United": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Alinta Energy · AusNet": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Alinta Energy · Endeavour": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Alinta Energy · Essential": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Alinta Energy · Jemena": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Alinta Energy · Powercor": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Alinta Energy · United": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/EnergyAustralia · AusNet": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/EnergyAustralia · Endeavour": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/EnergyAustralia · Essential": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/EnergyAustralia · Jemena": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/EnergyAustralia · Powercor": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/EnergyAustralia · United": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Lumo Energy · AusNet": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Lumo Energy · Jemena": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Lumo Energy · Powercor": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Lumo Energy · United": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Origin Energy · AusNet": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Origin Energy · Endeavour": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Origin Energy · Essential": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Origin Energy · Jemena": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Origin Energy · Powercor": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Origin Energy · United": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Powershop AU · AusNet": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Powershop AU · Endeavour": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Powershop AU · Essential": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Powershop AU · Jemena": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Powershop AU · Powercor": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Powershop AU · United": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Red Energy · AusNet": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Red Energy · Endeavour": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Red Energy · Essential": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Red Energy · Jemena": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Red Energy · Powercor": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Red Energy · United": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Tango Energy · AusNet": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Tango Energy · Endeavour": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Tango Energy · Essential": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Tango Energy · Jemena": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Tango Energy · Powercor": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/electricity/Tango Energy · United": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/AGL · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/AGL · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/AGL · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/AGL · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Origin Energy · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Origin Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Origin Energy · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Origin Energy · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Origin Energy · ACT": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/EnergyAustralia · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/EnergyAustralia · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/EnergyAustralia · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/EnergyAustralia · ACT": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Red Energy · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Red Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Red Energy · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Red Energy · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Red Energy · ACT": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Alinta Energy · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Alinta Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Alinta Energy · QLD": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Alinta Energy · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Lumo Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Lumo Energy · SA": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Tango Energy · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Powershop AU · NSW": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/Powershop AU · VIC": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "AU/gas/ActewAGL": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     }
   },
   "additional": {
@@ -1367,7 +1367,7 @@
     },
     "NZ/sample/Auckland": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "US/reference/electricity": {
       "state": "verified",
@@ -1379,70 +1379,90 @@
     },
     "NZ/sample/Wellington": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Canterbury": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Waikato": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Bay of Plenty": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Manawatū-Whanganui": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Otago": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Hawke's Bay": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Northland": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Taranaki": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Southland": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Nelson-Marlborough": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/West Coast": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     },
     "NZ/sample/Gisborne": {
       "state": "verified",
-      "lastRead": "2026-12-30"
+      "lastRead": "2027-01-01"
     }
   },
-  "lastRefresh": "2026-12-29T23:46:55.261Z",
-  "publication": "52639710594",
-  "output": "d1cb98e9d808c4db2450fbef06e9103dded2e1938fa2c04d4787c2ca72d9750f",
+  "lastRefresh": "2026-12-31T23:43:25.834Z",
+  "publication": "53057160213",
+  "output": "8ae079cda6de6445fefe590c58d8218ccc5156a24856de735b5d8cc0df474ac4",
   "maintenance": {
-    "day": "2026-12-30",
+    "day": "2027-01-01",
     "alerts": {
       "d12c4b4507d15f99cd0cd01d646cd4ea2a486cd1a6e77d8d1db672dd7d9ebee3": "2026-12-30",
+      "aac56b554dbcc3363e0d6ab59dded2d211a03c3c6e199766ddc3a9ef4ce31863": "2026-12-31",
+      "3c5ec7b1725d3ec6fc0b609d3c9b32edf14f0cb321e2ab9b360080a6c641db2f": "2027-01-01",
+      "563598fca798027ec64072770331d6ba05529fa1c2ba1eda1b7033977e9b38f9": "2027-01-01",
+      "bf1585c56dc5c1b46b99d31d2780a0ffe19b6c6a91c3aedb9716ee02177747bc": "2027-01-01",
+      "850481994c4377d41933d995fc377347c6248ea4d34040e5bbe4ef242de3bc40": "2027-01-01",
+      "b1d1e69eab2db77fc6a5a835a26ee3f0a90f77e22cb4b49862e574a25363d880": "2027-01-01",
+      "5bfc7f480c1007f97ef36b196394cbc4151660efd5e6e0ff69344cec043eac5c": "2027-01-01",
+      "4ba3a770447f6ade98cdfac292b8f5ecbcd9f29b3f48ecd1cdf651026a5386bf": "2027-01-01",
+      "c150c50b46a459d4864317568b14fafa5b6297fabb0a63b04e009f934efee016": "2027-01-01",
+      "7cf352cba6993e063481836dc5252eb36afd3f469ac05dd3af871d571db003c5": "2027-01-01",
+      "b765ca9b7a536ff40fd2620d7c59fc60f827c7a9bf3fbf66241f891e382cffa0": "2027-01-01",
+      "58aa3069ddf5e552b9f06a3d246423efe8c2da1ad16fcc282d4e1f4a45fc73b9": "2027-01-01",
+      "184e000349a15d157c53c1e89b596e7c26f511ef41518498ffe0c849feeb4e2a": "2027-01-01",
+      "2ac339c5e018225c11012c4fdd230104cb461697915bdbbd46f0dfde4e7318f7": "2027-01-01",
+      "3f4f16aa0daa363b8016b64240f94938e0a21b0e545bceabd247a96429e6fb99": "2027-01-01",
+      "e684e1faedc56b5310e7cbfc2fa89f332f9ec033b1f762c20a8b29cdb7441eac": "2027-01-01",
+      "93ed06032886dfed64efdb31409aa5b52a3511bda8d1609abdc2a4a2fc604784": "2027-01-01",
+      "00b32990a922badfed0ac6f11944934495bb0673755a88f5bb53cdced56c1970": "2027-01-01",
+      "2b12555179871426d1615fa0eb2b8093a69c8d70069e53c80f457194b88f4fc3": "2027-01-01",
+      "e5721543f66174b79c81d0ea554d10dfb212bde71ed86e1e36c11be8b462523c": "2027-01-01",
       "b2b6c06703c1e6322c9d1ec709c90ba21374160d968dc3ed396e58deecd8da04": "2026-12-29",
-      "60da67a18d10e1f775058f877372cb5b82d3aa8855feef0c812f4123af7c1224": "2026-12-24",
+      "60da67a18d10e1f775058f877372cb5b82d3aa8855feef0c812f4123af7c1224": "2026-12-31",
       "afeddf3d6739c04c40b57b8c0c951f955e7ddeda2ca92db308b72389b4ac8b65": "2026-12-29",
-      "41f5d10d1a009fd195109c4d3afa8a28c5fa686fcdb6f915adb84926d6768715": "2026-12-24",
-      "dd726725a8a436f4468419a365a3ae9883fde85a61bf3b326f72f24bb81dc2d2": "2026-12-24",
-      "97539e469a709d48fb4b98c908f1b0e5406ac21ee3a7ba00eb124b53683c3293": "2026-12-24",
+      "41f5d10d1a009fd195109c4d3afa8a28c5fa686fcdb6f915adb84926d6768715": "2026-12-31",
+      "dd726725a8a436f4468419a365a3ae9883fde85a61bf3b326f72f24bb81dc2d2": "2026-12-31",
+      "97539e469a709d48fb4b98c908f1b0e5406ac21ee3a7ba00eb124b53683c3293": "2026-12-31",
       "8d79d05112c11d660f078bc5d04ce12bfc2dc3d6e7d40b5e30cd258e2c3c2b09": "2026-12-29",
       "f04c7fd8dbd3b116b3a39d53d04453fbbaa964cc7d55461bb7dc74755bf9353b": "2026-12-29",
       "0fb01ec97746481670f42329a22da342c346209bac5453aaae1afe0a5fce3f1b": "2026-12-29",
@@ -1469,12 +1489,213 @@
       "f16c19710c724cd16d8ef7859afc573ea36058907add05c6171fbd2f19144fda": "2026-12-29",
       "fd704dbc2fbf14312f69fa84b5668a302e9e0ed73c2fe62a59ef314dcb0a0a38": "2026-12-29",
       "37789abfeb7f84eaa344c68f102a4cf44d15be266b62d7af06b30c7afaa3304a": "2026-12-29",
-      "faa995c9311a988ab6f8ac44220ce633027cf8724a24d3fc9da5d9c6df6959c4": "2026-12-29"
+      "faa995c9311a988ab6f8ac44220ce633027cf8724a24d3fc9da5d9c6df6959c4": "2026-12-29",
+      "d60c4ceca92bfa093a29338de7f7863f72c55d2995205bea17421715e38b71db": "2027-01-01",
+      "1d37314112c4ede74f1fffc015af1e358547f97b90fe0d0dc141138b8c9b439a": "2027-01-01",
+      "f7b3c7d380ecd2f14e6cfd250a2457a058df10a224d4650d37f52d5c1cf144aa": "2027-01-01",
+      "42dd62c2352e9d72746450894ea81d2b57a4ac54f97bb387a36a0466250c4146": "2027-01-01",
+      "b7d30e5d8b20c3bbda058886c0b01928cb32f594e8d3a145044d6bac6bcb779f": "2027-01-01",
+      "d108189876453088f42f31a87507de0d97ef37fd71d8327be5a54ded85773e34": "2027-01-01",
+      "be95eb27a6710b4573c900cbd43f853560d9a47ab697c8b52629bb5944feb9d8": "2027-01-01",
+      "ccc01bd118b0fad5195a7fd88f269f7e4b437a14e62b0652c2a6258a4e3446db": "2027-01-01",
+      "cf0b08ff3738b73af62ada20e2e5e0b691d58fc37f3526e73c6e748ba8501424": "2027-01-01",
+      "4abcd664bcabf5c7f18d41c703497fdacaa2f9e648bf45e48ce2dee2a432f62c": "2027-01-01",
+      "82f6fa0fde6e0718953bbd54b5d0d051f16ba8f08dfe08bea77c1d83880d7378": "2027-01-01",
+      "c6ea19427eb3884c2416a05865e91e193b69b2e0132499bf96e6adb9efc23b65": "2027-01-01",
+      "0f45874f60e0f5073c58caffe4bf76650be8479fc8086a27b9cd765e91780ca8": "2027-01-01",
+      "62f9a29c9e499dfcfa73578df95851d4e07997392e4872087a7a516551d8e72e": "2027-01-01",
+      "4806d82f3ab0a510496355aed5ee85a6e15789dba77abb792e2a7d2269b15c4e": "2027-01-01",
+      "d1593cd315d0442e02484d24dbc405d3092966692a2bd4006eb8a9836065da3a": "2027-01-01",
+      "7c1daf9ba57977832708712b8e8a15237e7ef93b619ad597b5640b947d87947d": "2027-01-01",
+      "7c9e6bd5425b8e501aa5103f22c5282e31bf04dc8b47801b0737feaba6aef6f4": "2027-01-01",
+      "5eb0e80c7ae8f23c381691c8452a31b6df7eeb6bf1818f29a24b4115a31a43ff": "2027-01-01",
+      "dac2aed2f8a2ef0ea35387fe2ee3533cd39139085ef890268b46eb56c9db53e2": "2027-01-01",
+      "1e39f08bb0fc69841725d5175a8626dfde50f609465d3bd343dc2ad3b0a7ca84": "2027-01-01",
+      "7fe41d110886d50faee091385b309e0d4bf2e1ecbeabfa3b4ead876a71a89ba8": "2027-01-01",
+      "b62e535aed77515aec0363b0908954ef4bdfa57b28c9b3da1f7543e723dbf80b": "2027-01-01",
+      "4afe7a637af36058e2d4c14583d9cb8b554789759e8b07bb0d6112fe5f82fb6c": "2027-01-01",
+      "a72682e45239234f422fa00cbab5ec5693f45c06a593cca848778758a03acd8f": "2027-01-01",
+      "e4df370ddac5fe95a864b0113b753edbb557f485693f57a4a803d389e2cde451": "2027-01-01",
+      "44cae82ec3d8e936742b36536d934251d32fa1dd6d4c504363ca8a36c1aac215": "2027-01-01",
+      "08e9602ffcd97ba3eebfbae24043774ecb1488bdfcbbb6c97cb6fded33b49627": "2027-01-01",
+      "0e70598106f2d9e3a657413916a424badf3f325548fa3ed8cbb80567962447c8": "2027-01-01",
+      "91fcc49f0122ece2182db502bdc42936ee98b42c632c2ed16254b03bda9af693": "2027-01-01",
+      "6ea305293b3881d764b2043958401252bccce503e8ecd06fad2ff384f15e1497": "2027-01-01",
+      "569cd9769642c8ac390a289db7e4ae771fb7538eb0f7f0188f21765442057eeb": "2027-01-01",
+      "7867db883ca5972f85057788945d0084ad4d8ee31a85ecd7739c03cd5689f17a": "2027-01-01",
+      "356e7167db0ff70735cefe639cc49501310aad5d7999feef2729ef612e864ab4": "2027-01-01",
+      "f8d11d9c0cc0886a6a77bdd9f2f72353bfe634e38a1d3cb2116fb5589ff9160b": "2027-01-01",
+      "697a9a77a5723d512d82913b74db576b0ca68242205cab52541f6f5b6fb89d05": "2027-01-01",
+      "0da1ab4e2340de0b153a8e507d449a5868ceb4a9f839166e3472b49321737e55": "2027-01-01",
+      "847ad3bd20b6da1624ddb527d995f018835e4f89f6db50e12f5358ce38d7af70": "2027-01-01",
+      "4a50b30a3b7fe4ddbe674993d66c8e79ab411b896d6c99c8b7bbe536b0042d27": "2027-01-01",
+      "812912ea43b7074189c70d9a323501159030c08bc2825686d49c3b9e93448128": "2027-01-01",
+      "ec1e5c0d17daed075e9092e83677295d0bf301417f8e6a5d55ceec5aa8ae1339": "2027-01-01",
+      "e682c082b00422bb6be3c99f4e31bbfaf748c236577a2b6517356a7cdf5622ff": "2027-01-01",
+      "0ff806da86b500e56978e5e1ed856372ea049c71dc2f94b944fb3d18b233c0a8": "2027-01-01",
+      "3a3ec4b1f9abede6009bfe1fc2b2ee67028749942baffdb49ecfc85854d8622d": "2027-01-01",
+      "f317c7513058fa752dd9044dce0721eb2fd28871d324b1815075308994c65425": "2027-01-01",
+      "a1fd40115d4f75f78a6e397d8abad598fb66cb70d34ab07bcae6de945d600bc4": "2027-01-01",
+      "6423e64010cc335f1be0debce4032bc630ae5e0eb6e5b00083225d3a154b5fa1": "2027-01-01",
+      "38037033ee57185df3f776532925c2753d0fb8b28e047059ec29cff8b158bf6c": "2027-01-01",
+      "458dd167b9ed5846850e827a537f8788fbbb39105a0a0940e0e1a4e7ca9aeecd": "2027-01-01",
+      "47ae6c07ffd8f2fdd74a897bc46026b667903ec58fad84f6363f0af8ff543551": "2027-01-01",
+      "ea97c19c695a58fe00a6924ae63251280b420e3ad72049acbde41b6e512c2d81": "2027-01-01",
+      "906e01d691c612a41cfee54280c6fb325baf7563330a5f84bd6ff7066ea48eb1": "2027-01-01",
+      "bad9707e1a68dcf0537de86a0f968e032b8cf7aec67e92e2e10f32783df682bb": "2027-01-01",
+      "8f0e7f31ff533d1f54af17b271ec4861767511447e96dd3e1dd036d0a8bcb562": "2027-01-01",
+      "338d020933d37ab2815f271d468898a534dafb8ca313133fd0f8352294168286": "2027-01-01",
+      "846a9f224247f08ab18d3edb6a19403b4a08390ddb055e3f1549ccee93166e33": "2027-01-01",
+      "ac9d59203ba54cd7274dbe815c58eba92236f187c5e32f4df1e724d4ace4fd84": "2027-01-01",
+      "b841e4f6b583566da9fd1dc50a98807f386cfdb22cafc16ebf54d0ac857ce5f5": "2027-01-01",
+      "03287191dad01f8d75f46666b1af5caa26258c54d6467670b201d5c1dc87bd5a": "2027-01-01",
+      "37ed64702135220bc43ad06c37034ce6316b4a008f7854158db18bc564d6e8b4": "2027-01-01",
+      "4f8fd3ba9840f64692ae7f20b624c6e02cb9138ba838d73da33613c1ac50da77": "2027-01-01",
+      "5d2e857f72fc9a8e948eab0314ca7ecc6358d3f9c299ec862d09890e3a166936": "2027-01-01",
+      "5db4eaa57691ccbb5825578f66d3acf48774bb675028eeb4d92a16fe41cc43a7": "2027-01-01",
+      "e11c780a4769c2bf9f34c44d398d1a80919d4459bde87072dc632059ac13c94e": "2027-01-01",
+      "63ecb81eb85070757a5bed32b94d33259b204358292c7f211a91fe3d95c9565f": "2027-01-01",
+      "c2db5206ea69dbd444e596405371b8af8f5bb656764df16d08e4764efa59669d": "2027-01-01",
+      "7b839b348cc8791f12653b0d9baf964e9b1941efe92774d2de837ca61203ae87": "2027-01-01",
+      "e6397cd3ab12937015812a029987cb8189dec10a7b5705873b7cae048a2091dc": "2027-01-01",
+      "4c04d9e95b981a5a5f458baaa8c8918c2ae17a554dfc4c0d3611d3f953d8132c": "2027-01-01",
+      "b562dba8c58b657a7f69da5b553da8e072a8536c5eb526532fa856ec6527174a": "2027-01-01",
+      "ff21218e41b6e6a5d9b35bdb2b40d1fe8014a0e70f8a70e6319ce481f03d20bf": "2027-01-01",
+      "5c7088a2fe0e16a2edfe36ea6f56a77194c571e0a8e76895e07a7035bcbc2cca": "2027-01-01",
+      "fe1a4da144741deaa81d9c9efc543c451ab2a3243f0fdf1fbc97233d6662c04b": "2027-01-01",
+      "656bb7dd366466fb7e447a3090dba4a6af1a39aba2846ab30561b590c7756398": "2027-01-01",
+      "2f0adb66311d2ba309323aed35949d478b8444c4bf42c98e3b7b57f4bea6a7ad": "2027-01-01",
+      "30a1ece9a83567a040eef76cf5e41adea63e6d458c7260b1f239856970b906b2": "2027-01-01",
+      "c3d8d64562404d5172c3c704703872b4fde7b6daf76ffb5a2b1cdb99643a7a9f": "2027-01-01",
+      "087ad2e20c6248efe83f17a09c8d7f96363c838e9f0b1d856c9286d324aa967d": "2027-01-01",
+      "85c487f84a4add5af8e639acc8e13fb024cc009c1f91190006bb94d61dc25b77": "2027-01-01",
+      "a5be567d5cf1c1265de97acc8bff1ae73336da562b0bf308f2fb9f5b63d0c913": "2027-01-01",
+      "e415e76a58f409e1d49492acb9a5892b0efb0d3d3b4ef64bb9531272bbf1e707": "2027-01-01",
+      "e69d802a1939e2923017aa7a36ba2d5f4276d08e3c1894f7479bb844a90fb0d1": "2027-01-01"
     },
     "notify": [
-      "NZ/water/Christchurch City Council — Source or tariff validation failed"
+      "CA electricity FortisBC expired 2026-12-31",
+      "CA gas ATCO Gas expired 2026-12-31",
+      "CA mobile Freedom Mobile expired 2026-12-31",
+      "CA/Alberta/gas/ATCO Gas lost prices. Found 0, expected at least 2",
+      "CA/Alberta/gas: 1 priced providers, expected at least 2",
+      "CA/Alberta/mobile/Freedom Mobile lost prices. Found 0, expected at least 2",
+      "CA/Alberta/mobile: 8 priced providers, expected at least 9",
+      "CA/British Columbia/electricity/FortisBC lost prices. Found 0, expected at least 1",
+      "CA/British Columbia/electricity: 1 priced providers, expected at least 2",
+      "CA/British Columbia/mobile/Freedom Mobile lost prices. Found 0, expected at least 2",
+      "CA/British Columbia/mobile: 8 priced providers, expected at least 9",
+      "CA/Manitoba/mobile/Freedom Mobile lost prices. Found 0, expected at least 2",
+      "CA/Manitoba/mobile: 8 priced providers, expected at least 9",
+      "CA/Ontario/gas/Enbridge Gas lost prices. Found 0, expected at least 1",
+      "CA/Ontario/gas: 0 priced providers, expected at least 1",
+      "CA/Ontario/mobile/Freedom Mobile lost prices. Found 0, expected at least 2",
+      "CA/Ontario/mobile: 9 priced providers, expected at least 10",
+      "CA/Quebec/water/Ville de Québec lost prices. Found 0, expected at least 1",
+      "CA/Quebec/water: 0 priced providers, expected at least 1",
+      "No price or reference: CA/Quebec/water",
+      "UK electricity British Gas · East Midlands expired 2026-12-31",
+      "UK electricity British Gas · East of England expired 2026-12-31",
+      "UK electricity British Gas · London expired 2026-12-31",
+      "UK electricity British Gas · North East expired 2026-12-31",
+      "UK electricity British Gas · North West expired 2026-12-31",
+      "UK electricity British Gas · South East expired 2026-12-31",
+      "UK electricity British Gas · South Scotland expired 2026-12-31",
+      "UK electricity British Gas · South Wales expired 2026-12-31",
+      "UK electricity British Gas · South West expired 2026-12-31",
+      "UK electricity British Gas · West Midlands expired 2026-12-31",
+      "UK electricity British Gas · Yorkshire expired 2026-12-31",
+      "UK gas British Gas · East Midlands expired 2026-12-31",
+      "UK gas British Gas · East of England expired 2026-12-31",
+      "UK gas British Gas · London expired 2026-12-31",
+      "UK gas British Gas · North East expired 2026-12-31",
+      "UK gas British Gas · North West expired 2026-12-31",
+      "UK gas British Gas · South East expired 2026-12-31",
+      "UK gas British Gas · South Scotland expired 2026-12-31",
+      "UK gas British Gas · South Wales expired 2026-12-31",
+      "UK gas British Gas · South West expired 2026-12-31",
+      "UK gas British Gas · West Midlands expired 2026-12-31",
+      "UK gas British Gas · Yorkshire expired 2026-12-31",
+      "UK/East Midlands/electricity/British Gas · East Midlands lost prices. Found 0, expected at least 1",
+      "UK/East Midlands/electricity: 5 priced providers, expected at least 6",
+      "UK/East Midlands/gas/British Gas · East Midlands lost prices. Found 0, expected at least 1",
+      "UK/East Midlands/gas: 5 priced providers, expected at least 6",
+      "UK/East of England/electricity/British Gas · East of England lost prices. Found 0, expected at least 1",
+      "UK/East of England/electricity: 5 priced providers, expected at least 6",
+      "UK/East of England/gas/British Gas · East of England lost prices. Found 0, expected at least 1",
+      "UK/East of England/gas: 5 priced providers, expected at least 6",
+      "UK/London/electricity/British Gas · London lost prices. Found 0, expected at least 1",
+      "UK/London/electricity: 5 priced providers, expected at least 6",
+      "UK/London/gas/British Gas · London lost prices. Found 0, expected at least 1",
+      "UK/London/gas: 5 priced providers, expected at least 6",
+      "UK/North East/electricity/British Gas · North East lost prices. Found 0, expected at least 1",
+      "UK/North East/electricity: 5 priced providers, expected at least 6",
+      "UK/North East/gas/British Gas · North East lost prices. Found 0, expected at least 1",
+      "UK/North East/gas: 5 priced providers, expected at least 6",
+      "UK/North West/electricity/British Gas · North West lost prices. Found 0, expected at least 1",
+      "UK/North West/electricity: 5 priced providers, expected at least 6",
+      "UK/North West/gas/British Gas · North West lost prices. Found 0, expected at least 1",
+      "UK/North West/gas: 5 priced providers, expected at least 6",
+      "UK/Scotland/electricity/British Gas · South Scotland lost prices. Found 0, expected at least 1",
+      "UK/Scotland/electricity: 5 priced providers, expected at least 6",
+      "UK/Scotland/gas/British Gas · South Scotland lost prices. Found 0, expected at least 1",
+      "UK/Scotland/gas: 5 priced providers, expected at least 6",
+      "UK/South East/electricity/British Gas · South East lost prices. Found 0, expected at least 1",
+      "UK/South East/electricity: 5 priced providers, expected at least 6",
+      "UK/South East/gas/British Gas · South East lost prices. Found 0, expected at least 1",
+      "UK/South East/gas: 5 priced providers, expected at least 6",
+      "UK/South West/electricity/British Gas · South West lost prices. Found 0, expected at least 1",
+      "UK/South West/electricity: 5 priced providers, expected at least 6",
+      "UK/South West/gas/British Gas · South West lost prices. Found 0, expected at least 1",
+      "UK/South West/gas: 5 priced providers, expected at least 6",
+      "UK/Wales/electricity/British Gas · South Wales lost prices. Found 0, expected at least 1",
+      "UK/Wales/electricity: 5 priced providers, expected at least 6",
+      "UK/Wales/gas/British Gas · South Wales lost prices. Found 0, expected at least 1",
+      "UK/Wales/gas: 5 priced providers, expected at least 6",
+      "UK/West Midlands/electricity/British Gas · West Midlands lost prices. Found 0, expected at least 1",
+      "UK/West Midlands/electricity: 5 priced providers, expected at least 6",
+      "UK/West Midlands/gas/British Gas · West Midlands lost prices. Found 0, expected at least 1",
+      "UK/West Midlands/gas: 5 priced providers, expected at least 6",
+      "UK/Yorkshire/electricity/British Gas · Yorkshire lost prices. Found 0, expected at least 1",
+      "UK/Yorkshire/electricity: 5 priced providers, expected at least 6",
+      "UK/Yorkshire/gas/British Gas · Yorkshire lost prices. Found 0, expected at least 1",
+      "UK/Yorkshire/gas: 5 priced providers, expected at least 6",
+      "US electricity Alaska Electric Light expired 2026-12-31",
+      "US gas Atlanta Gas Light expired 2026-12-31",
+      "US water Aqua Pennsylvania – Main Division expired 2026-12-31",
+      "US water Aqua Texas expired 2026-12-31",
+      "US water Illinois American Water – Champaign County expired 2026-12-31",
+      "US/Alaska/electricity/Alaska Electric Light lost prices. Found 0, expected at least 1",
+      "US/Alaska/electricity: 1 priced providers, expected at least 2",
+      "US/Georgia/gas/Atlanta Gas Light lost prices. Found 0, expected at least 3",
+      "US/Georgia/gas: 1 priced providers, expected at least 2",
+      "US/Illinois/water/Illinois American Water – Champaign County lost prices. Found 0, expected at least 1",
+      "US/Illinois/water: 3 priced providers, expected at least 4",
+      "US/Pennsylvania/water/Aqua Pennsylvania – Main Division lost prices. Found 0, expected at least 1",
+      "US/Pennsylvania/water: 2 priced providers, expected at least 3",
+      "US/Texas/water/Aqua Texas lost prices. Found 0, expected at least 1",
+      "US/Texas/water: 2 priced providers, expected at least 3"
     ],
     "problems": [
+      "CA electricity FortisBC expired 2026-12-31",
+      "CA gas ATCO Gas expired 2026-12-31",
+      "CA mobile Freedom Mobile expired 2026-12-31",
+      "CA/Alberta/gas/ATCO Gas lost prices. Found 0, expected at least 2",
+      "CA/Alberta/gas: 1 priced providers, expected at least 2",
+      "CA/Alberta/mobile/Freedom Mobile lost prices. Found 0, expected at least 2",
+      "CA/Alberta/mobile: 8 priced providers, expected at least 9",
+      "CA/British Columbia/electricity/FortisBC lost prices. Found 0, expected at least 1",
+      "CA/British Columbia/electricity: 1 priced providers, expected at least 2",
+      "CA/British Columbia/mobile/Freedom Mobile lost prices. Found 0, expected at least 2",
+      "CA/British Columbia/mobile: 8 priced providers, expected at least 9",
+      "CA/Manitoba/mobile/Freedom Mobile lost prices. Found 0, expected at least 2",
+      "CA/Manitoba/mobile: 8 priced providers, expected at least 9",
+      "CA/Ontario/gas/Enbridge Gas lost prices. Found 0, expected at least 1",
+      "CA/Ontario/gas: 0 priced providers, expected at least 1",
+      "CA/Ontario/mobile/Freedom Mobile lost prices. Found 0, expected at least 2",
+      "CA/Ontario/mobile: 9 priced providers, expected at least 10",
+      "CA/Quebec/water/Ville de Québec lost prices. Found 0, expected at least 1",
+      "CA/Quebec/water: 0 priced providers, expected at least 1",
       "Due within 3 days: CA/Alberta/gas: 1 priced providers, expected at least 2",
       "Due within 3 days: CA/Alberta/mobile: 8 priced providers, expected at least 9",
       "Due within 3 days: CA/British Columbia/electricity: 1 priced providers, expected at least 2",
@@ -1507,8 +1728,90 @@
       "Due within 3 days: US/Georgia/gas: 1 priced providers, expected at least 2",
       "Due within 3 days: US/Illinois/water: 3 priced providers, expected at least 4",
       "Due within 3 days: US/Pennsylvania/water: 2 priced providers, expected at least 3",
-      "Due within 3 days: US/Texas/water: 2 priced providers, expected at least 3"
+      "Due within 3 days: US/Texas/water: 2 priced providers, expected at least 3",
+      "No price or reference: CA/Quebec/water",
+      "UK electricity British Gas · East Midlands expired 2026-12-31",
+      "UK electricity British Gas · East of England expired 2026-12-31",
+      "UK electricity British Gas · London expired 2026-12-31",
+      "UK electricity British Gas · North East expired 2026-12-31",
+      "UK electricity British Gas · North West expired 2026-12-31",
+      "UK electricity British Gas · South East expired 2026-12-31",
+      "UK electricity British Gas · South Scotland expired 2026-12-31",
+      "UK electricity British Gas · South Wales expired 2026-12-31",
+      "UK electricity British Gas · South West expired 2026-12-31",
+      "UK electricity British Gas · West Midlands expired 2026-12-31",
+      "UK electricity British Gas · Yorkshire expired 2026-12-31",
+      "UK gas British Gas · East Midlands expired 2026-12-31",
+      "UK gas British Gas · East of England expired 2026-12-31",
+      "UK gas British Gas · London expired 2026-12-31",
+      "UK gas British Gas · North East expired 2026-12-31",
+      "UK gas British Gas · North West expired 2026-12-31",
+      "UK gas British Gas · South East expired 2026-12-31",
+      "UK gas British Gas · South Scotland expired 2026-12-31",
+      "UK gas British Gas · South Wales expired 2026-12-31",
+      "UK gas British Gas · South West expired 2026-12-31",
+      "UK gas British Gas · West Midlands expired 2026-12-31",
+      "UK gas British Gas · Yorkshire expired 2026-12-31",
+      "UK/East Midlands/electricity/British Gas · East Midlands lost prices. Found 0, expected at least 1",
+      "UK/East Midlands/electricity: 5 priced providers, expected at least 6",
+      "UK/East Midlands/gas/British Gas · East Midlands lost prices. Found 0, expected at least 1",
+      "UK/East Midlands/gas: 5 priced providers, expected at least 6",
+      "UK/East of England/electricity/British Gas · East of England lost prices. Found 0, expected at least 1",
+      "UK/East of England/electricity: 5 priced providers, expected at least 6",
+      "UK/East of England/gas/British Gas · East of England lost prices. Found 0, expected at least 1",
+      "UK/East of England/gas: 5 priced providers, expected at least 6",
+      "UK/London/electricity/British Gas · London lost prices. Found 0, expected at least 1",
+      "UK/London/electricity: 5 priced providers, expected at least 6",
+      "UK/London/gas/British Gas · London lost prices. Found 0, expected at least 1",
+      "UK/London/gas: 5 priced providers, expected at least 6",
+      "UK/North East/electricity/British Gas · North East lost prices. Found 0, expected at least 1",
+      "UK/North East/electricity: 5 priced providers, expected at least 6",
+      "UK/North East/gas/British Gas · North East lost prices. Found 0, expected at least 1",
+      "UK/North East/gas: 5 priced providers, expected at least 6",
+      "UK/North West/electricity/British Gas · North West lost prices. Found 0, expected at least 1",
+      "UK/North West/electricity: 5 priced providers, expected at least 6",
+      "UK/North West/gas/British Gas · North West lost prices. Found 0, expected at least 1",
+      "UK/North West/gas: 5 priced providers, expected at least 6",
+      "UK/Scotland/electricity/British Gas · South Scotland lost prices. Found 0, expected at least 1",
+      "UK/Scotland/electricity: 5 priced providers, expected at least 6",
+      "UK/Scotland/gas/British Gas · South Scotland lost prices. Found 0, expected at least 1",
+      "UK/Scotland/gas: 5 priced providers, expected at least 6",
+      "UK/South East/electricity/British Gas · South East lost prices. Found 0, expected at least 1",
+      "UK/South East/electricity: 5 priced providers, expected at least 6",
+      "UK/South East/gas/British Gas · South East lost prices. Found 0, expected at least 1",
+      "UK/South East/gas: 5 priced providers, expected at least 6",
+      "UK/South West/electricity/British Gas · South West lost prices. Found 0, expected at least 1",
+      "UK/South West/electricity: 5 priced providers, expected at least 6",
+      "UK/South West/gas/British Gas · South West lost prices. Found 0, expected at least 1",
+      "UK/South West/gas: 5 priced providers, expected at least 6",
+      "UK/Wales/electricity/British Gas · South Wales lost prices. Found 0, expected at least 1",
+      "UK/Wales/electricity: 5 priced providers, expected at least 6",
+      "UK/Wales/gas/British Gas · South Wales lost prices. Found 0, expected at least 1",
+      "UK/Wales/gas: 5 priced providers, expected at least 6",
+      "UK/West Midlands/electricity/British Gas · West Midlands lost prices. Found 0, expected at least 1",
+      "UK/West Midlands/electricity: 5 priced providers, expected at least 6",
+      "UK/West Midlands/gas/British Gas · West Midlands lost prices. Found 0, expected at least 1",
+      "UK/West Midlands/gas: 5 priced providers, expected at least 6",
+      "UK/Yorkshire/electricity/British Gas · Yorkshire lost prices. Found 0, expected at least 1",
+      "UK/Yorkshire/electricity: 5 priced providers, expected at least 6",
+      "UK/Yorkshire/gas/British Gas · Yorkshire lost prices. Found 0, expected at least 1",
+      "UK/Yorkshire/gas: 5 priced providers, expected at least 6",
+      "US electricity Alaska Electric Light expired 2026-12-31",
+      "US gas Atlanta Gas Light expired 2026-12-31",
+      "US water Aqua Pennsylvania – Main Division expired 2026-12-31",
+      "US water Aqua Texas expired 2026-12-31",
+      "US water Illinois American Water – Champaign County expired 2026-12-31",
+      "US/Alaska/electricity/Alaska Electric Light lost prices. Found 0, expected at least 1",
+      "US/Alaska/electricity: 1 priced providers, expected at least 2",
+      "US/Georgia/gas/Atlanta Gas Light lost prices. Found 0, expected at least 3",
+      "US/Georgia/gas: 1 priced providers, expected at least 2",
+      "US/Illinois/water/Illinois American Water – Champaign County lost prices. Found 0, expected at least 1",
+      "US/Illinois/water: 3 priced providers, expected at least 4",
+      "US/Pennsylvania/water/Aqua Pennsylvania – Main Division lost prices. Found 0, expected at least 1",
+      "US/Pennsylvania/water: 2 priced providers, expected at least 3",
+      "US/Texas/water/Aqua Texas lost prices. Found 0, expected at least 1",
+      "US/Texas/water: 2 priced providers, expected at least 3"
     ],
-    "page": "5f4b5356c7f523e0438638041d3d815fbb86179a861341da842eb943c3c34853"
+    "page": "a2dbc4693bbf1f83eaaebb56f6bbfb5c4cfc365b0a4784d8eb721827c3eaae20"
   }
 }

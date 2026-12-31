@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-29T23:49:43.734Z",
+  "updatedAt": "2026-12-31T23:46:12.794Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -28749,7 +28749,7 @@
           "plans": [
             {
               "name": "Encor · 1 year supply only",
-              "unitRate": 0.0699,
+              "unitRate": 0.0759,
               "unit": "kWh",
               "dailyCharge": 0,
               "monthlyFee": 0,
@@ -28760,8 +28760,8 @@
             }
           ],
           "source": "https://www.epcor.com/ca/en/ab/other/start-services/home/compare-electricity-rates/encor-electricity-plans.html",
-          "checkedAt": "2026-12-27",
-          "reviewBy": "2027-01-26"
+          "checkedAt": "2026-12-31",
+          "reviewBy": "2027-01-30"
         },
         {
           "name": "Manitoba Hydro",
