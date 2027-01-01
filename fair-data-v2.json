@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T23:46:12.794Z",
+  "updatedAt": "2027-01-01T13:39:31.410Z",
   "countries": {
     "New Zealand": {
       "flag": "🇳🇿",
@@ -22491,8 +22491,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.42915,
-              "unitRate": 0.26595,
+              "dailyCharge": 0.42879,
+              "unitRate": 0.33078,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22500,28 +22500,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-C/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-C/standard-unit-rates/?page_size=14",
-              "tagline": "London · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.42879,
-                  "unitRate": 0.33078,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · South East",
@@ -22538,8 +22518,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.52317,
-              "unitRate": 0.26879,
+              "dailyCharge": 0.52246,
+              "unitRate": 0.33288,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22547,28 +22527,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-J/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-J/standard-unit-rates/?page_size=14",
-              "tagline": "South East · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.52246,
-                  "unitRate": 0.33288,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · South West",
@@ -22585,8 +22545,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.5558,
-              "unitRate": 0.26582,
+              "dailyCharge": 0.55509,
+              "unitRate": 0.32858,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22594,28 +22554,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-L/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-L/standard-unit-rates/?page_size=14",
-              "tagline": "South West · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.55509,
-                  "unitRate": 0.32858,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · West Midlands",
@@ -22632,8 +22572,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.5723,
-              "unitRate": 0.25603,
+              "dailyCharge": 0.57158,
+              "unitRate": 0.31995,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22641,28 +22581,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-E/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-E/standard-unit-rates/?page_size=14",
-              "tagline": "West Midlands · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.57158,
-                  "unitRate": 0.31995,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · East Midlands",
@@ -22679,8 +22599,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.51452,
-              "unitRate": 0.25355,
+              "dailyCharge": 0.5138,
+              "unitRate": 0.31653,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22688,28 +22608,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-B/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-B/standard-unit-rates/?page_size=14",
-              "tagline": "East Midlands · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.5138,
-                  "unitRate": 0.31653,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · North West",
@@ -22726,8 +22626,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.45676,
-              "unitRate": 0.26489,
+              "dailyCharge": 0.45624,
+              "unitRate": 0.32848,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22735,28 +22635,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-G/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-G/standard-unit-rates/?page_size=14",
-              "tagline": "North West · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.45624,
-                  "unitRate": 0.32848,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · North East",
@@ -22773,8 +22653,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.61583,
-              "unitRate": 0.25455,
+              "dailyCharge": 0.61512,
+              "unitRate": 0.31688,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22782,28 +22662,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-F/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-F/standard-unit-rates/?page_size=14",
-              "tagline": "North East · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.61512,
-                  "unitRate": 0.31688,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · Yorkshire",
@@ -22820,8 +22680,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.61668,
-              "unitRate": 0.25602,
+              "dailyCharge": 0.61586,
+              "unitRate": 0.32108,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22829,28 +22689,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-M/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-M/standard-unit-rates/?page_size=14",
-              "tagline": "Yorkshire · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.61586,
-                  "unitRate": 0.32108,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · East of England",
@@ -22867,8 +22707,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.51835,
-              "unitRate": 0.26613,
+              "dailyCharge": 0.51756,
+              "unitRate": 0.33052,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22876,28 +22716,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-A/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-A/standard-unit-rates/?page_size=14",
-              "tagline": "East of England · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.51756,
-                  "unitRate": 0.33052,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · South Scotland",
@@ -22914,8 +22734,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.61408,
-              "unitRate": 0.26106,
+              "dailyCharge": 0.61334,
+              "unitRate": 0.32566,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22923,28 +22743,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-N/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-N/standard-unit-rates/?page_size=14",
-              "tagline": "South Scotland · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.61334,
-                  "unitRate": 0.32566,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · South Wales",
@@ -22961,8 +22761,8 @@
               "name": "Next Flex · standard electricity",
               "unit": "kWh",
               "monthlyFee": 0,
-              "dailyCharge": 0.55408,
-              "unitRate": 0.26554,
+              "dailyCharge": 0.55345,
+              "unitRate": 0.32918,
               "features": [
                 "Single-rate meter. Check your postcode with E.ON Next."
               ]
@@ -22970,28 +22770,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-K/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/electricity-tariffs/E-1R-NEXT_FLEX-K/standard-unit-rates/?page_size=14",
-              "tagline": "South Wales · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard electricity",
-                  "unit": "kWh",
-                  "monthlyFee": 0,
-                  "dailyCharge": 0.55345,
-                  "unitRate": 0.32918,
-                  "features": [
-                    "Single-rate meter. Check your postcode with E.ON Next."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "EDF Energy · London",
@@ -24156,36 +23936,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.413869,
+              "dailyCharge": 0.413521,
               "monthlyFee": 0,
-              "unitRate": 0.265956
+              "unitRate": 0.330783
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "London tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-C.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.413521,
-                  "monthlyFee": 0,
-                  "unitRate": 0.330783
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · South Eastern",
@@ -24205,36 +23964,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.510499,
+              "dailyCharge": 0.509192,
               "monthlyFee": 0,
-              "unitRate": 0.268796
+              "unitRate": 0.332883
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "South Eastern tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-J.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.509192,
-                  "monthlyFee": 0,
-                  "unitRate": 0.332883
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · South Western",
@@ -24254,36 +23992,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.544933,
+              "dailyCharge": 0.544822,
               "monthlyFee": 0,
-              "unitRate": 0.26582
+              "unitRate": 0.328579
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "South Western tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-L.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.544822,
-                  "monthlyFee": 0,
-                  "unitRate": 0.328579
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · Midlands",
@@ -24303,36 +24020,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.562712,
+              "dailyCharge": 0.561315,
               "monthlyFee": 0,
-              "unitRate": 0.256032
+              "unitRate": 0.319955
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "Midlands tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-E.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.561315,
-                  "monthlyFee": 0,
-                  "unitRate": 0.319955
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · East Midlands",
@@ -24352,36 +24048,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.502041,
+              "dailyCharge": 0.500534,
               "monthlyFee": 0,
-              "unitRate": 0.253552
+              "unitRate": 0.316531
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "East Midlands tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-B.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.500534,
-                  "monthlyFee": 0,
-                  "unitRate": 0.316531
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · North Western",
@@ -24401,36 +24076,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.442119,
+              "dailyCharge": 0.441973,
               "monthlyFee": 0,
-              "unitRate": 0.264892
+              "unitRate": 0.328487
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "North Western tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-G.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.441973,
-                  "monthlyFee": 0,
-                  "unitRate": 0.328487
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · Northern",
@@ -24450,36 +24104,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.608011,
+              "dailyCharge": 0.604849,
               "monthlyFee": 0,
-              "unitRate": 0.254552
+              "unitRate": 0.316879
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "Northern tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-F.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.604849,
-                  "monthlyFee": 0,
-                  "unitRate": 0.316879
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · Yorkshire",
@@ -24499,36 +24132,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.608903,
+              "dailyCharge": 0.605589,
               "monthlyFee": 0,
-              "unitRate": 0.256028
+              "unitRate": 0.321083
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "Yorkshire tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-M.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.605589,
-                  "monthlyFee": 0,
-                  "unitRate": 0.321083
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · Eastern",
@@ -24548,36 +24160,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.505464,
+              "dailyCharge": 0.504288,
               "monthlyFee": 0,
-              "unitRate": 0.266132
+              "unitRate": 0.330519
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "Eastern tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-A.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.504288,
-                  "monthlyFee": 0,
-                  "unitRate": 0.330519
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · South Scotland",
@@ -24597,36 +24188,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.60686,
+              "dailyCharge": 0.603068,
               "monthlyFee": 0,
-              "unitRate": 0.26106
+              "unitRate": 0.325659
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "South Scotland tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-N.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.603068,
-                  "monthlyFee": 0,
-                  "unitRate": 0.325659
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · South Wales",
@@ -24646,36 +24216,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.544444,
+              "dailyCharge": 0.543178,
               "monthlyFee": 0,
-              "unitRate": 0.26554
+              "unitRate": 0.329179
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "South Wales tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff E-1R-VAR-22-11-01-K.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.543178,
-                  "monthlyFee": 0,
-                  "unitRate": 0.329179
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         }
       ],
       "gas": [
@@ -24979,8 +24528,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.3019905,
-              "unitRate": 0.081459,
+              "dailyCharge": 0.3018435,
+              "unitRate": 0.1113735,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -24989,28 +24538,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-C/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-C/standard-unit-rates/?page_size=14",
-              "tagline": "London · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.3018435,
-                  "unitRate": 0.1113735,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · South East",
@@ -25026,8 +24555,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2925825,
-              "unitRate": 0.0804615,
+              "dailyCharge": 0.292068,
+              "unitRate": 0.110376,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25036,28 +24565,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-J/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-J/standard-unit-rates/?page_size=14",
-              "tagline": "South East · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.292068,
-                  "unitRate": 0.110376,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · South West",
@@ -25073,8 +24582,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2931285,
-              "unitRate": 0.081165,
+              "dailyCharge": 0.2926455,
+              "unitRate": 0.111069,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25083,28 +24592,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-L/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-L/standard-unit-rates/?page_size=14",
-              "tagline": "South West · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2926455,
-                  "unitRate": 0.111069,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · West Midlands",
@@ -25120,8 +24609,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2970765,
-              "unitRate": 0.0790125,
+              "dailyCharge": 0.2967615,
+              "unitRate": 0.108927,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25130,28 +24619,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-E/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-E/standard-unit-rates/?page_size=14",
-              "tagline": "West Midlands · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2967615,
-                  "unitRate": 0.108927,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · East Midlands",
@@ -25167,8 +24636,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2941365,
-              "unitRate": 0.078225,
+              "dailyCharge": 0.2936535,
+              "unitRate": 0.1081395,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25177,28 +24646,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-B/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-B/standard-unit-rates/?page_size=14",
-              "tagline": "East Midlands · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2936535,
-                  "unitRate": 0.1081395,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · North West",
@@ -25214,8 +24663,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2981055,
-              "unitRate": 0.078624,
+              "dailyCharge": 0.2977905,
+              "unitRate": 0.1085385,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25224,28 +24673,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-G/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-G/standard-unit-rates/?page_size=14",
-              "tagline": "North West · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2977905,
-                  "unitRate": 0.1085385,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · North East",
@@ -25261,8 +24690,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2979375,
-              "unitRate": 0.0792435,
+              "dailyCharge": 0.2977065,
+              "unitRate": 0.109158,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25271,28 +24700,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-F/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-F/standard-unit-rates/?page_size=14",
-              "tagline": "North East · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2977065,
-                  "unitRate": 0.109158,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · Yorkshire",
@@ -25308,8 +24717,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2977065,
-              "unitRate": 0.0789495,
+              "dailyCharge": 0.2973285,
+              "unitRate": 0.108864,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25318,28 +24727,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-M/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-M/standard-unit-rates/?page_size=14",
-              "tagline": "Yorkshire · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2973285,
-                  "unitRate": 0.108864,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · East of England",
@@ -25355,8 +24744,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.293391,
-              "unitRate": 0.079107,
+              "dailyCharge": 0.2928135,
+              "unitRate": 0.1090215,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25365,28 +24754,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-A/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-A/standard-unit-rates/?page_size=14",
-              "tagline": "East of England · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2928135,
-                  "unitRate": 0.1090215,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · South Scotland",
@@ -25402,8 +24771,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2988615,
-              "unitRate": 0.078708,
+              "dailyCharge": 0.2985675,
+              "unitRate": 0.1086225,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25412,28 +24781,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-N/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-N/standard-unit-rates/?page_size=14",
-              "tagline": "South Scotland · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2985675,
-                  "unitRate": 0.1086225,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "E.ON Next · South Wales",
@@ -25449,8 +24798,8 @@
             {
               "name": "Next Flex · standard gas",
               "unit": "kWh",
-              "dailyCharge": 0.2995755,
-              "unitRate": 0.08085,
+              "dailyCharge": 0.2993445,
+              "unitRate": 0.1107645,
               "monthlyFee": 0,
               "features": [
                 "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
@@ -25459,28 +24808,8 @@
           ],
           "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-K/standard-unit-rates/?page_size=14",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://api.eonnext-kraken.energy/v1/products/NEXT_FLEX/gas-tariffs/G-1R-NEXT_FLEX-K/standard-unit-rates/?page_size=14",
-              "tagline": "South Wales · Direct Debit. Confirm your tariff area.",
-              "plans": [
-                {
-                  "name": "Next Flex · standard gas",
-                  "unit": "kWh",
-                  "dailyCharge": 0.2993445,
-                  "unitRate": 0.1107645,
-                  "monthlyFee": 0,
-                  "features": [
-                    "Residential gas, including 5% VAT. Monthly estimate includes 30 daily charges. Check your postcode."
-                  ]
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "EDF Energy · London",
@@ -26671,36 +26000,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.2924082,
+              "dailyCharge": 0.29226435,
               "monthlyFee": 0,
-              "unitRate": 0.08146215
+              "unitRate": 0.1113735
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "London tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-C.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.29226435,
-                  "monthlyFee": 0,
-                  "unitRate": 0.1113735
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · South Eastern",
@@ -26720,36 +26028,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.28300125,
+              "dailyCharge": 0.2824836,
               "monthlyFee": 0,
-              "unitRate": 0.08046255
+              "unitRate": 0.11037495
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "South Eastern tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-J.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.2824836,
-                  "monthlyFee": 0,
-                  "unitRate": 0.11037495
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · South Western",
@@ -26769,36 +26056,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.28354725,
+              "dailyCharge": 0.283059,
               "monthlyFee": 0,
-              "unitRate": 0.0811671
+              "unitRate": 0.11107845
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "South Western tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-L.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.283059,
-                  "monthlyFee": 0,
-                  "unitRate": 0.11107845
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · Midlands",
@@ -26818,36 +26084,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.28748895,
+              "dailyCharge": 0.2871729,
               "monthlyFee": 0,
-              "unitRate": 0.0790167
+              "unitRate": 0.1089312
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "Midlands tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-E.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.2871729,
-                  "monthlyFee": 0,
-                  "unitRate": 0.1089312
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · East Midlands",
@@ -26867,36 +26112,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.2845542,
+              "dailyCharge": 0.28406595,
               "monthlyFee": 0,
-              "unitRate": 0.07823445
+              "unitRate": 0.1081479
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "East Midlands tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-B.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.28406595,
-                  "monthlyFee": 0,
-                  "unitRate": 0.1081479
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · North Western",
@@ -26916,36 +26140,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.28852425,
+              "dailyCharge": 0.2882082,
               "monthlyFee": 0,
-              "unitRate": 0.07862715
+              "unitRate": 0.10853955
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "North Western tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-G.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.2882082,
-                  "monthlyFee": 0,
-                  "unitRate": 0.10853955
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · Northern",
@@ -26965,36 +26168,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.288351,
+              "dailyCharge": 0.2881221,
               "monthlyFee": 0,
-              "unitRate": 0.07924875
+              "unitRate": 0.1091622
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "Northern tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-F.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.2881221,
-                  "monthlyFee": 0,
-                  "unitRate": 0.1091622
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · Yorkshire",
@@ -27014,36 +26196,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.28812105,
+              "dailyCharge": 0.2877483,
               "monthlyFee": 0,
-              "unitRate": 0.07895265
+              "unitRate": 0.10886715
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "Yorkshire tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-M.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.2877483,
-                  "monthlyFee": 0,
-                  "unitRate": 0.10886715
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · Eastern",
@@ -27063,36 +26224,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.2838066,
+              "dailyCharge": 0.2832312,
               "monthlyFee": 0,
-              "unitRate": 0.07911435
+              "unitRate": 0.1090278
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "Eastern tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-A.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.2832312,
-                  "monthlyFee": 0,
-                  "unitRate": 0.1090278
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · South Scotland",
@@ -27112,36 +26252,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.28927185,
+              "dailyCharge": 0.2889852,
               "monthlyFee": 0,
-              "unitRate": 0.0787143
+              "unitRate": 0.1086267
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "South Scotland tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-N.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.2889852,
-                  "monthlyFee": 0,
-                  "unitRate": 0.1086267
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         },
         {
           "name": "Octopus Energy · South Wales",
@@ -27161,36 +26280,15 @@
                 "Estimate for 30 days. Rates can change each quarter."
               ],
               "unit": "kWh",
-              "dailyCharge": 0.2899911,
+              "dailyCharge": 0.28976115,
               "monthlyFee": 0,
-              "unitRate": 0.08085525
+              "unitRate": 0.1107666
             }
           ],
           "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
           "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "startsAt": "2027-01-01",
-              "checkedAt": "2026-12-22",
-              "reviewBy": "2027-03-31",
-              "source": "https://octopus.energy/quote/all-current-and-historical-energy-tariffs/",
-              "tagline": "South Wales tariff area · Direct Debit. Check your postcode.",
-              "plans": [
-                {
-                  "name": "Flexible Octopus",
-                  "features": [
-                    "Single rate including applicable VAT. Tariff G-1R-VAR-22-11-01-K.",
-                    "Estimate for 30 days. Rates can change each quarter."
-                  ],
-                  "unit": "kWh",
-                  "dailyCharge": 0.28976115,
-                  "monthlyFee": 0,
-                  "unitRate": 0.1107666
-                }
-              ]
-            }
-          ]
+          "reviewBy": "2027-03-31",
+          "startsAt": "2027-01-01"
         }
       ],
       "water": [
@@ -28902,7 +28000,7 @@
       "gas": [
         {
           "name": "Enbridge Gas",
-          "website": "https://www.enbridgegas.com/ontario/my-account/rates",
+          "website": "https://www.enbridgegas.com/-/media/Extranet-Pages/ontario/residential/myaccount/rates/UG---Rate-M1---South-System---Residential.pdf",
           "regions": [
             "Ontario"
           ],
@@ -28920,13 +28018,13 @@
             }
           ],
           "detailedRates": {
-            "tagline": "Union South area only. Enbridge supply, before tax.",
+            "tagline": "Historical Union South M1 example. Check January prices. Before tax.",
             "source": "https://www.enbridgegas.com/-/media/Extranet-Pages/ontario/residential/myaccount/rates/UG---Rate-M1---South-System---Residential.pdf",
             "checkedAt": "2026-12-22",
-            "reviewBy": "2026-12-31",
+            "reviewBy": "2027-01-31",
             "plans": [
               {
-                "name": "M1 · Union South",
+                "name": "Dec 2026 · M1 example",
                 "unit": "m³",
                 "unitRate": 0.264176,
                 "dailyCharge": 0,
@@ -28945,7 +28043,8 @@
                   "Includes the residential supply adjustment and facility carbon charge. Excludes independent retail contracts."
                 ]
               }
-            ]
+            ],
+            "startsAt": "2027-01-01"
           }
         },
         {
@@ -28961,40 +28060,18 @@
           "plans": [
             {
               "name": "Residential · 30 days",
-              "unitRate": 0.49415686274509807,
+              "unitRate": 0.5333333333333333,
               "unit": "m³",
               "dailyCharge": 0.4216,
               "monthlyFee": 0,
               "features": [
-                "$12.601/GJ for gas, delivery, storage and transport plus a daily charge. Approx. 25.5 m³/GJ. Check the conversion on your bill."
+                "$13.600/GJ for gas, delivery, storage and transport plus a daily charge. Approx. 25.5 m³/GJ. Check the conversion on your bill."
               ]
             }
           ],
           "source": "https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates",
-          "checkedAt": "2026-12-22",
-          "reviewBy": "2026-12-31",
-          "nextRates": [
-            {
-              "source": "https://www.fortisbc.com/accounts/billing-rates/natural-gas-rates/residential-rates",
-              "checkedAt": "2026-12-22",
-              "startsAt": "2027-01-01",
-              "reviewBy": "2027-01-14",
-              "tagline": "Historical December example only. Mainland and Vancouver Island. Rates rise in January.",
-              "plans": [
-                {
-                  "name": "Dec 2026 · BC example",
-                  "unitRate": 0.49415686274509807,
-                  "unit": "m³",
-                  "dailyCharge": 0.4216,
-                  "monthlyFee": 0,
-                  "features": [
-                    "December 2026 only, before tax. Check the current tariff before switching.",
-                    "$12.601/GJ for gas, delivery, storage and transport plus a daily charge. Approx. 25.5 m³/GJ. Check the conversion on your bill."
-                  ]
-                }
-              ]
-            }
-          ]
+          "checkedAt": "2027-01-01",
+          "reviewBy": "2027-03-31"
         },
         {
           "name": "ATCO Gas",
@@ -29628,7 +28705,7 @@
         },
         {
           "name": "Ville de Québec",
-          "website": "https://www.ville.quebec.qc.ca/apropos/profil-financier/docs/budget2026-Detaille.pdf#page=247",
+          "website": "https://www.ville.quebec.qc.ca/apropos/profil-financier/taux-taxation.aspx",
           "regions": [
             "Quebec"
           ],
@@ -29646,16 +28723,17 @@
             }
           ],
           "detailedRates": {
-            "source": "https://www.ville.quebec.qc.ca/apropos/profil-financier/docs/budget2026-Detaille.pdf#page=247",
+            "source": "https://www.ville.quebec.qc.ca/apropos/profil-financier/taux-taxation.aspx",
             "tagline": "Québec City only. Annual charge per residential dwelling.",
-            "reviewBy": "2026-12-31",
+            "startsAt": "2027-01-01",
             "checkedAt": "2026-12-22",
+            "reviewBy": "2027-12-31",
             "plans": [
               {
-                "name": "2026 · water and sewer",
-                "monthlyPrice": 32.166666666666664,
+                "name": "2027 · water and sewer",
+                "monthlyPrice": 33.166666666666664,
                 "features": [
-                  "$386.00 a year divided by 12. Québec City only. Annual charge per residential dwelling."
+                  "Québec City charges $398 per dwelling per year under R.V.Q. 3584. Monthly equivalent shown. Excludes waste collection."
                 ]
               }
             ]
